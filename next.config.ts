@@ -11,7 +11,11 @@ const nextConfig: NextConfig = {
   // public/ files are served same-origin via /features/_public/* (see NEXT_PUBLIC_ASSET_PREFIX)
   async rewrites() {
     return {
-      beforeFiles: [{ source: "/features/_public/:path*", destination: "/:path*" }],
+      beforeFiles: [
+        { source: "/features/_public/:path*", destination: "/:path*" },
+        { source: "/features/music-visualizer", destination: "/features/music-visualizer/index.html" },
+        { source: "/:locale(ja|es|pt|fr|de|it|ko|ru|zh-CN|zh-HK)/features/music-visualizer", destination: "/:locale/features/music-visualizer/index.html" },
+      ],
     };
   },
   async redirects() {

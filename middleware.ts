@@ -1,7 +1,15 @@
+import { NextResponse, type NextRequest } from "next/server";
 import createMiddleware from "next-intl/middleware";
 import { routing } from "@/i18n/routing";
 
-export default createMiddleware(routing);
+const intlMiddleware = createMiddleware(routing);
+
+export default function middleware(request: NextRequest) {
+  if (/^\/(?:ja\/|es\/|pt\/|fr\/|de\/|it\/|ko\/|ru\/|zh-CN\/|zh-HK\/)?features\/music-visualizer$/.test(request.nextUrl.pathname)) {
+    return NextResponse.next();
+  }
+  return intlMiddleware(request);
+}
 
 export const config = {
   // Match all paths except API, _next, files with extensions, and /jp redirects.
