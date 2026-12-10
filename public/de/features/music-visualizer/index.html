@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kostenloser Music Visualizer – Lyric-, Loop- &amp; Spektrum-Videos | Tunee</title>
+<meta name="claude:search" content="English landing page for Tunee's free music visualizer, built for SEO. Visitors browse lyric, audio spectrum, music player and beat video templates in swipeable rows, watch a quick tutorial, see how lyrics, colors, photos and aspect ratio can be edited, and read FAQs. Glowing-bar hero with a moving template carousel, light and dark themes. Also called an audio visualizer or lyric video maker page.">
+<meta name="description" content="Mach aus jedem Song ein Lyric-Video, einen Loop oder einen Audio-Spektrum-Visualizer. 10 Videos gratis zum Start, je bis zu 6 Minuten. Für YouTube, TikTok &amp; Spotify.">
+<link rel="canonical" href="https://www.tunee.ai/de/features/music-visualizer">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tunee">
+<meta property="og:url" content="https://www.tunee.ai/de/features/music-visualizer">
+<meta property="og:title" content="Kostenloser Music Visualizer – 10 Videos gratis zum Start">
+<meta property="og:description" content="Mach aus jedem Song ein Lyric-Video, einen Loop oder einen Audio-Spektrum-Visualizer. 10 Videos gratis zum Start, je bis zu 6 Minuten.">
+<meta property="og:image" content="https://www.tunee.ai/features/music-visualizer/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#07080A" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<script>
+/* Theme: follow the system unless the visitor picked one. Runs before paint to avoid a flash. */
+</script>
+<style>
+@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(/features/music-visualizer/assets/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-weight:600;font-display:swap;src:url(/features/music-visualizer/assets/fonts/barlow-condensed-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(/features/music-visualizer/assets/fonts/poppins-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(/features/music-visualizer/assets/fonts/poppins-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:600;font-display:swap;src:url(/features/music-visualizer/assets/fonts/poppins-latin-600-normal.woff2) format('woff2')}
+
+/* ---------- Theme tokens ---------- */
+:root{
+  --bg:#07080A; --bg-2:#0E0F12; --surface:#15161A; --surface-2:#1C1D22;
+  --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
+  --text:#FFFFFF; --text-2:rgba(255,255,255,.66); --text-3:rgba(255,255,255,.42);
+  --btn-bg:#FFFFFF; --btn-text:#0B0B0D; --btn2-bg:rgba(255,255,255,.08); --btn2-text:#fff;
+  /* accent palette, taken from the hero bars */
+  --violet:#8B6BFF; --pink:#FF6FB5; --amber:#FFB547; --mint:#3DD6A3; --sky:#4FA8FF; --gold:#F9E34D;
+  --t-violet:rgba(139,107,255,.16); --t-pink:rgba(255,111,181,.14); --t-amber:rgba(255,181,71,.14);
+  --t-mint:rgba(61,214,163,.14); --t-sky:rgba(79,168,255,.14); --t-gold:rgba(249,227,77,.12);
+  --free:#33D69F; --free-bg:rgba(51,214,159,.14);
+  --pro:#C7B6FF; --pro-bg:rgba(124,94,255,.18);
+  --shadow:0 20px 60px rgba(0,0,0,.45);
+  --float:0 24px 48px -16px rgba(0,0,0,.65),0 8px 18px -8px rgba(0,0,0,.5);
+  --float-hi:0 36px 70px -18px rgba(0,0,0,.75),0 12px 24px -10px rgba(0,0,0,.55);
+  --glass:rgba(255,255,255,.06);
+  --nav-bg:rgba(7,8,10,.72);
+  color-scheme:dark;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --bg:#FFFFFF; --bg-2:#F7F7F9; --surface:#FFFFFF; --surface-2:#F2F2F5;
+    --line:rgba(17,17,24,.08); --line-2:rgba(17,17,24,.14);
+    --text:#121218; --text-2:rgba(18,18,24,.66); --text-3:rgba(18,18,24,.44);
+    --btn-bg:#121218; --btn-text:#FFFFFF; --btn2-bg:rgba(17,17,24,.06); --btn2-text:#121218;
+    --violet:#6A4BEF; --pink:#E8458F; --amber:#E08A00; --mint:#0FA878; --sky:#1F7FE0; --gold:#B08F00;
+    --t-violet:rgba(124,94,255,.10); --t-pink:rgba(255,111,181,.11); --t-amber:rgba(255,181,71,.15);
+    --t-mint:rgba(61,214,163,.13); --t-sky:rgba(79,168,255,.12); --t-gold:rgba(249,227,77,.22);
+    --free:#0E9F6E; --free-bg:rgba(14,159,110,.10);
+    --pro:#5B3FE0; --pro-bg:rgba(124,94,255,.12);
+    --shadow:0 20px 50px rgba(20,20,40,.10);
+    --float:0 24px 44px -18px rgba(30,25,70,.32),0 8px 16px -10px rgba(30,25,70,.22);
+    --float-hi:0 36px 64px -20px rgba(30,25,70,.40),0 12px 22px -12px rgba(30,25,70,.26);
+    --glass:rgba(17,17,24,.04);
+    --nav-bg:rgba(255,255,255,.75);
+    color-scheme:light;
+  }
+}
+:root[data-theme="light"]{
+  --bg:#FFFFFF; --bg-2:#F7F7F9; --surface:#FFFFFF; --surface-2:#F2F2F5;
+  --line:rgba(17,17,24,.08); --line-2:rgba(17,17,24,.14);
+  --text:#121218; --text-2:rgba(18,18,24,.66); --text-3:rgba(18,18,24,.44);
+  --btn-bg:#121218; --btn-text:#FFFFFF; --btn2-bg:rgba(17,17,24,.06); --btn2-text:#121218;
+  --violet:#6A4BEF; --pink:#E8458F; --amber:#E08A00; --mint:#0FA878; --sky:#1F7FE0; --gold:#B08F00;
+  --t-violet:rgba(124,94,255,.10); --t-pink:rgba(255,111,181,.11); --t-amber:rgba(255,181,71,.15);
+  --t-mint:rgba(61,214,163,.13); --t-sky:rgba(79,168,255,.12); --t-gold:rgba(249,227,77,.22);
+  --free:#0E9F6E; --free-bg:rgba(14,159,110,.10);
+  --pro:#5B3FE0; --pro-bg:rgba(124,94,255,.12);
+  --shadow:0 20px 50px rgba(20,20,40,.10);
+  --float:0 24px 44px -18px rgba(30,25,70,.32),0 8px 16px -10px rgba(30,25,70,.22);
+  --float-hi:0 36px 64px -20px rgba(30,25,70,.40),0 12px 22px -12px rgba(30,25,70,.26);
+  --glass:rgba(17,17,24,.04);
+  --nav-bg:rgba(255,255,255,.75);
+  color-scheme:light;
+}
+
+/* ---------- Base ---------- */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Poppins,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+h1,h2,h3,h4,p{margin:0}
+.wrap{width:min(1200px,calc(100% - 64px));margin:0 auto}
+section.block{padding:128px 0 0}
+.sec-head{max-width:760px;margin:0 auto 52px;text-align:center}
+.sec-head h2{font-size:48px;line-height:1.15;font-weight:600;letter-spacing:-.01em}
+.sec-head p{margin-top:16px;color:var(--text-2);font-size:18px}
+.eyebrow{display:inline-block;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.18em;font-size:14px;color:var(--violet);text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:56px;padding:0 34px;border-radius:999px;font-weight:600;font-size:17px;transition:transform .15s,opacity .15s,background .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--btn-bg);color:var(--btn-text);box-shadow:0 10px 30px -10px rgba(139,107,255,.6)}
+.btn-ghost{background:var(--btn2-bg);color:var(--btn2-text);border:1px solid var(--line)}
+.tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font-size:12px;font-weight:500;line-height:1;white-space:nowrap}
+.tag-free{color:var(--free);background:var(--free-bg)}
+.tag-pro{color:var(--pro);background:var(--pro-bg)}
+.tag-edit{color:var(--text-2);background:var(--glass);border:1px solid var(--line)}
+
+/* ---------- Nav ---------- */
+.nav{position:fixed;inset:0 0 auto;z-index:50;height:64px;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.scrolled{background:var(--nav-bg);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom-color:var(--line)}
+.nav .wrap{position:relative;height:100%;display:flex;align-items:center;justify-content:space-between;width:calc(100% - 48px)}
+.logo{display:flex;align-items:center;color:var(--text)}
+.logo img,.logo svg{height:32px;width:auto}
+.logo{gap:10px}.logo .logo-mark{width:36px;height:36px;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.logo-word{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:22px;color:var(--text)}
+.lang-btn{display:grid;place-items:center;width:36px;height:36px;border:0;border-radius:8px;background:none;color:var(--text);cursor:pointer;transition:background .2s}
+.lang-btn:hover{background:var(--btn2-bg)}
+.lang{position:relative}
+.lang-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:168px;padding:6px;border-radius:12px;background:var(--surface);box-shadow:var(--float);display:none;z-index:60}
+.lang.open .lang-menu{display:block}
+.lang-menu a{display:block;padding:8px 12px;border-radius:8px;font-size:14px;line-height:20px;color:var(--text);white-space:nowrap}
+.lang-menu a:hover{background:var(--btn2-bg)}
+.lang-menu a[aria-current]{font-weight:600}
+/* non-Latin languages: Poppins/Barlow only cover Latin, fall back to good system fonts */
+:lang(ja) body{font-family:Poppins,'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif}
+:lang(ko) body{font-family:Poppins,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif}
+:lang(zh-CN) body{font-family:Poppins,'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif}
+:lang(zh-HK) body{font-family:Poppins,'PingFang HK','PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+:lang(ru) body{font-family:Poppins,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+.nav-cta{display:inline-flex;align-items:center;justify-content:center;height:36px;padding:0 16px;border-radius:10px;background:var(--text);color:var(--bg);font-size:14px;font-weight:500;line-height:20px;white-space:nowrap;transition:opacity .2s}
+.nav-cta:hover{opacity:.85}
+.nav-right{gap:12px;margin-right:8px}
+.site-foot{background:#141414;color:#fff;padding:105px 0 20px}
+.foot-in{width:min(1152px,calc(100% - 48px));margin:0 auto}
+.foot-logo{position:relative;width:min(848px,100%);aspect-ratio:848/198;margin:0 auto 104px}
+.foot-word{display:block;width:100%;height:100%}
+.foot-logo .eye{display:none;position:absolute;top:85px;width:40px;height:40px;border-radius:50%;background:#fff;transition:transform 25ms ease-out;transform:translateX(var(--ex,0px))}
+.foot-logo .eye-l{right:265px}.foot-logo .eye-r{right:95px}
+@media (min-width:1024px){.foot-logo .eye{display:block}}
+.foot-grid{display:grid;grid-template-columns:repeat(4,227px) 1fr;align-items:start}
+.foot-grid h4{margin:0 0 19px;font-size:14px;font-weight:500;line-height:20px;text-transform:uppercase;color:#999}
+.foot-grid a{display:block;width:max-content;font-size:14px;line-height:20px;color:#fff;margin-bottom:20px}
+.foot-grid a:hover{color:rgba(255,255,255,.7)}
+.foot-side{justify-self:end;width:216px}
+.foot-social{display:flex;gap:24px;align-items:center}
+.foot-social a{display:grid;place-items:center;width:24px;height:24px;margin:0;opacity:.5;transition:opacity .2s}
+.foot-social a:hover{opacity:1;color:#fff}
+.foot-social svg{width:24px;height:24px}
+.foot-copy{margin:52px 0 0;font-size:14px;line-height:24px;color:#999}
+.foot-op{margin:62px 0 0;font-size:10.88px;font-weight:300;line-height:17.68px;color:rgba(255,255,255,.18)}
+.nav-links{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:40px}
+.nav-links a{padding:6px 0;font-size:16px;font-weight:400;line-height:24px;color:var(--text);transition:opacity .2s}
+.nav-links a:hover{opacity:.7}
+.nav-links a.active{color:var(--text);background:var(--btn2-bg)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.theme-btn{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--text);display:grid;place-items:center;cursor:pointer}
+.theme-btn svg{width:18px;height:18px}
+.theme-btn .sun{display:none}
+:root[data-theme="light"] .theme-btn .sun{display:block}
+:root[data-theme="light"] .theme-btn .moon{display:none}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .theme-btn .sun{display:block}:root:not([data-theme="dark"]) .theme-btn .moon{display:none}}
+.nav .btn{height:38px;padding:0 18px;font-size:14px;box-shadow:none}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:96px 0 0;overflow:hidden}
+.hero-inner{position:relative;z-index:2;text-align:center}
+.bars{position:relative;height:260px;width:min(1080px,100%);margin:0 auto;display:flex;align-items:center;justify-content:center;gap:11px}
+.bar{position:relative;width:64px;flex:0 0 auto;height:var(--h);transform-origin:center;animation:beat 2.4s ease-in-out infinite;animation-delay:var(--d)}
+.bar .glow{position:absolute;inset:0 -9px;border-radius:44px;background:var(--c);filter:blur(60px);opacity:.85}
+.bar .pill{position:absolute;inset:0;border-radius:34px;overflow:hidden;box-shadow:0 12px 32px rgba(25,25,25,.06);
+  background:
+   linear-gradient(90deg,rgba(255,255,255,.45),rgba(255,255,255,0) 22%,rgba(255,255,255,0) 78%,rgba(255,255,255,.25)),
+   linear-gradient(180deg,var(--c1),var(--c2) 55%,var(--c3));
+  border:1px solid rgba(255,255,255,.35)}
+.bar .pill::after{content:"";position:absolute;left:12%;right:12%;top:6px;height:38%;border-radius:30px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0))}
+@keyframes beat{0%,100%{transform:scaleY(1)}18%{transform:scaleY(1.10)}36%{transform:scaleY(.94)}60%{transform:scaleY(1.05)}}
+.hero h1{position:relative;margin-top:-196px}
+.hero h1 .big{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:112px;line-height:.95;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.9);text-shadow:0 2px 30px rgba(40,20,120,.35)}
+.hero h1 .sub{display:block;margin:96px auto 0;max-width:820px;font-size:24px;line-height:1.4;font-weight:500;color:var(--text)}
+.hero .ctas{display:flex;justify-content:center;margin-top:36px}
+.perks{display:flex;justify-content:center;gap:24px;margin-top:18px;font-size:14px;color:var(--text-2)}
+.perks span{display:inline-flex;align-items:center;gap:7px}
+.perks svg{width:16px;height:16px;color:var(--mint)}
+/* moving template wall */
+.marquee{position:relative;z-index:2;margin-top:56px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.marquee-track{display:flex;gap:20px;width:max-content;animation:slide 50s linear infinite;padding:14px 0 56px}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee a{position:relative;width:336px;aspect-ratio:16/9;border-radius:14px;overflow:hidden;flex:0 0 auto;background:var(--surface-2);box-shadow:var(--float);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.marquee a:hover{transform:translateY(-8px) scale(1.05);box-shadow:var(--float-hi);z-index:2}
+.marquee img,.marquee video{width:100%;height:100%;object-fit:cover}
+.marquee a span{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 10px;font-size:13px;font-weight:500;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65));opacity:0;transform:translateY(6px);transition:.25s}
+.marquee a:hover span{opacity:1;transform:none}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- What is (tutorial video) ---------- */
+.what{display:grid;grid-template-columns:1fr 1.3fr;gap:64px;align-items:center}
+.what h2{font-size:48px;line-height:1.15;font-weight:600;margin-top:12px}
+.what p{margin-top:20px;color:var(--text-2);font-size:18px}
+.what p strong{color:var(--text);font-weight:500}
+.vplayer{position:relative;margin:0;border-radius:20px;overflow:hidden;background:#000;box-shadow:var(--float);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.vplayer:hover{transform:translateY(-6px);box-shadow:var(--float-hi)}
+.vplayer video{width:100%;aspect-ratio:16/9;object-fit:cover}
+.vplayer .play{position:absolute;inset:0;display:grid;place-items:center;border:0;padding:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.45));cursor:pointer;color:#fff;font:inherit}
+.vplayer .play i{width:84px;height:84px;border-radius:999px;display:grid;place-items:center;background:rgba(255,255,255,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.4);transition:transform .2s}
+.vplayer .play:hover i{transform:scale(1.08)}
+.vplayer .play svg{width:30px;height:30px;margin-left:5px}
+.vplayer .play b{position:absolute;left:20px;bottom:16px;font-size:14px;font-weight:500}
+.vplayer.playing .play{display:none}
+
+/* ---------- Templates ---------- */
+.tpl-group{padding-top:56px}
+.tpl-group:first-of-type{padding-top:0}
+.g-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:20px}
+.g-head h3{font-size:24px;line-height:1.3;font-weight:600;display:flex;align-items:center;gap:10px}
+.g-head .g-intro{margin-top:6px;font-size:15px;color:var(--text-2)}
+.row-arrows{display:flex;gap:8px;flex:0 0 auto}
+.row-arrows button{width:42px;height:42px;border-radius:999px;border:1px solid var(--line-2);background:var(--surface);color:var(--text);cursor:pointer;display:grid;place-items:center;font-size:22px;line-height:1;transition:background .2s,opacity .2s}
+.row-arrows button:hover:not(:disabled){background:var(--surface-2)}
+.row-arrows button:disabled{opacity:.3;cursor:default}
+/* track bleeds to the right edge of the window so the next card peeks in */
+.tpl-track{--bleed:calc((100vw - min(1200px, 100vw - 64px)) / 2);display:grid;grid-auto-flow:column;grid-auto-columns:336px;gap:20px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:none;margin-right:calc(var(--bleed) * -1);padding:8px var(--bleed) 28px 0;cursor:grab;user-select:none;-webkit-user-select:none}
+.tpl-track::-webkit-scrollbar{display:none}
+.tpl-track.dragging{cursor:grabbing;scroll-snap-type:none}
+.tpl-track.dragging .tpl{pointer-events:none}
+.tpl{scroll-snap-align:start;display:flex;flex-direction:column}
+.tpl .thumb{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--surface-2);box-shadow:var(--float);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.tpl:hover .thumb{transform:translateY(-6px);box-shadow:var(--float-hi)}
+.tpl .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tpl .thumb img.tall{object-fit:cover;object-position:center 30%}
+.tpl .thumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s}
+.tpl.playing .thumb video{opacity:1}
+.tpl:hover .thumb img{transform:scale(1.06)}
+.tpl .hot{position:absolute;left:10px;top:10px;height:24px;padding:0 9px 0 7px;border-radius:999px;display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:#fff;background:linear-gradient(90deg,#FF7A3D,#FF4F9A);box-shadow:0 4px 14px rgba(255,79,154,.45)}
+.tpl .hot svg{width:12px;height:12px}
+.tpl .thumb .use{position:absolute;right:10px;bottom:10px;height:32px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.94);color:#111;font-size:13px;font-weight:600;display:flex;align-items:center;opacity:0;transform:translateY(6px);transition:.25s}
+.tpl:hover .thumb .use{opacity:1;transform:none}
+.tpl .meta{padding:14px 2px 0;display:flex;flex-direction:column;gap:8px}
+.tpl h4{font-size:15px;font-weight:600;line-height:1.35}
+.tpl .tags{display:flex;gap:6px;flex-wrap:wrap}
+.see-all{display:flex;justify-content:center;margin-top:32px}
+
+/* ---------- Edit (make it yours) ---------- */
+.edit{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:center}
+.edit-tabs{display:flex;flex-direction:column;gap:8px}
+.edit-tab{text-align:left;padding:18px 22px;border-radius:16px;border:1px solid transparent;background:transparent;color:var(--text-2);cursor:pointer;font:inherit;transition:background .25s,border-color .25s,color .25s}
+.edit-tab:hover{color:var(--text)}
+.edit-tab h3{font-size:18px;font-weight:600;line-height:1.35;display:flex;align-items:center;gap:12px}
+.edit-tab h3 i{width:10px;height:10px;border-radius:99px;background:var(--dot);flex:0 0 auto;opacity:.5}
+.edit-tab p{margin-top:8px;font-size:14px;color:var(--text-2);display:none;padding-left:22px}
+.edit-tab[aria-selected="true"]{background:var(--surface);border-color:var(--line);color:var(--text);box-shadow:var(--shadow)}
+.edit-tab[aria-selected="true"] h3 i{opacity:1;box-shadow:0 0 12px var(--dot)}
+.edit-tab[aria-selected="true"] p{display:block}
+.edit-tab .bar-prog{height:3px;border-radius:3px;background:var(--line);margin:14px 0 0 22px;overflow:hidden;display:none}
+.edit-tab[aria-selected="true"] .bar-prog{display:block}
+.edit-tab .bar-prog i{display:block;height:100%;width:0;background:var(--dot)}
+.edit-cap{display:none}
+.edit-stage{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;box-shadow:var(--float);
+  background:radial-gradient(120% 90% at 0% 0%,rgba(139,107,255,.45),transparent 60%),radial-gradient(100% 90% at 100% 100%,rgba(255,181,71,.38),transparent 60%),radial-gradient(80% 80% at 90% 0%,rgba(255,111,181,.32),transparent 60%),var(--surface-2)}
+.edit-panel{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s}
+.edit-panel.on{opacity:1;visibility:visible}
+.edit-panel>video,.edit-panel>img{width:100%;height:100%;object-fit:cover}
+.edit-panel>video.contain{object-fit:contain}
+/* panel 1: lyric editor close-up */
+.edit-panel>.lyr-frame{position:absolute;left:5%;top:50%;width:62%;height:auto;object-fit:initial;transform:translateY(-50%);border-radius:14px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.lyr-card{position:absolute;right:4.5%;top:50%;width:41%;transform:translateY(-50%);background:#fff;color:#121218;border-radius:16px;padding:18px 16px 14px;box-shadow:0 40px 80px -24px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.04);font-size:13px}
+.lyr-card .hd{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:14px;margin:0 4px 10px}
+.lyr-card .hd small{font-weight:400;font-size:11px;color:#9a9aa3}
+.lyr-row{display:grid;grid-template-columns:108px 1fr;gap:8px;padding:7px 10px;border-radius:8px;line-height:1.35}
+.lyr-row .t{color:#8b8b95;font-size:11.5px;font-variant-numeric:tabular-nums;padding-top:1px}
+.lyr-row.on{background:rgba(124,94,255,.10);box-shadow:inset 0 0 0 1.5px #7C5EFF}
+.lyr-row.on .t{color:#5B3FE0}
+.lyr-row.on .w::after{content:"";display:inline-block;width:1.5px;height:1.05em;margin-left:1px;vertical-align:-2px;background:#5B3FE0;animation:caret 1s steps(1) infinite}
+@keyframes caret{50%{opacity:0}}
+.lyr-pop{position:absolute;right:calc(4.5% + 41% - 30px);top:22%;padding:7px 12px;border-radius:999px;background:#7C5EFF;color:#fff;font-size:12px;font-weight:600;box-shadow:0 10px 24px -6px rgba(124,94,255,.7)}
+/* panel 3: before / after slider */
+.ba{position:absolute;inset:0;--x:50%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .before{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.ba .line{position:absolute;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.4);pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:var(--x);width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:999px;background:#fff;color:#111;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35);pointer-events:none;font-size:16px;font-weight:700;letter-spacing:-2px}
+.ba .lbl{position:absolute;top:16px;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(0,0,0,.5);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);pointer-events:none}
+.ba .lbl.l{left:16px}.ba .lbl.r{right:16px;background:rgba(124,94,255,.85)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ar{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.ar-pills{display:flex;gap:4px;padding:4px;border-radius:12px;background:rgba(255,255,255,.85);box-shadow:0 8px 24px -10px rgba(0,0,0,.4)}
+.ar-pills span{padding:5px 12px;border-radius:9px;font-size:13px;font-weight:600;color:#6b6b75;transition:background .3s,color .3s}
+.ar-pills span.on{background:#121218;color:#fff}
+.ar-frame{height:64%;width:var(--w,64%);border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transition:width .7s cubic-bezier(.6,0,.2,1)}
+.ar-frame img{width:100%;height:100%;object-fit:cover}
+.ar-plat{font-size:14px;font-weight:600;color:#fff;padding:6px 14px;border-radius:999px;background:rgba(0,0,0,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.edit-note{margin-top:18px;font-size:13px;color:var(--text-3);text-align:center}
+
+/* ---------- Formats ---------- */
+.fmts{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.fm{position:relative;min-height:224px;padding:22px 22px 24px;border-radius:20px;overflow:hidden;color:#fff;isolation:isolate;display:flex;flex-direction:column;
+  background:linear-gradient(150deg,var(--a),var(--b));box-shadow:0 18px 36px -18px var(--a);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.fm::before{content:"";position:absolute;width:180px;height:180px;right:-60px;top:-70px;border-radius:50%;background:rgba(255,255,255,.22);z-index:-1}
+.fm::after{content:"";position:absolute;width:120px;height:120px;left:-40px;bottom:-60px;border-radius:50%;background:rgba(255,255,255,.12);z-index:-1}
+.fm:hover{transform:translateY(-6px);box-shadow:0 26px 44px -18px var(--a)}
+.fm .kw{align-self:flex-start;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.22)}
+.fm h3{margin-top:auto;font-size:21px;line-height:1.25;font-weight:600}
+.fm p{margin-top:6px;font-size:14px;line-height:1.5;color:rgba(255,255,255,.88);padding-right:30px}
+.fm .go{position:absolute;right:18px;bottom:20px;width:32px;height:32px;border-radius:999px;display:grid;place-items:center;background:rgba(255,255,255,.25);font-size:15px;transition:background .2s,color .2s,transform .2s}
+.fm:hover .go{background:#fff;color:#111;transform:translateX(3px)}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none;padding:0;margin:0}
+.step .sv{position:relative;height:220px;border-radius:22px;background:var(--tint);overflow:hidden;display:grid;place-items:center}
+.step .sn{margin-top:24px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:.1em;color:var(--ink)}
+.step h3{margin-top:4px;font-size:22px;font-weight:600;line-height:1.3}
+.step p{margin-top:8px;font-size:15px;color:var(--text-2);max-width:340px}
+/* step visuals */
+.upl{width:78%;padding:16px 18px;border-radius:16px;background:var(--surface);box-shadow:var(--float);display:flex;align-items:center;gap:14px}
+.upl .ic{width:46px;height:46px;border-radius:12px;flex:0 0 auto;display:grid;place-items:center;background:linear-gradient(135deg,var(--violet),var(--pink));color:#fff}
+.upl .ic svg{width:22px;height:22px}
+.upl .nm{font-size:13px;font-weight:600;line-height:1.3}
+.upl .wv{display:flex;align-items:center;gap:3px;height:26px;margin-top:6px}
+.upl .wv i{display:block;width:4px;border-radius:2px;background:linear-gradient(180deg,var(--violet),var(--amber));animation:wv 1.2s ease-in-out infinite;animation-delay:calc(var(--n) * -.09s);height:calc(6px + var(--h) * 1px)}
+@keyframes wv{50%{transform:scaleY(.45)}}
+.fan{position:relative;width:100%;height:100%}
+.fan img{position:absolute;left:50%;top:50%;width:52%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;box-shadow:var(--float);transition:transform .4s}
+.fan img:nth-child(1){transform:translate(-92%,-46%) rotate(-9deg)}
+.fan img:nth-child(2){transform:translate(-8%,-46%) rotate(9deg)}
+.fan img:nth-child(3){transform:translate(-50%,-56%);z-index:2}
+.step:hover .fan img:nth-child(1){transform:translate(-100%,-44%) rotate(-12deg)}
+.step:hover .fan img:nth-child(2){transform:translate(0%,-44%) rotate(12deg)}
+.exp{width:80%;padding:16px;border-radius:16px;background:var(--surface);box-shadow:var(--float);display:flex;flex-direction:column;gap:12px}
+.exp-row{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;font-size:13px;background:var(--t-amber);box-shadow:inset 0 0 0 1.5px var(--amber)}
+.exp-row .t{font-size:11px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.exp-row .w::after{content:"";display:inline-block;width:1.5px;height:1em;margin-left:1px;vertical-align:-2px;background:var(--amber);animation:caret 1s steps(1) infinite}
+.exp-sw{display:flex;gap:8px}
+.exp-sw i{width:22px;height:22px;border-radius:7px;display:block}
+.exp-btn{position:relative;height:38px;border-radius:10px;overflow:hidden;background:var(--btn-bg);color:var(--btn-text);font-size:14px;font-weight:600;display:grid;place-items:center}
+.exp-btn b{position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,#7C5EFF,#FFB547);animation:prog 2.8s ease-in-out infinite}
+@keyframes prog{0%{width:0}80%,100%{width:100%}}
+
+/* ---------- Why (stats bento) ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.stat{border-radius:22px;padding:30px 30px 28px;background:var(--tint);transition:transform .3s}
+.stat:hover{transform:translateY(-4px)}
+.stat .num{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:76px;line-height:.9;color:var(--ink);letter-spacing:.5px}
+.stat .num small{font-size:36px;margin-left:4px}
+.stat h3{margin-top:18px;font-size:19px;font-weight:600;line-height:1.3}
+.stat p{margin-top:6px;font-size:15px;color:var(--text-2)}
+
+/* ---------- Who ---------- */
+.who{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.who-card{padding:28px 26px 30px;border-radius:22px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .3s}
+.who-card:hover{transform:translateY(-4px)}
+.who-card .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--tint);color:var(--ink)}
+.who-card .ic svg{width:24px;height:24px}
+.who-card h3{margin-top:20px;font-size:19px;font-weight:600;line-height:1.3}
+.who-card p{margin-top:10px;font-size:15px;line-height:1.65;color:var(--text-2)}
+
+/* ---------- Compare ---------- */
+.compare{width:100%;border-collapse:separate;border-spacing:0;border-radius:22px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow);border:1px solid var(--line)}
+.compare th,.compare td{padding:20px 28px;text-align:left;border-bottom:1px solid var(--line);font-size:15px;vertical-align:middle}
+.compare tr:last-child td{border-bottom:0}
+.compare thead th{font-size:14px;font-weight:600;color:var(--text-2)}
+.compare thead th.us .cmp-logo{display:inline-flex;align-items:center;color:var(--text)}
+.compare thead th.us .cmp-logo svg{height:24px;width:auto}
+.compare td:first-child{color:var(--text-2);width:30%}
+.compare td.us{font-weight:500;background:var(--t-violet)}
+.compare td.us::before{content:"";display:inline-block;width:18px;height:18px;margin-right:10px;vertical-align:-4px;border-radius:99px;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.6 2.5L12 5.5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.compare td.them{color:var(--text-3)}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:860px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:24px 40px 24px 0;position:relative;font-size:18px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2px solid var(--text-2);border-bottom:2px solid var(--text-2);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq .a{padding:0 40px 24px 0;color:var(--text-2);font-size:16px}
+
+/* ---------- Bottom CTA ---------- */
+.final{margin:128px 0 0;padding:110px 0 120px;position:relative;overflow:hidden;text-align:center}
+.final .halo{position:absolute;left:50%;top:45%;width:1000px;height:380px;transform:translate(-50%,-50%);background:radial-gradient(closest-side at 30% 50%,rgba(124,94,255,.45),transparent),radial-gradient(closest-side at 55% 50%,rgba(255,111,181,.3),transparent),radial-gradient(closest-side at 78% 50%,rgba(249,227,77,.3),transparent);filter:blur(50px);pointer-events:none}
+.final h2{position:relative;font-size:56px;line-height:1.1;font-weight:600}
+.final p{position:relative;margin:16px auto 0;max-width:820px;color:var(--text-2);font-size:18px}
+.final .btn{position:relative;margin-top:36px}
+
+
+/* hero title in scripts Barlow Condensed doesn't cover: system font, sized per script, phrases kept whole */
+:lang(ja) .hero h1 .big,:lang(ko) .hero h1 .big,:lang(zh-CN) .hero h1 .big,:lang(zh-HK) .hero h1 .big{font-family:inherit;font-weight:800;letter-spacing:.02em;font-size:88px;line-height:1.12;word-break:keep-all}
+.hero h1 .big .ph{display:inline-block}
+:lang(ja) body,:lang(zh-CN) body,:lang(zh-HK) body{line-break:strict}
+:lang(ja) h1,:lang(ja) h2,:lang(ja) h3,:lang(ja) h4,:lang(ja) .hero h1 .sub{word-break:auto-phrase}
+:lang(ja) h2,:lang(ja) h3,:lang(ko) h2,:lang(ko) h3,:lang(zh-CN) h2,:lang(zh-CN) h3,:lang(zh-HK) h2,:lang(zh-HK) h3,:lang(ja) .hero h1 .sub,:lang(zh-CN) .hero h1 .sub,:lang(zh-HK) .hero h1 .sub{text-wrap:balance}
+:lang(ru) .hero h1 .big{font-family:inherit;font-weight:700;letter-spacing:0;font-size:84px;line-height:1.02}
+/* ---------- Tablet ---------- */
+@media (max-width:1100px){
+  .nav-links{display:none}
+  .fmts{grid-template-columns:repeat(3,1fr)}
+  .who{grid-template-columns:repeat(2,1fr)}
+  .edit{grid-template-columns:1fr;gap:24px}
+  .edit-tabs{order:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .edit-tab{padding:12px 14px;border-radius:12px;border-color:var(--line)}
+  .edit-tab h3{font-size:14px;gap:8px;align-items:flex-start}
+  .edit-tab h3 i{margin-top:5px;width:8px;height:8px}
+  .edit-tab p,.edit-tab[aria-selected="true"] p{display:none}
+  .edit-tab .bar-prog{margin:10px 0 0}
+  .edit-cap{display:block;margin-top:14px;font-size:15px;color:var(--text-2);text-align:center;min-height:3em;text-wrap:balance}
+  .what{grid-template-columns:1fr;gap:36px}
+  .foot-grid{grid-template-columns:repeat(4,1fr)}
+  .foot-side{grid-column:1/-1;justify-self:start;width:auto;margin-top:12px}
+}
+/* ---------- Mobile (Elaine's standing rules: section titles never bigger than the hero title,
+   hero subtitle ≈ module secondary copy, cards short enough that the top bar never covers them,
+   tight but even spacing, swipe rows get a peek + arrow buttons) ---------- */
+@media (max-width:767px){
+  body{font-size:15px}
+  .wrap{width:calc(100% - 40px)}
+  section.block{padding-top:64px}
+  .sec-head{margin-bottom:24px}
+  .sec-head h2,.what h2{font-size:26px;line-height:1.25}
+  h2,h3,.hero h1 .sub{text-wrap:balance}
+  :lang(ja) .sec-head h2,:lang(ja) .what h2,:lang(ko) .sec-head h2,:lang(ko) .what h2,:lang(zh-CN) .sec-head h2,:lang(zh-CN) .what h2,:lang(zh-HK) .sec-head h2,:lang(zh-HK) .what h2{font-size:24px}
+  .sec-head p{margin-top:10px;font-size:14px}
+  .btn{height:50px;padding:0 28px;font-size:16px}
+  /* nav: same as tunee.ai home on mobile — logo · globe · Get Started */
+  .nav{height:56px}
+  .nav .wrap{width:calc(100% - 32px)}
+  .logo img,.logo svg{height:28px}
+  .nav-right{margin-right:0;gap:8px}
+  .lang-menu{right:-60px}
+  /* hero */
+  .hero{min-height:auto;padding:84px 0 0}
+  .bars{height:150px;gap:5px}
+  .bar{width:16px;height:calc(var(--h) * .52)}
+  .bar .glow{filter:blur(28px)}
+  .hero h1{margin-top:-104px}
+  .hero h1 .big{font-size:52px;line-height:1;letter-spacing:1px}
+  :lang(ja) .hero h1 .big,:lang(ko) .hero h1 .big,:lang(zh-CN) .hero h1 .big,:lang(zh-HK) .hero h1 .big{font-size:36px;line-height:1.25}
+  :lang(ru) .hero h1 .big{font-size:40px;line-height:1.05}
+  .hero h1 .sub{margin-top:52px;font-size:16px;line-height:1.5;padding:0 6px}
+  .hero .ctas{margin-top:24px}
+  .perks{flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:13px}
+  .marquee{margin-top:32px}
+  .marquee-track{gap:12px;padding:8px 0 28px;animation-duration:36s}
+  .marquee a{width:208px;border-radius:12px}
+  .marquee a span{opacity:1;transform:none;padding:20px 10px 7px;font-size:11px}
+  /* what is */
+  .what{gap:24px}
+  .what p{margin-top:12px;font-size:15px}
+  .vplayer{border-radius:14px}
+  .vplayer .play i{width:60px;height:60px}
+  .vplayer .play svg{width:22px;height:22px}
+  .vplayer .play b{left:14px;bottom:10px;font-size:12px}
+  /* formats: compact 2-col tiles, first one full width */
+  .fmts{grid-template-columns:1fr 1fr;gap:10px}
+  .fm{min-height:132px;padding:14px 14px 16px;border-radius:16px}
+  .fm:first-child{grid-column:1/-1;min-height:112px}
+  .fm .kw{font-size:9.5px;padding:3px 8px}
+  .fm h3{font-size:16px}
+  .fm p{font-size:12px;line-height:1.45;padding-right:0}
+  .fm .go{display:none}
+  /* template rows: one card + a peek of the next, arrows stay as a swipe cue */
+  .tpl-group{padding-top:36px}
+  .g-head{align-items:flex-end;gap:12px;margin-bottom:12px}
+  .g-head h3{font-size:18px}
+  .g-head .g-intro{font-size:13px;line-height:1.45}
+  .row-arrows{gap:6px}
+  .row-arrows button{width:34px;height:34px;font-size:18px}
+  .tpl-track{--bleed:20px;grid-auto-columns:72%;gap:12px;padding-bottom:16px}
+  .tpl .thumb{border-radius:12px}
+  .tpl .meta{padding-top:10px;gap:6px}
+  .tpl h4{font-size:14px}
+  .tag{height:20px;font-size:11px;padding:0 6px}
+  .see-all{margin-top:20px}
+  /* edit: demo on top, tabs below; shorter stage so it never fills the screen */
+  .edit-stage{aspect-ratio:4/3;border-radius:16px}
+  .edit{gap:14px}
+  .edit-tabs{grid-template-columns:1fr 1fr;gap:6px}
+  .edit-tab{padding:10px 12px;border-radius:12px}
+  .edit-tab h3{font-size:13px;line-height:1.3;gap:8px}
+  .edit-tab h3 i{margin-top:4px;width:7px;height:7px}
+  .edit-tab .bar-prog{margin:8px 0 0;height:2px}
+  .edit-cap{font-size:13px;margin-top:10px;line-height:1.5}
+  .edit-panel>.lyr-frame{left:3%;width:52%;border-radius:8px}
+  .lyr-card{right:3%;width:60%;padding:10px 8px 8px;border-radius:10px;font-size:10px}
+  .lyr-card .hd{font-size:11px;margin:0 2px 6px}
+  .lyr-card .hd small{font-size:9px}
+  .lyr-row{grid-template-columns:auto 1fr;gap:6px;padding:4px 6px;border-radius:6px}
+  .lyr-row .t{font-size:8px;white-space:nowrap;padding-top:2px}
+  .lyr-row:nth-child(n+8){display:none}
+  .ba .lbl{top:10px;font-size:11px;padding:4px 9px}
+  .ba .lbl.l{left:10px}.ba .lbl.r{right:10px}
+  .ba .knob{width:36px;height:36px;margin:-18px 0 0 -18px;font-size:13px}
+  .ar{gap:10px}
+  .ar-pills span{padding:4px 8px;font-size:11px}
+  .ar-plat{font-size:12px;padding:4px 10px}
+  .edit-note{margin-top:12px;font-size:12px}
+  /* steps */
+  .steps{grid-template-columns:1fr;gap:28px}
+  .step .sv{height:150px;border-radius:16px}
+  .step .sn{margin-top:14px;font-size:16px}
+  .step h3{font-size:18px}
+  .step p{font-size:14px;margin-top:4px}
+  .upl,.exp{width:84%}
+  .exp{padding:12px;gap:8px}.exp-row{padding:6px 8px;font-size:12px}.exp-btn{height:32px}
+  .fan img{width:46%}
+  /* stats: 2-col bento */
+  .stats{grid-template-columns:1fr 1fr;gap:10px}
+  .stat{padding:18px 16px;border-radius:16px}
+  .stat .num{font-size:40px;overflow-wrap:anywhere}
+  .stat .num small{font-size:20px}
+  .stat h3{margin-top:10px;font-size:14.5px}
+  .stat p{font-size:12.5px;line-height:1.5}
+  /* who */
+  .who{grid-template-columns:1fr;gap:12px}
+  .who-card{padding:18px 18px 20px;border-radius:16px;display:grid;grid-template-columns:40px 1fr;column-gap:14px;align-items:center}
+  .who-card .ic{width:40px;height:40px;border-radius:12px}
+  .who-card .ic svg{width:20px;height:20px}
+  .who-card h3{margin:0;font-size:16px}
+  .who-card p{grid-column:1/-1;margin-top:10px;font-size:14px;line-height:1.6}
+  /* compare */
+  .compare{border-radius:16px}
+  .compare th,.compare td{padding:12px 10px;font-size:12.5px;line-height:1.45}
+  .compare thead th{font-size:12px}
+  .compare thead th.us .cmp-logo svg{height:18px}
+  .compare td.us::before{display:none}
+  .compare td:first-child{width:32%}
+  /* faq */
+  .faq summary{padding:18px 30px 18px 0;font-size:15.5px;line-height:1.45}
+  .faq .a{padding:0 4px 18px 0;font-size:14px}
+  /* final cta */
+  .final{margin-top:64px;padding:72px 0 80px}
+  .final .halo{width:560px;height:300px}
+  .final h2{font-size:30px;line-height:1.2}
+  .final p{font-size:15px;margin-top:12px}
+  .final .btn{margin-top:26px}
+  /* footer: same order as tunee.ai home on mobile — logo, columns stacked, socials, copyright */
+  .site-foot{padding:56px 0 20px}
+  .foot-in{width:calc(100% - 38px)}
+  .foot-logo{width:170px;margin:0 0 40px}
+  .foot-grid{grid-template-columns:1fr;row-gap:16px}
+  .foot-grid h4{margin-bottom:16px}
+  .foot-side{grid-column:auto;width:100%;margin-top:28px}
+  .foot-social{justify-content:space-between}
+  .foot-copy{margin-top:28px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .foot-op{margin-top:24px}
+}
+/* touch screens have no hover: show the "Use it" pill, previews autoplay when a card is in view */
+@media (hover:none){
+  .tpl .thumb .use{opacity:1;transform:none;height:28px;padding:0 11px;font-size:12px}
+  .tpl:hover .thumb,.tpl:hover .thumb img,.fm:hover,.stat:hover,.who-card:hover,.vplayer:hover,.marquee a:hover{transform:none}
+}
+
+/* ---------- Light-mode touches ---------- */
+:root[data-theme="light"] .hero h1 .big{color:#121218;text-shadow:none}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .hero h1 .big{color:#121218;text-shadow:none}}
+@media (prefers-reduced-motion: reduce){.bar,.marquee-track,.marquee img,.marquee video,.upl .wv i{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="https://www.tunee.ai/de/home" aria-label="Tunee-Startseite"><svg role="img" aria-label="Tunee" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="currentColor" version="1.1" width="96" height="32" viewBox="0 0 96 32"><g><g><g><g><g><path d="M18.38105546875,4.7529296875L18.38105546875,8.127859687499999L12.82588546875,8.127859687499999L12.82588546875,25.5998296875L8.64455546875,25.5998296875L8.64455546875,8.127859687499999L3.08935546875,8.127859687499999L3.08935546875,4.7529296875L18.38105546875,4.7529296875ZM36.74905546875,9.053729687499999L36.74905546875,25.5998296875L32.537855468749996,25.5998296875L32.537855468749996,23.5092296875Q31.73145546875,24.5844296875,30.43225546875,25.1966296875Q29.13305546875,25.8089296875,27.60985546875,25.8089296875Q25.66855546875,25.8089296875,24.17525546875,24.9876296875Q22.68185546875,24.1662296875,21.83065546875,22.5684296875Q20.97945546875,20.9705296875,20.97945546875,18.7604296875L20.97945546875,9.053729687499999L25.16085546875,9.053729687499999L25.16085546875,18.1630296875Q25.16085546875,20.1342296875,26.14645546875,21.1945296875Q27.13205546875,22.2548296875,28.83445546875,22.2548296875Q30.56665546875,22.2548296875,31.55225546875,21.1945296875Q32.537855468749996,20.1342296875,32.537855468749996,18.1630296875L32.537855468749996,9.053729687499999L36.74905546875,9.053729687499999ZM49.74105546875,8.814799687499999Q52.69785546875,8.814799687499999,54.51975546875,10.6814596875Q56.34165546875,12.548129687500001,56.34165546875,15.8932296875L56.34165546875,25.5998296875L52.16025546875,25.5998296875L52.16025546875,16.460629687500003Q52.16025546875,14.4894596875,51.17465546875,13.4291996875Q50.18905546875,12.3689296875,48.48665546875,12.3689296875Q46.75445546875,12.3689296875,45.75385546875,13.4291996875Q44.75335546875,14.4894596875,44.75335546875,16.460629687500003L44.75335546875,25.5998296875L40.57205546875,25.5998296875L40.57205546875,9.053729687499999L44.75335546875,9.053729687499999L44.75335546875,11.1145296875Q45.58965546875,10.0393296875,46.88885546875,9.4270596875Q48.18805546875,8.814799687499999,49.74105546875,8.814799687499999ZM75.39655546875,16.9684296875Q75.39655546875,17.8644296875,75.27705546875,18.5812296875L63.18115546875,18.5812296875Q63.33045546875,20.3732296875,64.43545546875,21.3886296875Q65.54055546875,22.4041296875,67.15335546875,22.4041296875Q69.48295546875,22.4041296875,70.46855546875,20.403029687500002L74.97845546875,20.403029687500002Q74.26165546875,22.7924296875,72.23065546875,24.3305296875Q70.19975546875,25.8686296875,67.24295546875,25.8686296875Q64.85365546874999,25.8686296875,62.95705546875,24.8084296875Q61.06055546875,23.7481296875,60.00025546875,21.8068296875Q58.94005546875,19.8654296875,58.94005546875,17.326829687500002Q58.94005546875,14.7582296875,59.98535546875,12.8169296875Q61.03065546875,10.8755996875,62.91225546875,9.8302596875Q64.79385546875,8.7849296875,67.24295546875,8.7849296875Q69.60245546875,8.7849296875,71.46905546875,9.8003996875Q73.33575546875,10.8158596875,74.36615546875,12.6825296875Q75.39655546875,14.5491996875,75.39655546875,16.9684296875ZM71.06585546875,15.7737296875Q71.03605546875,14.1609296875,69.90105546875,13.1902596875Q68.76615546875,12.2195996875,67.12345546875,12.2195996875Q65.57045546875,12.2195996875,64.51015546875,13.1603996875Q63.44985546875,14.1011996875,63.21095546875,15.7737296875L71.06585546875,15.7737296875ZM93.52565546875,16.9684296875Q93.52565546875,17.8644296875,93.40615546875,18.5812296875L81.31015546875,18.5812296875Q81.45945546875,20.3732296875,82.56455546875,21.3886296875Q83.66965546875,22.4041296875,85.28245546875,22.4041296875Q87.61205546875,22.4041296875,88.59765546875,20.403029687500002L93.10745546875,20.403029687500002Q92.39065546875,22.7924296875,90.35975546875,24.3305296875Q88.32885546875,25.8686296875,85.37205546875,25.8686296875Q82.98265546875,25.8686296875,81.08615546875,24.8084296875Q79.18965546875,23.7481296875,78.12935546875,21.8068296875Q77.06915546875,19.8654296875,77.06915546875,17.326829687500002Q77.06915546875,14.7582296875,78.11445546875,12.8169296875Q79.15975546875,10.8755996875,81.04135546875,9.8302596875Q82.92295546875,8.7849296875,85.37205546875,8.7849296875Q87.73145546875,8.7849296875,89.59815546875,9.8003996875Q91.46485546875,10.8158596875,92.49525546875,12.6825296875Q93.52565546875,14.5491996875,93.52565546875,16.9684296875ZM89.19495546875,15.7737296875Q89.16505546875,14.1609296875,88.03015546875,13.1902596875Q86.89525546875,12.2195996875,85.25255546875,12.2195996875Q83.69945546875,12.2195996875,82.63925546875,13.1603996875Q81.57895546875,14.1011996875,81.34005546875,15.7737296875L89.19495546875,15.7737296875Z" fill="currentColor" fill-opacity="1"/></g></g></g></g></g></svg></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="https://www.tunee.ai/de/home/ai-video-agent">Video-Agent</a>
+      <a href="https://www.tunee.ai/de/home/ai-music-agent">Musik-Agent</a>
+      <a href="https://www.tunee.ai/de/home/mcp">Tunee MCP</a>
+      <a href="https://www.tunee.ai/de/pricing">Preise</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" id="lang"><button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Sprache ändern"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></button><div class="lang-menu"><a href="https://www.tunee.ai/features/music-visualizer" hreflang="en" lang="en">English</a><a href="https://www.tunee.ai/de/features/music-visualizer" hreflang="de" lang="de" aria-current=true>Deutsch</a><a href="https://www.tunee.ai/es/features/music-visualizer" hreflang="es" lang="es">Español</a><a href="https://www.tunee.ai/fr/features/music-visualizer" hreflang="fr" lang="fr">Français</a><a href="https://www.tunee.ai/it/features/music-visualizer" hreflang="it" lang="it">Italiano</a><a href="https://www.tunee.ai/ja/features/music-visualizer" hreflang="ja" lang="ja">日本語</a><a href="https://www.tunee.ai/ko/features/music-visualizer" hreflang="ko" lang="ko">한국어</a><a href="https://www.tunee.ai/pt/features/music-visualizer" hreflang="pt" lang="pt">Português</a><a href="https://www.tunee.ai/ru/features/music-visualizer" hreflang="ru" lang="ru">Русский</a><a href="https://www.tunee.ai/zh-CN/features/music-visualizer" hreflang="zh-CN" lang="zh-CN">简体中文</a><a href="https://www.tunee.ai/zh-HK/features/music-visualizer" hreflang="zh-HK" lang="zh-HK">繁體中文</a></div></div>
+      <a class="nav-cta" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer">Loslegen</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- 1. HERO · 埋词：free music visualizer, lyric video, loop video, audio spectrum video -->
+<section class="hero" id="top">
+  <div class="hero-inner wrap">
+    <div class="bars" aria-hidden="true"><div class="bar" style="--h:137px;--d:-0.00s;--c:rgba(105,101,255,0.55);--c1:rgba(105,101,255,.35);--c2:rgba(105,101,255,.75);--c3:rgba(105,101,255,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:150px;--d:-0.16s;--c:rgba(102,78,255,0.55);--c1:rgba(102,78,255,.35);--c2:rgba(102,78,255,.75);--c3:rgba(102,78,255,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:164px;--d:-0.32s;--c:rgba(109,75,255,0.55);--c1:rgba(109,75,255,.35);--c2:rgba(109,75,255,.75);--c3:rgba(109,75,255,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:176px;--d:-0.48s;--c:rgba(124,94,255,0.55);--c1:rgba(124,94,255,.35);--c2:rgba(124,94,255,.75);--c3:rgba(124,94,255,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:190px;--d:-0.64s;--c:rgba(140,112,255,0.55);--c1:rgba(140,112,255,.35);--c2:rgba(140,112,255,.75);--c3:rgba(140,112,255,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:203px;--d:-0.80s;--c:rgba(155,131,255,0.55);--c1:rgba(155,131,255,.35);--c2:rgba(155,131,255,.75);--c3:rgba(155,131,255,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:217px;--d:-0.96s;--c:rgba(171,149,255,0.55);--c1:rgba(171,149,255,.35);--c2:rgba(171,149,255,.75);--c3:rgba(171,149,255,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:230px;--d:-1.12s;--c:rgba(188,166,222,0.55);--c1:rgba(188,166,222,.35);--c2:rgba(188,166,222,.75);--c3:rgba(188,166,222,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:217px;--d:-1.28s;--c:rgba(205,182,182,0.55);--c1:rgba(205,182,182,.35);--c2:rgba(205,182,182,.75);--c3:rgba(205,182,182,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:203px;--d:-1.44s;--c:rgba(222,199,142,0.7);--c1:rgba(222,199,142,.35);--c2:rgba(222,199,142,.75);--c3:rgba(222,199,142,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:190px;--d:-1.60s;--c:rgba(240,215,103,0.7);--c1:rgba(240,215,103,.35);--c2:rgba(240,215,103,.75);--c3:rgba(240,215,103,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:176px;--d:-1.76s;--c:rgba(249,227,77,0.7);--c1:rgba(249,227,77,.35);--c2:rgba(249,227,77,.75);--c3:rgba(249,227,77,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:164px;--d:-1.92s;--c:rgba(219,216,117,0.7);--c1:rgba(219,216,117,.35);--c2:rgba(219,216,117,.75);--c3:rgba(219,216,117,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:150px;--d:-2.08s;--c:rgba(189,205,156,0.55);--c1:rgba(189,205,156,.35);--c2:rgba(189,205,156,.75);--c3:rgba(189,205,156,.28)"><span class="glow"></span><span class="pill"></span></div><div class="bar" style="--h:137px;--d:-2.24s;--c:rgba(159,194,196,0.55);--c1:rgba(159,194,196,.35);--c2:rgba(159,194,196,.75);--c3:rgba(159,194,196,.28)"><span class="glow"></span><span class="pill"></span></div></div>
+    <h1>
+      <span class="big">Kostenloser Music Visualizer</span>
+      <span class="sub">Mach aus jedem Song ein Lyric-Video, Loop-Video oder Audio-Spektrum-Video</span>
+    </h1>
+    <div class="ctas"><a class="btn btn-primary" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer">Kostenlos loslegen</a></div>
+    <div class="perks">
+      <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3L13 4.5"/></svg>10 Videos gratis zum Start</span>
+      <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Gratis-Vorlagen: immer 0 Credits</span>
+    </div>
+  </div>
+  <div class="marquee" aria-label="Music-Visualizer-Vorlagen">
+    <div class="marquee-track"><a href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_lP64hV7azLwZ0ciP6.mp4" poster="/features/music-visualizer/assets/covers/brat-typography.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Brat-Typo – Music-Visualizer-Vorlage"></video><span>Brat-Typo</span></a><a href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_hP64KuvizFH3TFkRY.mp4" poster="/features/music-visualizer/assets/covers/chat-lyrics.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Chat-Lyrics – Music-Visualizer-Vorlage"></video><span>Chat-Lyrics</span></a><a href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_MPn4Eu62Mq1kmsN2Q.mp4" poster="/features/music-visualizer/assets/covers/molten-gold-halo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Geschmolzener Goldring – Music-Visualizer-Vorlage"></video><span>Geschmolzener Goldring</span></a><a href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_EPQ4vuUkUkT30mT46.mp4" poster="/features/music-visualizer/assets/covers/now-playing-wave.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Now Playing – Music-Visualizer-Vorlage"></video><span>Now Playing</span></a><a href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_9Pp4OuSJ6yXB2325Q.mp4" poster="/features/music-visualizer/assets/covers/arrangement-timeline.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Arrangement-Timeline – Music-Visualizer-Vorlage"></video><span>Arrangement-Timeline</span></a><a href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_vPj4ruEkG12XTguFt.mp4" poster="/features/music-visualizer/assets/covers/frosted-coverflow-player.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Mattglas-Coverflow – Music-Visualizer-Vorlage"></video><span>Mattglas-Coverflow</span></a><a href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_vPO4rujJQHVw1HiuM.mp4" poster="/features/music-visualizer/assets/covers/frosted-wave-player.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Wellen-Player – Music-Visualizer-Vorlage"></video><span>Wellen-Player</span></a><a href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_xPz46uMi6XekFwFw6.mp4" poster="/features/music-visualizer/assets/covers/glow-line-lyrics.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Leuchtspur-Lyrics – Music-Visualizer-Vorlage"></video><span>Leuchtspur-Lyrics</span></a><a href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_8Pb4funL8HFwgBoXO.mp4" poster="/features/music-visualizer/assets/covers/cinema-player-lyrics.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Kino-Player – Music-Visualizer-Vorlage"></video><span>Kino-Player</span></a><a href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_lPG4huCLbDJowRu3Q.mp4" poster="/features/music-visualizer/assets/covers/cd-pop-out-player.jpg" autoplay muted loop playsinline preload="metadata" aria-label="CD-Ausfahr-Player – Music-Visualizer-Vorlage"></video><span>CD-Ausfahr-Player</span></a><a aria-hidden="true" tabindex="-1" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_lP64hV7azLwZ0ciP6.mp4" poster="/features/music-visualizer/assets/covers/brat-typography.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Brat-Typo – Music-Visualizer-Vorlage"></video><span>Brat-Typo</span></a><a aria-hidden="true" tabindex="-1" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_hP64KuvizFH3TFkRY.mp4" poster="/features/music-visualizer/assets/covers/chat-lyrics.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Chat-Lyrics – Music-Visualizer-Vorlage"></video><span>Chat-Lyrics</span></a><a aria-hidden="true" tabindex="-1" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_MPn4Eu62Mq1kmsN2Q.mp4" poster="/features/music-visualizer/assets/covers/molten-gold-halo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Geschmolzener Goldring – Music-Visualizer-Vorlage"></video><span>Geschmolzener Goldring</span></a><a aria-hidden="true" tabindex="-1" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_EPQ4vuUkUkT30mT46.mp4" poster="/features/music-visualizer/assets/covers/now-playing-wave.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Now Playing – Music-Visualizer-Vorlage"></video><span>Now Playing</span></a><a aria-hidden="true" tabindex="-1" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_9Pp4OuSJ6yXB2325Q.mp4" poster="/features/music-visualizer/assets/covers/arrangement-timeline.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Arrangement-Timeline – Music-Visualizer-Vorlage"></video><span>Arrangement-Timeline</span></a><a aria-hidden="true" tabindex="-1" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_vPj4ruEkG12XTguFt.mp4" poster="/features/music-visualizer/assets/covers/frosted-coverflow-player.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Mattglas-Coverflow – Music-Visualizer-Vorlage"></video><span>Mattglas-Coverflow</span></a><a aria-hidden="true" tabindex="-1" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_vPO4rujJQHVw1HiuM.mp4" poster="/features/music-visualizer/assets/covers/frosted-wave-player.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Wellen-Player – Music-Visualizer-Vorlage"></video><span>Wellen-Player</span></a><a aria-hidden="true" tabindex="-1" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_xPz46uMi6XekFwFw6.mp4" poster="/features/music-visualizer/assets/covers/glow-line-lyrics.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Leuchtspur-Lyrics – Music-Visualizer-Vorlage"></video><span>Leuchtspur-Lyrics</span></a><a aria-hidden="true" tabindex="-1" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_8Pb4funL8HFwgBoXO.mp4" poster="/features/music-visualizer/assets/covers/cinema-player-lyrics.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Kino-Player – Music-Visualizer-Vorlage"></video><span>Kino-Player</span></a><a aria-hidden="true" tabindex="-1" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer"><video src="/features/music-visualizer/assets/previews/vt_lPG4huCLbDJowRu3Q.mp4" poster="/features/music-visualizer/assets/covers/cd-pop-out-player.jpg" autoplay muted loop playsinline preload="metadata" aria-label="CD-Ausfahr-Player – Music-Visualizer-Vorlage"></video><span>CD-Ausfahr-Player</span></a></div>
+  </div>
+</section>
+
+<!-- 2. WHAT IS · 埋词：what is a music visualizer, audio visualizer, music visualizer online -->
+<section class="block" id="what">
+  <div class="wrap what">
+    <div>
+      <span class="eyebrow">Die Basics</span>
+      <h2>Was ist ein Music Visualizer?</h2>
+      <p>Ein Music Visualizer – auch Audio Visualizer genannt – ist ein Video, das sich mit deinem Song bewegt: Spektrum-Balken, Wellenformen, animierte Lyrics oder Loop-Szenen, die auf den Beat reagieren.</p>
+      <p>So bekommt ein reiner Audio-Track etwas fürs Auge – und du kannst ihn auf <strong>YouTube, Spotify Canvas, TikTok oder Instagram</strong> posten, ganz ohne Musikvideo-Dreh.</p>
+    </div>
+    <figure class="vplayer" id="tour">
+      <video src="/features/music-visualizer/assets/demo/intro-tutorial.mp4" poster="/features/music-visualizer/assets/demo/intro-poster.jpg" preload="none" playsinline aria-label="Kurze Tour durch den Tunee Music Visualizer"></video>
+      <button class="play" type="button" aria-label="Kurze Tour abspielen"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></i><b>Kurze Tour · 42 s</b></button>
+    </figure>
+  </div>
+</section>
+
+<!-- 3. FORMATS · 埋词：lyric video maker, audio to video, mp3 to video, loop video, spotify canvas, music player video, type beat video -->
+<section class="block" id="formats">
+  <div class="wrap">
+    <div class="sec-head"><h2>Alle Visualizer-Formate, die Musiker brauchen</h2></div>
+    <div class="fmts">
+      <a class="fm" href="/de/features/music-visualizer/lyric-video-maker" style="--a:#8B6BFF;--b:#C86BFF"><span class="kw">Lyric-Video erstellen</span><h3>Lyric-Videos</h3><p>Bring deinen Songtext ins Bild und bearbeite jede Zeile.</p><span class="go">→</span></a>
+      <a class="fm" href="/de/features/music-visualizer/audio-to-video" style="--a:#FF8A3D;--b:#FFC24A"><span class="kw">Audio zu Video</span><h3>MP3 zu Video</h3><p>Aus MP3 und Cover-Bild wird ein bewegtes Video.</p><span class="go">→</span></a>
+      <a class="fm" href="/de/features/music-visualizer/loop-video" style="--a:#14B8A6;--b:#5BE3B0"><span class="kw">Loop-Video</span><h3>Spotify Canvas &amp; Loops</h3><p>Kurze Loops für Canvas, Reels oder Hintergründe.</p><span class="go">→</span></a>
+      <a class="fm" href="/de/features/music-visualizer/music-player-video" style="--a:#3B82F6;--b:#6FC3FF"><span class="kw">Music Player</span><h3>Now-Playing-Videos</h3><p>Dein Cover in einer Player-Karte, im Takt.</p><span class="go">→</span></a>
+      <a class="fm" href="/de/features/music-visualizer/type-beat-video" style="--a:#FF4F9A;--b:#FF8BC0"><span class="kw">Type-Beat-Video</span><h3>Beat-Videos</h3><p>Beat-synchrone Visuals für Type-Beat-Uploads.</p><span class="go">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. TEMPLATES · 埋词：music visualizer templates, lyric video template, audio spectrum visualizer, waveform visualizer, now playing, music player video, beat video, type beat video -->
+<section class="block" id="templates">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Kostenlose Music-Visualizer-Vorlagen für jeden Sound</h2>
+      <p>Eine wachsende Bibliothek mit Lyric-, Spektrum-, Player- und Beat-Vorlagen – kostenlose Vorlagen kosten 0 Credits.</p>
+    </div>
+    <div class="tpl-group g-trending"><div class="g-head"><div><h3>Angesagte Vorlagen</h3><p class="g-intro">Die Vorlagen, die Creator gerade am häufigsten nutzen.</p></div><div class="row-arrows"><button type="button" data-dir="-1" aria-label="Vorherige Vorlagen">‹</button><button type="button" data-dir="1" aria-label="Weitere Vorlagen">›</button></div></div><div class="tpl-track"><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/chat-lyrics.jpg" alt="Chat-Lyrics – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false" class="tall"><video data-src="/features/music-visualizer/assets/previews/vt_hP64KuvizFH3TFkRY.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="hot"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8.6 1c.4 2.2-.6 3.4-1.7 4.6C5.8 6.8 4.5 8 4.5 10.2A3.5 3.5 0 0 0 8 14a3.6 3.6 0 0 0 3.5-3.7c0-1.3-.5-2.3-1.1-3.1.1 1.1-.3 1.9-1 2.3.3-2.6-.2-6.3-.8-8.5z"/></svg>Hot</span><span class="use">Verwenden →</span></div><div class="meta"><h4>Chat-Lyrics</h4><div class=tags><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/arrangement-timeline.jpg" alt="Arrangement-Timeline – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_9Pp4OuSJ6yXB2325Q.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Arrangement-Timeline</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/now-playing-wave.jpg" alt="Now Playing – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_EPQ4vuUkUkT30mT46.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="hot"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8.6 1c.4 2.2-.6 3.4-1.7 4.6C5.8 6.8 4.5 8 4.5 10.2A3.5 3.5 0 0 0 8 14a3.6 3.6 0 0 0 3.5-3.7c0-1.3-.5-2.3-1.1-3.1.1 1.1-.3 1.9-1 2.3.3-2.6-.2-6.3-.8-8.5z"/></svg>Hot</span><span class="use">Verwenden →</span></div><div class="meta"><h4>Now Playing</h4><div class=tags><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/terminal-interface-lyrics.jpg" alt="Terminal-Lyrics – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_fPM4Wuz2CqXFPVw1Q.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Terminal-Lyrics</h4><div class=tags><span class="tag tag-edit">Eigene Farben</span><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/riso-type.jpg" alt="Riso-Type – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_fPE4CV6a9LXNJFP4v.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Riso-Type</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/spectrum-eye.jpg" alt="Spektrum-Auge – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_rPO4ju64r55JmHiyE.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Spektrum-Auge</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/echo-type.jpg" alt="Echo-Type – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_fPM4duG2nq1T2u3cW.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Echo-Type</h4></div></a></div></div>
+    <div class="tpl-group g-lyric"><div class="g-head"><div><h3>Lyric-Video-Vorlagen</h3><p class="g-intro">Animierte Lyrics, die sich mit dem Beat bewegen – Neon, Code-Regen, Kreide, Wachsmalstift und mehr.</p></div><div class="row-arrows"><button type="button" data-dir="-1" aria-label="Vorherige Vorlagen">‹</button><button type="button" data-dir="1" aria-label="Weitere Vorlagen">›</button></div></div><div class="tpl-track"><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/glow-line-lyrics.jpg" alt="Leuchtspur-Lyrics – Lyric-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_xPz46uMi6XekFwFw6.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Leuchtspur-Lyrics</h4><div class=tags><span class="tag tag-edit">Eigene Farben</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/pink-heartbeat-lyrics.jpg" alt="Rosa Herzschlag – Lyric-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_dPj4-VCabLXDkHVon.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Rosa Herzschlag</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/code-rain.jpg" alt="Code-Regen – Lyric-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_rPI4xuIJlwFV4qkVz.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Code-Regen</h4><div class=tags><span class="tag tag-edit">Eigene Farben</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/silk-flow-lyrics.jpg" alt="Seiden-Lyrics – Lyric-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_WPC4WuS2jq1eu4uJ6.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Seiden-Lyrics</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/violet-watercolor-chalk-lyrics.jpg" alt="Violet Watercolor Chalk Liedtext – Lyric-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_-P74bRS3reNB5VTPW.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Violet Watercolor Chalk Liedtext</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/rose-widget-lyrics.jpg" alt="Rosa Widget-Lyrics – Lyric-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_YPp4-uG27q1H5mkF9.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Rosa Widget-Lyrics</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/crayon-doodle-lyrics.jpg" alt="Wachsmal-Lyrics – Lyric-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_WP74IuWN7kimR2NFG.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Wachsmal-Lyrics</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/terminal-interface-lyrics.jpg" alt="Terminal-Lyrics – Lyric-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_fPM4Wuz2CqXFPVw1Q.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Terminal-Lyrics</h4><div class=tags><span class="tag tag-edit">Eigene Farben</span><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/moment-gradient-flow.jpg" alt="Moment · Fließender Verlauf – Lyric-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_EPn4QVn5hmq0FNygE.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Moment · Fließender Verlauf</h4><div class=tags><span class="tag tag-edit">Eigene Farben</span></div></div></a></div></div>
+    <div class="tpl-group g-spectrum"><div class="g-head"><div><h3>Audio-Spektrum- &amp; Wellenform-Visualizer</h3><p class="g-intro">Spektrum-Ringe, EQ-Balken und Wellen, die auf jede Kick und Snare reagieren.</p></div><div class="row-arrows"><button type="button" data-dir="-1" aria-label="Vorherige Vorlagen">‹</button><button type="button" data-dir="1" aria-label="Weitere Vorlagen">›</button></div></div><div class="tpl-track"><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/spectrum-eye.jpg" alt="Spektrum-Auge – Audio-Spektrum-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_rPO4ju64r55JmHiyE.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Spektrum-Auge</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/vfd-eq-panel.jpg" alt="VFD-Equalizer – Audio-Spektrum-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_vPl4zuGHvysT2yu0f.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>VFD-Equalizer</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/bass-disc.jpg" alt="Bass-Scheibe – Audio-Spektrum-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_8Pz4Cu9LnDL15iwkl.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Bass-Scheibe</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/molten-gold-halo.jpg" alt="Geschmolzener Goldring – Audio-Spektrum-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_MPn4Eu62Mq1kmsN2Q.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="hot"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8.6 1c.4 2.2-.6 3.4-1.7 4.6C5.8 6.8 4.5 8 4.5 10.2A3.5 3.5 0 0 0 8 14a3.6 3.6 0 0 0 3.5-3.7c0-1.3-.5-2.3-1.1-3.1.1 1.1-.3 1.9-1 2.3.3-2.6-.2-6.3-.8-8.5z"/></svg>Hot</span><span class="use">Verwenden →</span></div><div class="meta"><h4>Geschmolzener Goldring</h4><div class=tags><span class="tag tag-edit">Eigene Farben</span><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/crimson-spectrum-ring.jpg" alt="Karmesinroter Spektralring – Audio-Spektrum-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_vP74ruG29q1mycFJz.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Karmesinroter Spektralring</h4><div class=tags><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/code-lily.jpg" alt="Code-Lilie – Audio-Spektrum-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_IPY4buYLpkuXV4V0n.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Code-Lilie</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/three-part-portraits.jpg" alt="Drei Stimmen, drei Porträts – Audio-Spektrum-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_xPU4UuxLhygJuTyBO.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Drei Stimmen, drei Porträts</h4><div class=tags><span class="tag tag-edit">Eigene Farben</span><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/frosted-wave-player.jpg" alt="Wellen-Player – Audio-Spektrum-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_vPO4rujJQHVw1HiuM.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Wellen-Player</h4><div class=tags><span class="tag tag-edit">Eigene Farben</span></div></div></a></div></div>
+    <div class="tpl-group g-player"><div class="g-head"><div><h3>Music Player &amp; Now Playing</h3><p class="g-intro">Dein Cover in einer &quot;Now playing&quot;-Karte, auf einer rotierenden CD oder Vinylplatte oder in einem Coverflow-Player.</p></div><div class="row-arrows"><button type="button" data-dir="-1" aria-label="Vorherige Vorlagen">‹</button><button type="button" data-dir="1" aria-label="Weitere Vorlagen">›</button></div></div><div class="tpl-track"><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/cinema-player-lyrics.jpg" alt="Kino-Player – Music-Player-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_8Pb4funL8HFwgBoXO.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Kino-Player</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/frosted-coverflow-player.jpg" alt="Mattglas-Coverflow – Music-Player-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_vPj4ruEkG12XTguFt.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Mattglas-Coverflow</h4><div class=tags><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/cd-pop-out-player.jpg" alt="CD-Ausfahr-Player – Music-Player-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_lPG4huCLbDJowRu3Q.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>CD-Ausfahr-Player</h4><div class=tags><span class="tag tag-edit">Eigene Farben</span><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/now-playing-wave.jpg" alt="Now Playing – Music-Player-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_EPQ4vuUkUkT30mT46.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="hot"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8.6 1c.4 2.2-.6 3.4-1.7 4.6C5.8 6.8 4.5 8 4.5 10.2A3.5 3.5 0 0 0 8 14a3.6 3.6 0 0 0 3.5-3.7c0-1.3-.5-2.3-1.1-3.1.1 1.1-.3 1.9-1 2.3.3-2.6-.2-6.3-.8-8.5z"/></svg>Hot</span><span class="use">Verwenden →</span></div><div class="meta"><h4>Now Playing</h4><div class=tags><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/story-cover-spectrum.jpg" alt="Story · Cover-Spektrum – Music-Player-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_jP94-wloYiTy3uND7.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Story · Cover-Spektrum</h4><div class=tags><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/pop-vinyl-poster.jpg" alt="Pop-Vinyl-Poster – Music-Player-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_OPl49uYJ9oJuBo0ut.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Pop-Vinyl-Poster</h4></div></a></div></div>
+    <div class="tpl-group g-beat"><div class="g-head"><div><h3>Beat-synchrone Typo &amp; Beat-Videos</h3><p class="g-intro">Große Typo mit Schnitten im Takt – gemacht für Beat- und Type-Beat-Videos.</p></div><div class="row-arrows"><button type="button" data-dir="-1" aria-label="Vorherige Vorlagen">‹</button><button type="button" data-dir="1" aria-label="Weitere Vorlagen">›</button></div></div><div class="tpl-track"><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/brat-typography.jpg" alt="Brat-Typo – Beat-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_lP64hV7azLwZ0ciP6.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="hot"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8.6 1c.4 2.2-.6 3.4-1.7 4.6C5.8 6.8 4.5 8 4.5 10.2A3.5 3.5 0 0 0 8 14a3.6 3.6 0 0 0 3.5-3.7c0-1.3-.5-2.3-1.1-3.1.1 1.1-.3 1.9-1 2.3.3-2.6-.2-6.3-.8-8.5z"/></svg>Hot</span><span class="use">Verwenden →</span></div><div class="meta"><h4>Brat-Typo</h4><div class=tags><span class="tag tag-edit">Eigene Farben</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/arrangement-timeline.jpg" alt="Arrangement-Timeline – Beat-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_9Pp4OuSJ6yXB2325Q.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Arrangement-Timeline</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/beat-map-poster.jpg" alt="Beat-Map-Poster – Beat-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_7Pv4fuMDfaHg52RVM.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Beat-Map-Poster</h4><div class=tags><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/stripe-wave-type.jpg" alt="Streifen-Typo – Beat-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_GPv4hVdaSLXXFgT4t.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Streifen-Typo</h4><div class=tags><span class="tag tag-edit">Eigene Farben</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/riso-type.jpg" alt="Riso-Type – Beat-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_fPE4CV6a9LXNJFP4v.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Riso-Type</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/echo-type.jpg" alt="Echo-Type – Beat-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_fPM4duG2nq1T2u3cW.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Echo-Type</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/color-block-lyric-pv.jpg" alt="Farbblock-Lyric-PV – Beat-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_tP94Oufgh3NgVZwsM.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Farbblock-Lyric-PV</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/blue-plaster-collage.jpg" alt="Blaue Gipskollage – Beat-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_vPj4xul2jq10kJiRn.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Blaue Gipskollage</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/eva-terminal-panels.jpg" alt="EVA-Terminalpaneele – Beat-Video-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_-PO4zuK2Sq1RNqX3x.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>EVA-Terminalpaneele</h4></div></a></div></div>
+    <div class="tpl-group g-fun"><div class="g-head"><div><h3>Charaktere, Pixel &amp; Feiertage</h3><p class="g-intro">Tanzende Charaktere, Pixel-Szenen, CRT-Screens und Weihnachts-Visuals.</p></div><div class="row-arrows"><button type="button" data-dir="-1" aria-label="Vorherige Vorlagen">‹</button><button type="button" data-dir="1" aria-label="Weitere Vorlagen">›</button></div></div><div class="tpl-track"><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/crt-pixel-vj.jpg" alt="CRT-Pixel-VJ – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_fPj4WuI2Gq1wePual.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>CRT-Pixel-VJ</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/pixel-seaside-night.jpg" alt="Pixel-Strandnacht – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_YPn4Mup1zwkXsXgFl.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Pixel-Strandnacht</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/offbeat-squad.jpg" alt="Offbeat-Truppe – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_fPf4-R-0tko4w53a7.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Offbeat-Truppe</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/starlight-tree.jpg" alt="Sternenbaum – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_lPK4MuOLjkyyR2F5W.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Sternenbaum</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/pixel-rhythm-stages.jpg" alt="Pixel-Rhythmus-Level – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_6Pz4GuWNCeNFiFHDC.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Pixel-Rhythmus-Level</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/variety-show-chibi-dance.jpg" alt="Chibi-Tanz mit Telop – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_xP74hudmf424XJ3Vv.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Chibi-Tanz mit Telop</h4><div class=tags><span class="tag tag-edit">Eigenes Foto</span></div></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/glow-line-art-christmas.jpg" alt="Leuchtende Weihnachtslinien – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_-P84IRl4WsTmkT4et.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Leuchtende Weihnachtslinien</h4></div></a><a class="tpl" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/evergreen-holiday-lights.jpg" alt="Band-Lichter – Music-Visualizer-Vorlage von Tunee" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_8PS4luO2hq1PeFBHb.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">Verwenden →</span></div><div class="meta"><h4>Band-Lichter</h4></div></a></div></div>
+    <div class="see-all"><a class="btn btn-ghost" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer">Alle Vorlagen ansehen →</a></div>
+  </div>
+</section>
+
+<!-- 4. EDIT · 埋词：lyric video editor, edit lyrics, custom colors, vertical music video, spotify canvas -->
+<section class="block" id="edit">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Songtext, Farben, Fotos und Format anpassen</h2>
+      <p>Jede Vorlage startet mit deinem Song. Dann passt du sie an den Look deines Releases an.</p>
+    </div>
+    <div class="edit">
+      <div class="edit-tabs" role="tablist" aria-label="Bearbeitungsfunktionen">
+        <button class="edit-tab" role="tab" aria-selected="true" style="--dot:#8B6BFF"><h3><i></i>Jede Zeile bearbeiten</h3><p>Korrigiere jede Zeile und ihr Timing. Füge Songtitel und Künstler hinzu.</p><div class="bar-prog"><i></i></div></button>
+        <button class="edit-tab" role="tab" aria-selected="false" style="--dot:#FF6FB5"><h3><i></i>Farben ändern</h3><p>Wähle deine Farbpalette bei Vorlagen wie Streifen-Typo, Brat-Typo und Code-Regen.</p><div class="bar-prog"><i></i></div></button>
+        <button class="edit-tab" role="tab" aria-selected="false" style="--dot:#FFB547"><h3><i></i>Eigenes Foto einfügen</h3><p>Setz dein Cover in die Mitte von Geschmolzener Goldring, Chat-Lyrics und mehr.</p><div class="bar-prog"><i></i></div></button>
+        <button class="edit-tab" role="tab" aria-selected="false" style="--dot:#3DD6A3"><h3><i></i>Jedes Format, jede Plattform</h3><p>16:9, 9:16, 1:1, 4:3 oder 3:4 – für YouTube, TikTok, Reels und Spotify Canvas.</p><div class="bar-prog"><i></i></div></button>
+      </div>
+      <div>
+        <div class="edit-stage">
+          <div class="edit-panel on" role="tabpanel" aria-label="Songtext-Editor">
+            <img class="lyr-frame" src="/features/music-visualizer/assets/demo/lyric-frame.jpg" alt="Vorschau der Lyric-Video-Vorlage Brat-Typo im Editor des Tunee Music Visualizer" loading="lazy">
+            <div class="lyr-card" aria-hidden="true">
+              <div class="hd">Angezeigte Liedtexte <small>Original-Liedtexte</small></div>
+              <div class="lyr-row"><span class="t">00:09.40 – 00:10.70</span><span>Count to nine</span></div>
+              <div class="lyr-row"><span class="t">00:10.70 – 00:11.60</span><span>Pulse line</span></div>
+              <div class="lyr-row"><span class="t">00:11.60 – 00:12.50</span><span>pulse line</span></div>
+              <div class="lyr-row on"><span class="t">00:12.50 – 00:15.10</span><span class="w" id="typeLine">draw me on the beat tonight</span></div>
+              <div class="lyr-row"><span class="t">00:17.80 – 00:18.90</span><span>High low</span></div>
+              <div class="lyr-row"><span class="t">00:18.90 – 00:19.80</span><span>middle ground</span></div>
+              <div class="lyr-row"><span class="t">00:19.80 – 00:22.40</span><span>every part of me is sound</span></div>
+            </div>
+          </div>
+          <div class="edit-panel" role="tabpanel" aria-label="Farben bearbeiten"><video data-src="/features/music-visualizer/assets/demo/colors.mp4" muted loop playsinline aria-label="Die Vorlage Streifen-Typo wechselt von Grün zu Rot, Lila und Blau"></video></div>
+          <div class="edit-panel" role="tabpanel" aria-label="Foto austauschen">
+            <div class="ba" id="ba">
+              <img src="/features/music-visualizer/assets/demo/image-after.jpg" alt="Audio-Spektrum-Vorlage Geschmolzener Goldring mit hochgeladenem Cover-Bild" loading="lazy">
+              <img class="before" src="/features/music-visualizer/assets/demo/image-before.jpg" alt="Audio-Spektrum-Vorlage Geschmolzener Goldring mit Standard-Porträt" loading="lazy">
+              <span class="line"></span><span class="knob">‹ ›</span>
+              <span class="lbl l">Vorlagen-Standard</span><span class="lbl r">Dein Foto</span>
+              <input type="range" min="0" max="100" value="50" aria-label="Vorlagen-Standard mit deinem Foto vergleichen">
+            </div>
+          </div>
+          <div class="edit-panel" role="tabpanel" aria-label="Seitenverhältnisse">
+            <div class="ar" id="ar">
+              <div class="ar-pills" aria-hidden="true"><span>16:9</span><span>9:16</span><span>1:1</span><span>4:3</span><span>3:4</span></div>
+              <div class="ar-frame"><img src="/features/music-visualizer/assets/covers/crimson-spectrum-ring.jpg" alt="Music Visualizer Karmesinroter Spektralring in verschiedenen Formaten für unterschiedliche Plattformen" loading="lazy"></div>
+              <div class="ar-plat" id="arPlat">YouTube</div>
+            </div>
+          </div>
+        </div>
+        <p class="edit-note">Farb- und Fotooptionen hängen von der Vorlage ab. Songtext, Titel und Künstler lassen sich bei jeder Vorlage bearbeiten.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. HOW IT WORKS · 埋词：how to make a music visualizer, music visualizer maker -->
+<section class="block" id="how">
+  <div class="wrap">
+    <div class="sec-head"><h2>Music Visualizer erstellen – in 3 Schritten</h2></div>
+    <ol class="steps">
+      <li class="step" style="--tint:var(--t-violet);--ink:var(--violet)">
+        <div class="sv"><div class="upl"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><div style="flex:1;min-width:0"><div class="nm">my-new-single.mp3</div><div class="wv"><i style="--n:0;--h:8"></i><i style="--n:1;--h:14"></i><i style="--n:2;--h:20"></i><i style="--n:3;--h:12"></i><i style="--n:4;--h:18"></i><i style="--n:5;--h:24"></i><i style="--n:6;--h:10"></i><i style="--n:7;--h:16"></i><i style="--n:8;--h:22"></i><i style="--n:9;--h:13"></i><i style="--n:10;--h:19"></i><i style="--n:11;--h:9"></i><i style="--n:12;--h:15"></i><i style="--n:13;--h:21"></i><i style="--n:14;--h:11"></i><i style="--n:15;--h:17"></i><i style="--n:16;--h:23"></i><i style="--n:17;--h:12"></i><i style="--n:18;--h:18"></i><i style="--n:19;--h:8"></i><i style="--n:20;--h:14"></i><i style="--n:21;--h:20"></i><i style="--n:22;--h:10"></i><i style="--n:23;--h:16"></i></div></div></div></div>
+        <div class="sn">SCHRITT 01</div><h3>Song hinzufügen</h3><p>Lade einen Track hoch oder nimm einen, den du mit Tunee gemacht hast.</p></li>
+      <li class="step" style="--tint:var(--t-pink);--ink:var(--pink)">
+        <div class="sv"><div class="fan"><img src="/features/music-visualizer/assets/covers/molten-gold-halo.jpg" alt="" loading="lazy"><img src="/features/music-visualizer/assets/covers/now-playing-wave.jpg" alt="" loading="lazy"><img src="/features/music-visualizer/assets/covers/brat-typography.jpg" alt="" loading="lazy"></div></div>
+        <div class="sn">SCHRITT 02</div><h3>Vorlage und Format wählen</h3><p>Lyrics, Spektrum, Player oder Beat-Typo – in 16:9, 9:16, 1:1, 4:3 oder 3:4.</p></li>
+      <li class="step" style="--tint:var(--t-amber);--ink:var(--amber)">
+        <div class="sv"><div class="exp">
+          <div class="exp-row"><span class="t">00:12.50</span><span class="w">draw me on the beat tonight</span></div>
+          <div class="exp-sw"><i style="background:#7C5EFF"></i><i style="background:#FF6FB5"></i><i style="background:#FFB547"></i><i style="background:#3DD6A3"></i></div>
+          <div class="exp-btn"><span>Exportieren</span><b></b></div>
+        </div></div>
+        <div class="sn">SCHRITT 03</div><h3>Bearbeiten und exportieren</h3><p>Korrigiere deinen Songtext, füge Titel und Künstler hinzu und exportiere ein Video mit bis zu 6 Minuten Länge.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 7. WHY · 埋词：free music visualizer, music visualizer for youtube, spotify canvas, lyric video editor -->
+<section class="block" id="why">
+  <div class="wrap">
+    <div class="sec-head"><h2>Warum Tunee für deinen Music Visualizer?</h2></div>
+    <div class="stats">
+      <div class="stat" style="--tint:var(--t-violet);--ink:var(--violet)"><div class="num">10</div><h3>Gratis-Videos</h3><p>Deine ersten 10 Videos gehen auf uns.</p></div>
+      <div class="stat" style="--tint:var(--t-mint);--ink:var(--mint)"><div class="num">Gratis</div><h3>0 Credits für Gratis-Vorlagen</h3><p>Auch nachdem deine 10 Gratis-Videos aufgebraucht sind.</p></div>
+      <div class="stat" style="--tint:var(--t-amber);--ink:var(--amber)"><div class="num">6<small>Min.</small></div><h3>Pro Video</h3><p>Lang genug für eine komplette Single.</p></div>
+      <div class="stat" style="--tint:var(--t-sky);--ink:var(--sky)"><div class="num">5</div><h3>Seitenverhältnisse</h3><p>YouTube, TikTok, Reels und Spotify Canvas aus einem Song.</p></div>
+      <div class="stat" style="--tint:var(--t-pink);--ink:var(--pink)"><div class="num">HD</div><h3>Für Mitglieder</h3><p>Kein Wasserzeichen, keine Auflösungsgrenze.</p></div>
+      <div class="stat" style="--tint:var(--t-gold);--ink:var(--gold)"><div class="num">Jede Zeile</div><h3>Songtext-Editor</h3><p>Korrigiere jede Zeile und ihr Timing.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. WHO · 埋词：music visualizer for youtube, type beat video, lofi video, slowed reverb video, nightcore video -->
+<section class="block" id="who">
+  <div class="wrap">
+    <div class="sec-head"><h2>Gemacht für Musiker, Producer und Musikkanäle</h2></div>
+    <div class="who">
+      <div class="who-card" style="--tint:var(--t-violet);--ink:var(--violet)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4M8 22h8"/></svg></span><h3>Indie-Künstler</h3><p>Du bringst eine Single raus, hast aber kein Budget fürs Musikvideo? Mach zum Release-Tag ein Lyric-Video oder einen Audio Visualizer und poste dann eine Hochformat-Version auf TikTok, Reels und Spotify Canvas – alles aus demselben Song.</p></div>
+      <div class="who-card" style="--tint:var(--t-pink);--ink:var(--pink)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8v8M11 10v4M15 7v10M19 11v2"/></svg></span><h3>Beatmaker &amp; Producer</h3><p>Lade Type Beats mit einem cleanen, beat-synchronen Visualizer auf YouTube hoch. Bleib bei einem Look für deinen ganzen Katalog – so wirkt dein Kanal wie eine Marke statt wie ein Haufen Uploads.</p></div>
+      <div class="who-card" style="--tint:var(--t-mint);--ink:var(--mint)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><h3>Lofi- &amp; Chill-Kanäle</h3><p>Gib jedem Lofi-, Study- oder Sleep-Track ein eigenes Loop-Visual, statt immer dasselbe Standbild zu verwenden. Pixel-Szenen, sanfte Farbverläufe und Wellenform-Player passen perfekt zu langen Hörsessions.</p></div>
+      <div class="who-card" style="--tint:var(--t-amber);--ink:var(--amber)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg></span><h3>Edit- &amp; Remix-Kanäle</h3><p>Mach aus Slowed + Reverb-, Nightcore- und Sped-up-Edits Videos mit Spektrum-Ringen und bewegten Lyrics – genau die Visuals, die das Publikum von Music-Edit-Kanälen erwartet.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. COMPARE · 埋词：best free music visualizer -->
+<section class="block" id="compare">
+  <div class="wrap">
+    <div class="sec-head"><h2>Tunee im Vergleich zu anderen kostenlosen Music Visualizern</h2></div>
+    <table class="compare">
+      <thead><tr><th></th><th class="us"><span class="cmp-logo"><svg role="img" aria-label="Tunee" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="currentColor" version="1.1" width="96" height="32" viewBox="0 0 96 32"><g><g><g><g><g><path d="M18.38105546875,4.7529296875L18.38105546875,8.127859687499999L12.82588546875,8.127859687499999L12.82588546875,25.5998296875L8.64455546875,25.5998296875L8.64455546875,8.127859687499999L3.08935546875,8.127859687499999L3.08935546875,4.7529296875L18.38105546875,4.7529296875ZM36.74905546875,9.053729687499999L36.74905546875,25.5998296875L32.537855468749996,25.5998296875L32.537855468749996,23.5092296875Q31.73145546875,24.5844296875,30.43225546875,25.1966296875Q29.13305546875,25.8089296875,27.60985546875,25.8089296875Q25.66855546875,25.8089296875,24.17525546875,24.9876296875Q22.68185546875,24.1662296875,21.83065546875,22.5684296875Q20.97945546875,20.9705296875,20.97945546875,18.7604296875L20.97945546875,9.053729687499999L25.16085546875,9.053729687499999L25.16085546875,18.1630296875Q25.16085546875,20.1342296875,26.14645546875,21.1945296875Q27.13205546875,22.2548296875,28.83445546875,22.2548296875Q30.56665546875,22.2548296875,31.55225546875,21.1945296875Q32.537855468749996,20.1342296875,32.537855468749996,18.1630296875L32.537855468749996,9.053729687499999L36.74905546875,9.053729687499999ZM49.74105546875,8.814799687499999Q52.69785546875,8.814799687499999,54.51975546875,10.6814596875Q56.34165546875,12.548129687500001,56.34165546875,15.8932296875L56.34165546875,25.5998296875L52.16025546875,25.5998296875L52.16025546875,16.460629687500003Q52.16025546875,14.4894596875,51.17465546875,13.4291996875Q50.18905546875,12.3689296875,48.48665546875,12.3689296875Q46.75445546875,12.3689296875,45.75385546875,13.4291996875Q44.75335546875,14.4894596875,44.75335546875,16.460629687500003L44.75335546875,25.5998296875L40.57205546875,25.5998296875L40.57205546875,9.053729687499999L44.75335546875,9.053729687499999L44.75335546875,11.1145296875Q45.58965546875,10.0393296875,46.88885546875,9.4270596875Q48.18805546875,8.814799687499999,49.74105546875,8.814799687499999ZM75.39655546875,16.9684296875Q75.39655546875,17.8644296875,75.27705546875,18.5812296875L63.18115546875,18.5812296875Q63.33045546875,20.3732296875,64.43545546875,21.3886296875Q65.54055546875,22.4041296875,67.15335546875,22.4041296875Q69.48295546875,22.4041296875,70.46855546875,20.403029687500002L74.97845546875,20.403029687500002Q74.26165546875,22.7924296875,72.23065546875,24.3305296875Q70.19975546875,25.8686296875,67.24295546875,25.8686296875Q64.85365546874999,25.8686296875,62.95705546875,24.8084296875Q61.06055546875,23.7481296875,60.00025546875,21.8068296875Q58.94005546875,19.8654296875,58.94005546875,17.326829687500002Q58.94005546875,14.7582296875,59.98535546875,12.8169296875Q61.03065546875,10.8755996875,62.91225546875,9.8302596875Q64.79385546875,8.7849296875,67.24295546875,8.7849296875Q69.60245546875,8.7849296875,71.46905546875,9.8003996875Q73.33575546875,10.8158596875,74.36615546875,12.6825296875Q75.39655546875,14.5491996875,75.39655546875,16.9684296875ZM71.06585546875,15.7737296875Q71.03605546875,14.1609296875,69.90105546875,13.1902596875Q68.76615546875,12.2195996875,67.12345546875,12.2195996875Q65.57045546875,12.2195996875,64.51015546875,13.1603996875Q63.44985546875,14.1011996875,63.21095546875,15.7737296875L71.06585546875,15.7737296875ZM93.52565546875,16.9684296875Q93.52565546875,17.8644296875,93.40615546875,18.5812296875L81.31015546875,18.5812296875Q81.45945546875,20.3732296875,82.56455546875,21.3886296875Q83.66965546875,22.4041296875,85.28245546875,22.4041296875Q87.61205546875,22.4041296875,88.59765546875,20.403029687500002L93.10745546875,20.403029687500002Q92.39065546875,22.7924296875,90.35975546875,24.3305296875Q88.32885546875,25.8686296875,85.37205546875,25.8686296875Q82.98265546875,25.8686296875,81.08615546875,24.8084296875Q79.18965546875,23.7481296875,78.12935546875,21.8068296875Q77.06915546875,19.8654296875,77.06915546875,17.326829687500002Q77.06915546875,14.7582296875,78.11445546875,12.8169296875Q79.15975546875,10.8755996875,81.04135546875,9.8302596875Q82.92295546875,8.7849296875,85.37205546875,8.7849296875Q87.73145546875,8.7849296875,89.59815546875,9.8003996875Q91.46485546875,10.8158596875,92.49525546875,12.6825296875Q93.52565546875,14.5491996875,93.52565546875,16.9684296875ZM89.19495546875,15.7737296875Q89.16505546875,14.1609296875,88.03015546875,13.1902596875Q86.89525546875,12.2195996875,85.25255546875,12.2195996875Q83.69945546875,12.2195996875,82.63925546875,13.1603996875Q81.57895546875,14.1011996875,81.34005546875,15.7737296875L89.19495546875,15.7737296875Z" fill="currentColor" fill-opacity="1"/></g></g></g></g></g></svg></span></th><th>Typische kostenlose Visualizer-Tools</th></tr></thead>
+      <tbody>
+        <tr><td>Gratis-Videos</td><td class="us">10 zum Start</td><td class="them">Oft nur einfache Vorlagen</td></tr>
+        <tr><td>Gratis-Vorlagen danach</td><td class="us">Weiterhin 0 Credits</td><td class="them">Oft mit Tages- oder Monatslimit</td></tr>
+        <tr><td>Seitenverhältnisse</td><td class="us">16:9, 9:16, 1:1, 4:3, 3:4</td><td class="them">Oft nur Querformat</td></tr>
+        <tr><td>Songtext bearbeiten</td><td class="us">Zeile für Zeile, mit Timing</td><td class="them">Unterschiedlich</td></tr>
+        <tr><td>Lyric-, Loop-, Spektrum- &amp; Player-Formate</td><td class="us">Alles an einem Ort</td><td class="them">Meist separate Tools</td></tr>
+        <tr><td>Wasserzeichen bei Gratis-Exporten</td><td class="us">Kleines Eck-Logo, für Mitglieder entfernbar</td><td class="them">Oft ja</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 10. FAQ -->
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head"><h2>Music Visualizer – FAQ</h2></div>
+    <div class="faq"><details open><summary>Ist dieser Music Visualizer wirklich kostenlos?</summary><div class="a">Ja. Jedes Konto bekommt zum Start 10 Gratis-Videos, und kostenlose Vorlagen kosten 0 Credits – auch nachdem diese 10 aufgebraucht sind. Kostenlose Exporte haben eine Auflösungsgrenze und ein kleines Tunee-Wasserzeichen. Mitglieder exportieren ohne Wasserzeichen und ohne Auflösungsgrenze.</div></details><details><summary>Wie lang darf mein Visualizer-Video sein?</summary><div class="a">Bis zu 6 Minuten pro Video – genug für eine komplette Single. Für ein Spotify Canvas oder einen kurzen Loop wählst du einfach ein paar Sekunden.</div></details><details><summary>Kann ich hier ein Lyric-Video oder ein Loop-Video erstellen?</summary><div class="a">Ja. Wähle eine Lyric-Video-Vorlage, um deinen Songtext ins Bild zu bringen. Für einen Loop nimmst du eine beliebige Vorlage und stellst eine kurze Länge ein – praktisch für Spotify Canvas, Reels und Hintergrundvideos. Du kannst auch aus einer MP3 und einem Cover-Bild ein Audio-Spektrum-Video machen.</div></details><details><summary>Kann ich einen Music Visualizer im Hochformat für TikTok oder Spotify Canvas erstellen?</summary><div class="a">Ja. Jede Vorlage exportiert in 16:9, 9:16, 1:1, 4:3 oder 3:4 – so machst du aus demselben Song eine Querformat-Version für YouTube und eine Hochformat-Version für TikTok, Reels oder Spotify Canvas.</div></details><details><summary>Was ist der beste Music Visualizer für YouTube?</summary><div class="a">Für ganze Songs ist ein Audio-Spektrum- oder Wellenform-Visualizer über deinem Cover der Klassiker. Bei neuen Releases hält ein Lyric-Video die Zuschauer meist länger dran. Beides kannst du hier kostenlos erstellen.</div></details><details><summary>Was ist ein Visualizer in der Musik?</summary><div class="a">Ein Visualizer ist ein Video, das auf den Klang eines Songs reagiert – Balken, Wellen oder Formen, die sich mit dem Beat bewegen. Künstler nutzen Visualizer, um reine Audio-Tracks auf Videoplattformen zu posten, ohne ein Musikvideo zu drehen.</div></details></div>
+  </div>
+</section>
+
+<!-- 11. FINAL CTA -->
+<section class="final">
+  <div class="halo" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2>An deinem Song scrollt keiner mehr vorbei</h2>
+    <p>Erstelle deinen ersten kostenlosen Music Visualizer in wenigen Minuten. Gratis-Vorlagen kosten immer 0 Credits.</p>
+    <a class="btn btn-primary" href="https://www.tunee.ai/de/sign-up?redirect=%2Fde%2Fhome%2Fai-music-visualizer">Kostenlos loslegen</a>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-logo" id="footLogo"><svg class="foot-word" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 847.84 197.96" role="img" aria-label="Tunee"><path fill="#FFF" d="M143.36 0v31.64H91.28v163.8h-39.2V31.64H0V0zm172.2 40.32v155.12h-39.480v-19.6q-7.56 10.08-19.74 15.82t-26.46 5.74q-18.2 0-32.2-7.7t-21.98-22.68-7.98-35.7v-91h39.2v85.4q0 18.48 9.24 28.420t25.2 9.94q16.24 0 25.48-9.94t9.24-28.42v-85.4zm121.8-2.24q27.72 0 44.8 17.5t17.08 48.86v91h-39.2v-85.68q0-18.48-9.24-28.42t-25.2-9.94q-16.24 0-25.62 9.94t-9.38 28.42v85.68h-39.2V40.32h39.2v19.32q7.84-10.08 20.020-15.82t26.74-5.74m240.52 76.44q0 8.4-1.12 15.12h-113.4q1.4 16.8 11.76 26.32t25.48 9.52q21.84 0 31.08-18.76h42.28q-6.72 22.4-25.76 36.82t-46.76 14.42q-22.4 0-40.18-9.94t-27.72-28.14-9.94-42q0-24.08 9.8-42.28t27.44-28 40.6-9.8q22.12 0 39.62 9.52t27.16 27.02 9.66 40.18m-40.6-11.2Q637 88.2 626.36 79.1T600.32 70q-14.56 0-24.5 8.82t-12.18 24.5zm210.56 11.2q0 8.4-1.12 15.12h-113.4q1.4 16.8 11.76 26.32t25.48 9.52q21.84 0 31.08-18.76h42.28q-6.72 22.4-25.76 36.82t-46.76 14.42q-22.4 0-40.18-9.94t-27.72-28.14-9.94-42q0-24.08 9.8-42.28t27.44-28 40.6-9.8q22.12 0 39.62 9.52t27.16 27.02 9.66 40.18m-40.6-11.2q-.28-15.12-10.92-24.22T770.28 70q-14.56 0-24.5 8.82t-12.18 24.5z"/></svg><i class="eye eye-l"></i><i class="eye eye-r"></i></div>
+    <div class="foot-grid">
+      <div><h4>Ressource</h4><a href="https://www.tunee.ai/de/about-us">Über uns</a><a href="https://www.tunee.ai/de/customer-stories">Kundenreferenzen</a><a href="https://www.tunee.ai/de/creator-program">Creator-Programm</a><a href="https://www.tunee.ai/de/affiliate">Partnerprogramm</a><a href="https://www.tunee.ai/de/events">Veranstaltungen</a></div>
+      <div><h4>Funktionen</h4><a href="https://www.tunee.ai/de/music-agent">KI-Musik-Agent</a><a href="https://www.tunee.ai/de/features/music-video-generator">Musikvideo</a><a href="https://www.tunee.ai/de/features/music-visualizer" aria-current="page">Music Visualizer</a><a href="https://www.tunee.ai/de/features/lip-sync">Lippensynchronisation</a><a href="https://www.tunee.ai/de/features/motion-control">Bewegungssteuerung</a><a href="https://www.tunee.ai/de/models">Modelle</a><a href="https://www.tunee.ai/de/home/mcp">Tunee MCP</a></div>
+      <div><h4>Richtlinien</h4><a href="https://www.tunee.ai/de/terms-of-service">Nutzungsbedingungen</a><a href="https://www.tunee.ai/de/privacy-policy">Datenschutzrichtlinie</a><a href="https://www.tunee.ai/de/user-content-compliance">Nutzungsvereinbarung für Inhalte</a></div>
+      <div><h4>Andere</h4><a href="https://www.tunee.ai/de/download">Herunterladen</a><a href="https://www.tunee.ai/de/feedback">Feedback</a><a href="https://www.tunee.ai/de/faq">FAQ</a></div>
+      <div class="foot-side"><div class="foot-social"><a href="https://www.youtube.com/@tunee_aiagent" aria-label="YouTube" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://x.com/tunee_ai" aria-label="X" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://www.instagram.com/tunee_aiagent/" aria-label="Instagram" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a><a href="https://www.tiktok.com/@tunee_ai" aria-label="TikTok" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://discord.com/invite/kMUxRTuZhd" aria-label="Discord" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189z"/></svg></a></div><p class="foot-copy">Copyright© 2026 Tunee</p></div>
+    </div>
+    <p class="foot-op">Betrieben von Qustar Technology PTE. LTD. (Singapore)</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Tunee Music Visualizer", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "url": "https://www.tunee.ai/de/features/music-visualizer", "description": "Kostenloser Music-Visualizer-Maker. Mach aus jedem Song ein Lyric-Video, Loop-Video oder Audio-Spektrum-Video.", "inLanguage": "de", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Tunee", "url": "https://www.tunee.ai"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Music Visualizer erstellen – in 3 Schritten", "step": [{"@type": "HowToStep", "position": 1, "name": "Song hinzufügen", "text": "Lade einen Track hoch oder wähle einen, den du mit Tunee gemacht hast."}, {"@type": "HowToStep", "position": 2, "name": "Vorlage und Format wählen", "text": "Wähle eine Vorlage – Lyrics, Audio-Spektrum, Music Player oder Beat-Typo – und das Format 16:9, 9:16, 1:1, 4:3 oder 3:4."}, {"@type": "HowToStep", "position": 3, "name": "Bearbeiten und exportieren", "text": "Bearbeite deinen Songtext, füge Titel und Künstler hinzu und ändere bei ausgewählten Vorlagen die Farben oder füge ein eigenes Foto ein. Exportiere ein Video mit bis zu 6 Minuten Länge."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist dieser Music Visualizer wirklich kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Jedes Konto bekommt zum Start 10 Gratis-Videos, und kostenlose Vorlagen kosten 0 Credits – auch nachdem diese 10 aufgebraucht sind. Kostenlose Exporte haben eine Auflösungsgrenze und ein kleines Tunee-Wasserzeichen. Mitglieder exportieren ohne Wasserzeichen und ohne Auflösungsgrenze."}}, {"@type": "Question", "name": "Wie lang darf mein Visualizer-Video sein?", "acceptedAnswer": {"@type": "Answer", "text": "Bis zu 6 Minuten pro Video – genug für eine komplette Single. Für ein Spotify Canvas oder einen kurzen Loop wählst du einfach ein paar Sekunden."}}, {"@type": "Question", "name": "Kann ich hier ein Lyric-Video oder ein Loop-Video erstellen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Wähle eine Lyric-Video-Vorlage, um deinen Songtext ins Bild zu bringen. Für einen Loop nimmst du eine beliebige Vorlage und stellst eine kurze Länge ein – praktisch für Spotify Canvas, Reels und Hintergrundvideos. Du kannst auch aus einer MP3 und einem Cover-Bild ein Audio-Spektrum-Video machen."}}, {"@type": "Question", "name": "Kann ich einen Music Visualizer im Hochformat für TikTok oder Spotify Canvas erstellen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Jede Vorlage exportiert in 16:9, 9:16, 1:1, 4:3 oder 3:4 – so machst du aus demselben Song eine Querformat-Version für YouTube und eine Hochformat-Version für TikTok, Reels oder Spotify Canvas."}}, {"@type": "Question", "name": "Was ist der beste Music Visualizer für YouTube?", "acceptedAnswer": {"@type": "Answer", "text": "Für ganze Songs ist ein Audio-Spektrum- oder Wellenform-Visualizer über deinem Cover der Klassiker. Bei neuen Releases hält ein Lyric-Video die Zuschauer meist länger dran. Beides kannst du hier kostenlos erstellen."}}, {"@type": "Question", "name": "Was ist ein Visualizer in der Musik?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Visualizer ist ein Video, das auf den Klang eines Songs reagiert – Balken, Wellen oder Formen, die sich mit dem Beat bewegen. Künstler nutzen Visualizer, um reine Audio-Tracks auf Videoplattformen zu posten, ohne ein Musikvideo zu drehen."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tunee", "item": "https://www.tunee.ai/de"}, {"@type": "ListItem", "position": 2, "name": "Funktionen", "item": "https://www.tunee.ai/de/features"}, {"@type": "ListItem", "position": 3, "name": "Kostenloser Music Visualizer", "item": "https://www.tunee.ai/de/features/music-visualizer"}]}</script>
+
+<script>
+/* nav background on scroll */
+(function(){var n=document.getElementById('nav');function f(){n.classList.toggle('scrolled',scrollY>8)}addEventListener('scroll',f,{passive:true});f();})();
+
+
+/* hero title: if one word is wider than the screen (long German / Russian words), shrink until it fits */
+(function(){var b=document.querySelector('.hero h1 .big');if(!b)return;
+  function fit(){b.style.fontSize='';var f=parseFloat(getComputedStyle(b).fontSize),n=0;while(b.scrollWidth>b.clientWidth+1&&f>20&&n<40){f-=2;n++;b.style.fontSize=f+'px'}}
+  fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);})();
+/* language menu */
+(function(){var l=document.getElementById('lang'),b=l.querySelector('.lang-btn');
+  b.addEventListener('click',function(e){e.stopPropagation();var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  document.addEventListener('click',function(){l.classList.remove('open');b.setAttribute('aria-expanded','false')});})();
+/* footer logo eyes follow the mouse, same as tunee.ai home */
+(function(){var l=document.getElementById('footLogo');if(!l)return;addEventListener('mousemove',function(e){l.style.setProperty('--ex',(30*(e.clientX/innerWidth)*2.5)+'px')},{passive:true});})();
+/* asset lookup: the offline build swaps file paths for inlined data */
+function asset(p){return (window.__A&&window.__A[p])||p}
+
+/* tutorial video: big play button, then native controls */
+(function(){
+  var f=document.getElementById('tour'),v=f.querySelector('video');
+  f.querySelector('.play').addEventListener('click',function(){f.classList.add('playing');v.controls=true;v.play().catch(function(){})});
+})();
+
+/* template rows: arrows + drag to scroll */
+document.querySelectorAll('.tpl-group').forEach(function(g){
+  var t=g.querySelector('.tpl-track'),p=g.querySelector('[data-dir="-1"]'),n=g.querySelector('[data-dir="1"]');
+  function upd(){p.disabled=t.scrollLeft<4;n.disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4}
+  [p,n].forEach(function(b){b.addEventListener('click',function(){t.scrollBy({left:+b.dataset.dir*(t.clientWidth*.8),behavior:'smooth'})})});
+  t.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+  var down=false,sx=0,sl=0,moved=0;
+  t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;down=true;moved=0;sx=e.clientX;sl=t.scrollLeft});
+  addEventListener('pointermove',function(e){if(!down)return;var d=e.clientX-sx;moved=Math.max(moved,Math.abs(d));if(moved>5)t.classList.add('dragging');t.scrollLeft=sl-d});
+  addEventListener('pointerup',function(){if(!down)return;down=false;setTimeout(function(){t.classList.remove('dragging')},0)});
+  t.addEventListener('click',function(e){if(moved>5){e.preventDefault();e.stopPropagation()}},true);
+});
+
+/* lyric line: retype the highlighted line */
+var typeLyric=(function(){
+  var el=document.getElementById('typeLine'),full=el.textContent,keep='draw me on the beat',timer;
+  return function(){clearTimeout(timer);var s=full,phase=0;
+    (function step(){
+      if(phase===0){s=s.slice(0,-1);el.textContent=s;if(s.length<=keep.length)phase=1;timer=setTimeout(step,phase?380:70)}
+      else if(s.length<full.length){s=full.slice(0,s.length+1);el.textContent=s;timer=setTimeout(step,95)}
+    })()}
+})();
+
+/* before / after: drag, plus a short sweep when the tab opens */
+var ba=document.getElementById('ba'),baIn=ba.querySelector('input'),baAnim;
+baIn.addEventListener('input',function(){cancelAnimationFrame(baAnim);ba.style.setProperty('--x',baIn.value+'%')});
+function sweep(){cancelAnimationFrame(baAnim);var t0=performance.now();
+  (function f(now){var k=Math.min(1,(now-t0)/2600),x=k<.45?85-75*(k/.45):10+40*((k-.45)/.55);x=Math.round(x);ba.style.setProperty('--x',x+'%');baIn.value=x;if(k<1)baAnim=requestAnimationFrame(f)})(t0)}
+
+/* template cards: play the preview muted on hover */
+document.querySelectorAll('.tpl').forEach(function(a){
+  var v=a.querySelector('video');if(!v)return;
+  a.addEventListener('mouseenter',function(){if(!v.src)v.src=asset(v.dataset.src);v.currentTime=0;v.play().then(function(){a.classList.add('playing')}).catch(function(){})});
+  a.addEventListener('mouseleave',function(){a.classList.remove('playing');v.pause()});
+});
+
+/* swipe cue: on small screens each row nudges sideways once when it first comes into view */
+if(matchMedia('(max-width:767px)').matches&&'IntersectionObserver' in window){
+  var nio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;nio.unobserve(t);
+    t.style.scrollSnapType='none';setTimeout(function(){t.scrollTo({left:56,behavior:'smooth'});setTimeout(function(){t.scrollTo({left:0,behavior:'smooth'});setTimeout(function(){t.style.scrollSnapType=''},600)},520)},300)})},{threshold:.6});
+  document.querySelectorAll('.tpl-track').forEach(function(t){nio.observe(t)});
+}
+/* touch: play the preview of the card that is mostly in view */
+if(matchMedia('(hover:none)').matches&&'IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){var a=e.target,v=a.querySelector('video');if(!v)return;
+    if(e.intersectionRatio>.75){if(!v.src)v.src=asset(v.dataset.src);v.play().then(function(){a.classList.add('playing')}).catch(function(){})}
+    else{a.classList.remove('playing');v.pause()}})},{threshold:[0,.75,1]});
+  document.querySelectorAll('.tpl').forEach(function(a){io.observe(a)});
+}
+/* aspect-ratio visual: step through the five sizes */
+var arTimer=null,arStep=(function(){
+  var ar=document.getElementById('ar'),pills=ar.querySelectorAll('.ar-pills span'),plat=document.getElementById('arPlat'),k=0,
+      W=['64%','20.25%','36%','48%','27%'],P=["YouTube", "TikTok · Reels · Spotify Canvas", "Instagram-Feed", "Klassisch 4:3", "Hochformat-Posts"];
+  return function(reset){if(reset)k=0;ar.style.setProperty('--w',W[k]);plat.textContent=P[k];pills.forEach(function(p,j){p.classList.toggle('on',j===k)});k=(k+1)%5}
+})();
+function startAR(){clearInterval(arTimer);arStep(true);arTimer=setInterval(arStep,1300)}
+function stopAR(){clearInterval(arTimer)}
+
+/* edit tabs: auto-advance, pause when out of view */
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.edit-tab')),panels=[].slice.call(document.querySelectorAll('.edit-panel'));
+  var i=0,start=0,dur=6500,visible=false,shown=false;
+  function show(k){i=k;tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===k);var b=t.querySelector('.bar-prog i');if(b)b.style.width='0'});
+    panels.forEach(function(p,j){p.classList.toggle('on',j===k);var v=p.querySelector('video');if(!v)return;
+      if(j===k){if(!v.src)v.src=asset(v.dataset.src);v.currentTime=0;v.play().catch(function(){})}else v.pause()});
+    if(k===0)typeLyric();if(k===2)sweep();if(k===3)startAR();else stopAR();
+    start=performance.now()}
+  function tick(now){var bar=tabs[i].querySelector('.bar-prog i');
+    if(visible){var pr=Math.min(1,(now-start)/dur);bar.style.width=(pr*100)+'%';if(pr>=1)show((i+1)%tabs.length)}
+    else start=now-(parseFloat(bar.style.width)||0)/100*dur;
+    requestAnimationFrame(tick)}
+  tabs.forEach(function(t,j){t.addEventListener('click',function(){show(j)})});
+  var stage=document.querySelector('.edit-stage'),cap=document.createElement('p');cap.className='edit-cap';cap.setAttribute('aria-live','polite');stage.parentNode.insertBefore(cap,stage.nextSibling);
+  var _show=show;show=function(k){_show(k);cap.innerHTML=tabs[k].querySelector('p').innerHTML};
+  var sx=null,sy=0;stage.addEventListener('touchstart',function(e){if(e.target.closest('.ba')){sx=null;return}sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+  stage.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;
+    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.5)show((i+(dx<0?1:tabs.length-1))%tabs.length)},{passive:true});
+  new IntersectionObserver(function(e){visible=e[0].isIntersecting;if(visible&&!shown){shown=true;show(0)}}).observe(stage);
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
