@@ -293,6 +293,7 @@ section.block{padding:128px 0 0}
 
 /* ---------- Formats ---------- */
 .fmts{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+div.fm{cursor:default}
 .fm{position:relative;min-height:224px;padding:22px 22px 24px;border-radius:20px;overflow:hidden;color:#fff;isolation:isolate;display:flex;flex-direction:column;
   background:linear-gradient(150deg,var(--a),var(--b));box-shadow:0 18px 36px -18px var(--a);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
 .fm::before{content:"";position:absolute;width:180px;height:180px;right:-60px;top:-70px;border-radius:50%;background:rgba(255,255,255,.22);z-index:-1}
@@ -613,11 +614,11 @@ section.block{padding:128px 0 0}
   <div class="wrap">
     <div class="sec-head"><h2>Tous les formats de visualiseur dont les musiciens ont besoin</h2></div>
     <div class="fmts">
-      <a class="fm" href="/fr/features/music-visualizer/lyric-video-maker" style="--a:#8B6BFF;--b:#C86BFF"><span class="kw">Créer une vidéo lyrics</span><h3>Vidéos lyrics</h3><p>Affichez vos paroles à l’écran et modifiez chaque ligne.</p><span class="go">→</span></a>
-      <a class="fm" href="/fr/features/music-visualizer/audio-to-video" style="--a:#FF8A3D;--b:#FFC24A"><span class="kw">Audio en vidéo</span><h3>MP3 en vidéo</h3><p>Un MP3 et une pochette deviennent une vidéo animée.</p><span class="go">→</span></a>
-      <a class="fm" href="/fr/features/music-visualizer/loop-video" style="--a:#14B8A6;--b:#5BE3B0"><span class="kw">Vidéo en boucle</span><h3>Spotify Canvas &amp; boucles</h3><p>Des boucles courtes pour Canvas, Reels ou fonds vidéo.</p><span class="go">→</span></a>
-      <a class="fm" href="/fr/features/music-visualizer/music-player-video" style="--a:#3B82F6;--b:#6FC3FF"><span class="kw">Lecteur de musique</span><h3>Vidéos Now Playing</h3><p>Votre pochette dans une carte de lecteur, en rythme.</p><span class="go">→</span></a>
-      <a class="fm" href="/fr/features/music-visualizer/type-beat-video" style="--a:#FF4F9A;--b:#FF8BC0"><span class="kw">Vidéo type beat</span><h3>Vidéos de beats</h3><p>Des visuels calés sur le beat pour vos type beats.</p><span class="go">→</span></a>
+      <div class="fm" data-sub="lyric-video-maker" style="--a:#8B6BFF;--b:#C86BFF"><span class="kw">Créer une vidéo lyrics</span><h3>Vidéos lyrics</h3><p>Affichez vos paroles à l’écran et modifiez chaque ligne.</p></div>
+      <div class="fm" data-sub="audio-to-video" style="--a:#FF8A3D;--b:#FFC24A"><span class="kw">Audio en vidéo</span><h3>MP3 en vidéo</h3><p>Un MP3 et une pochette deviennent une vidéo animée.</p></div>
+      <div class="fm" data-sub="loop-video" style="--a:#14B8A6;--b:#5BE3B0"><span class="kw">Vidéo en boucle</span><h3>Spotify Canvas &amp; boucles</h3><p>Des boucles courtes pour Canvas, Reels ou fonds vidéo.</p></div>
+      <div class="fm" data-sub="music-player-video" style="--a:#3B82F6;--b:#6FC3FF"><span class="kw">Lecteur de musique</span><h3>Vidéos Now Playing</h3><p>Votre pochette dans une carte de lecteur, en rythme.</p></div>
+      <div class="fm" data-sub="type-beat-video" style="--a:#FF4F9A;--b:#FF8BC0"><span class="kw">Vidéo type beat</span><h3>Vidéos de beats</h3><p>Des visuels calés sur le beat pour vos type beats.</p></div>
     </div>
   </div>
 </section>

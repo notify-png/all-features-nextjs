@@ -293,6 +293,7 @@ section.block{padding:128px 0 0}
 
 /* ---------- Formats ---------- */
 .fmts{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+div.fm{cursor:default}
 .fm{position:relative;min-height:224px;padding:22px 22px 24px;border-radius:20px;overflow:hidden;color:#fff;isolation:isolate;display:flex;flex-direction:column;
   background:linear-gradient(150deg,var(--a),var(--b));box-shadow:0 18px 36px -18px var(--a);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
 .fm::before{content:"";position:absolute;width:180px;height:180px;right:-60px;top:-70px;border-radius:50%;background:rgba(255,255,255,.22);z-index:-1}
@@ -613,11 +614,11 @@ section.block{padding:128px 0 0}
   <div class="wrap">
     <div class="sec-head"><h2>音樂人需要的視覺化格式，一應俱全</h2></div>
     <div class="fmts">
-      <a class="fm" href="/zh-HK/features/music-visualizer/lyric-video-maker" style="--a:#8B6BFF;--b:#C86BFF"><span class="kw">歌詞影片製作</span><h3>歌詞影片</h3><p>歌詞放上畫面，每一行都可以改。</p><span class="go">→</span></a>
-      <a class="fm" href="/zh-HK/features/music-visualizer/audio-to-video" style="--a:#FF8A3D;--b:#FFC24A"><span class="kw">音訊轉影片</span><h3>MP3 轉影片</h3><p>一個 MP3 加一張封面，就變成會動的影片。</p><span class="go">→</span></a>
-      <a class="fm" href="/zh-HK/features/music-visualizer/loop-video" style="--a:#14B8A6;--b:#5BE3B0"><span class="kw">循環影片</span><h3>Spotify Canvas 與循環影片</h3><p>適合 Canvas、Reels 或做背景的短循環。</p><span class="go">→</span></a>
-      <a class="fm" href="/zh-HK/features/music-visualizer/music-player-video" style="--a:#3B82F6;--b:#6FC3FF"><span class="kw">音樂播放器</span><h3>正在播放卡片</h3><p>你的封面放進播放器卡片，隨節拍而動。</p><span class="go">→</span></a>
-      <a class="fm" href="/zh-HK/features/music-visualizer/type-beat-video" style="--a:#FF4F9A;--b:#FF8BC0"><span class="kw">Type beat 影片</span><h3>Beat 影片</h3><p>卡點畫面，專為上傳 type beat 而設。</p><span class="go">→</span></a>
+      <div class="fm" data-sub="lyric-video-maker" style="--a:#8B6BFF;--b:#C86BFF"><span class="kw">歌詞影片製作</span><h3>歌詞影片</h3><p>歌詞放上畫面，每一行都可以改。</p></div>
+      <div class="fm" data-sub="audio-to-video" style="--a:#FF8A3D;--b:#FFC24A"><span class="kw">音訊轉影片</span><h3>MP3 轉影片</h3><p>一個 MP3 加一張封面，就變成會動的影片。</p></div>
+      <div class="fm" data-sub="loop-video" style="--a:#14B8A6;--b:#5BE3B0"><span class="kw">循環影片</span><h3>Spotify Canvas 與循環影片</h3><p>適合 Canvas、Reels 或做背景的短循環。</p></div>
+      <div class="fm" data-sub="music-player-video" style="--a:#3B82F6;--b:#6FC3FF"><span class="kw">音樂播放器</span><h3>正在播放卡片</h3><p>你的封面放進播放器卡片，隨節拍而動。</p></div>
+      <div class="fm" data-sub="type-beat-video" style="--a:#FF4F9A;--b:#FF8BC0"><span class="kw">Type beat 影片</span><h3>Beat 影片</h3><p>卡點畫面，專為上傳 type beat 而設。</p></div>
     </div>
   </div>
 </section>

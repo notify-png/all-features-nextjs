@@ -293,6 +293,7 @@ section.block{padding:128px 0 0}
 
 /* ---------- Formats ---------- */
 .fmts{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+div.fm{cursor:default}
 .fm{position:relative;min-height:224px;padding:22px 22px 24px;border-radius:20px;overflow:hidden;color:#fff;isolation:isolate;display:flex;flex-direction:column;
   background:linear-gradient(150deg,var(--a),var(--b));box-shadow:0 18px 36px -18px var(--a);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
 .fm::before{content:"";position:absolute;width:180px;height:180px;right:-60px;top:-70px;border-radius:50%;background:rgba(255,255,255,.22);z-index:-1}
@@ -613,11 +614,11 @@ section.block{padding:128px 0 0}
   <div class="wrap">
     <div class="sec-head"><h2>Todos los formatos de visualizador que necesitas</h2></div>
     <div class="fmts">
-      <a class="fm" href="/es/features/music-visualizer/lyric-video-maker" style="--a:#8B6BFF;--b:#C86BFF"><span class="kw">Creador de videos con letra</span><h3>Videos con letra</h3><p>Pon tu letra en pantalla y edita cada línea.</p><span class="go">→</span></a>
-      <a class="fm" href="/es/features/music-visualizer/audio-to-video" style="--a:#FF8A3D;--b:#FFC24A"><span class="kw">Audio a video</span><h3>MP3 a video</h3><p>Un MP3 y una portada se convierten en un video en movimiento.</p><span class="go">→</span></a>
-      <a class="fm" href="/es/features/music-visualizer/loop-video" style="--a:#14B8A6;--b:#5BE3B0"><span class="kw">Video en loop</span><h3>Spotify Canvas y loops</h3><p>Loops cortos para Canvas, Reels o fondos.</p><span class="go">→</span></a>
-      <a class="fm" href="/es/features/music-visualizer/music-player-video" style="--a:#3B82F6;--b:#6FC3FF"><span class="kw">Reproductor de música</span><h3>Videos de reproductor</h3><p>Tu portada en una tarjeta de reproductor, al ritmo.</p><span class="go">→</span></a>
-      <a class="fm" href="/es/features/music-visualizer/type-beat-video" style="--a:#FF4F9A;--b:#FF8BC0"><span class="kw">Video para type beat</span><h3>Videos para beats</h3><p>Visuales sincronizados con el beat para subir tus type beats.</p><span class="go">→</span></a>
+      <div class="fm" data-sub="lyric-video-maker" style="--a:#8B6BFF;--b:#C86BFF"><span class="kw">Creador de videos con letra</span><h3>Videos con letra</h3><p>Pon tu letra en pantalla y edita cada línea.</p></div>
+      <div class="fm" data-sub="audio-to-video" style="--a:#FF8A3D;--b:#FFC24A"><span class="kw">Audio a video</span><h3>MP3 a video</h3><p>Un MP3 y una portada se convierten en un video en movimiento.</p></div>
+      <div class="fm" data-sub="loop-video" style="--a:#14B8A6;--b:#5BE3B0"><span class="kw">Video en loop</span><h3>Spotify Canvas y loops</h3><p>Loops cortos para Canvas, Reels o fondos.</p></div>
+      <div class="fm" data-sub="music-player-video" style="--a:#3B82F6;--b:#6FC3FF"><span class="kw">Reproductor de música</span><h3>Videos de reproductor</h3><p>Tu portada en una tarjeta de reproductor, al ritmo.</p></div>
+      <div class="fm" data-sub="type-beat-video" style="--a:#FF4F9A;--b:#FF8BC0"><span class="kw">Video para type beat</span><h3>Videos para beats</h3><p>Visuales sincronizados con el beat para subir tus type beats.</p></div>
     </div>
   </div>
 </section>
