@@ -12,6 +12,8 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return {
       beforeFiles: [
+        { source: "/features/music-visualizer/:slug(audio-visualizer|lyric-video-maker|spotify-canvas-maker)", destination: "/features/music-visualizer/:slug/index.html" },
+        { source: "/:locale(ja|es|pt|fr|de|it|ko|ru|zh-CN|zh-HK)/features/music-visualizer/:slug(audio-visualizer|lyric-video-maker|spotify-canvas-maker)", destination: "/:locale/features/music-visualizer/:slug/index.html" },
         { source: "/features/_public/:path*", destination: "/:path*" },
         { source: "/features/music-visualizer", destination: "/features/music-visualizer/index.html" },
         { source: "/:locale(ja|es|pt|fr|de|it|ko|ru|zh-CN|zh-HK)/features/music-visualizer", destination: "/:locale/features/music-visualizer/index.html" },

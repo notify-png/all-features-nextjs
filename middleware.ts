@@ -5,7 +5,7 @@ import { routing } from "@/i18n/routing";
 const intlMiddleware = createMiddleware(routing);
 
 export default function middleware(request: NextRequest) {
-  if (/^\/(?:ja\/|es\/|pt\/|fr\/|de\/|it\/|ko\/|ru\/|zh-CN\/|zh-HK\/)?features\/music-visualizer$/.test(request.nextUrl.pathname)) {
+  if (/^\/(?:ja\/|es\/|pt\/|fr\/|de\/|it\/|ko\/|ru\/|zh-CN\/|zh-HK\/)?features\/music-visualizer(?:\/(?:audio-visualizer|lyric-video-maker|spotify-canvas-maker))?$/.test(request.nextUrl.pathname)) {
     return NextResponse.next();
   }
   return intlMiddleware(request);
