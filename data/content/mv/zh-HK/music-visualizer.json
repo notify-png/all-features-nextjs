@@ -58,5 +58,9 @@
         "body": "明確告訴 Tunee 格式：「8 秒循環 Spotify Canvas，9:16 豎屏，無縫循環」。指定反應元素：「粒子密度回應低頻，高頻瞬態觸發顏色切換」。選擇一種動態原型——流體、粒子、幾何體或示波器——而非四者並用。Canvas 加入「微妙動作，適合重複觀看」；完整時長 YouTube 版本加入「配合編曲結構的大型積累」。Tunee 從一次生成同時渲染 16:9 和 9:16，一步到位覆蓋 YouTube 和 Canvas。"
       }
     ]
+  },
+  "linked_faq": {
+    "q": "也可以用範本製作音樂視覺化影片嗎？",
+    "a": "可以。這個頁面介紹的是用 AI 生成的視覺化影片。想直接用現成的設計，可以使用[免費音樂視覺化工具](/zh-HK/features/music-visualizer)；想製作頻譜柱或波形影片，可以試試[音訊視覺化](/zh-HK/features/music-visualizer/audio-visualizer)。"
   }
 }

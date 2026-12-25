@@ -58,5 +58,9 @@
         "body": "Tell Tunee the format explicitly: 'looping 8-second Spotify Canvas, 9:16 vertical, seamless loop'. Specify the reactive element: 'particle density responds to low-end, color shifts on high-end transients'. Pick one motion primitive - fluid, particle, geometry, or oscilloscope - not all four. Add 'subtle motion, holds for repeat viewing' for Canvas; 'big build matching arrangement' for full-length YouTube. Tunee renders 16:9 and 9:16 from one generation, so you get YouTube and Canvas in one pass."
       }
     ]
+  },
+  "linked_faq": {
+    "q": "Can I make a music visualizer from a template instead?",
+    "a": "Yes. This page is for visualizers generated with AI. To start from a ready-made design, use the [free music visualizer maker](/features/music-visualizer). For spectrum bars and waveforms, try the [audio visualizer](/features/music-visualizer/audio-visualizer)."
   }
 }

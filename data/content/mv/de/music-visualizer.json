@@ -58,5 +58,9 @@
         "body": "Sag Tunee das Format explizit: 'loopende 8-Sekunden-Spotify Canvas, 9:16 vertikal, nahtlose Schleife'. Das reaktive Element spezifizieren: 'Partikeldichte reagiert auf Bassfrequenzen, Farbwechsel bei Hochton-Transienten'. Wähle eine einzige Bewegungsprimitive — Fluid, Partikel, Geometrie oder Oszilloskop — nicht alle vier. Füge 'subtile Bewegung, hält für Wiederschauen' für Canvas hinzu; 'großer Aufbau passend zum Arrangement' für die volle YouTube-Länge. Tunee rendert 16:9 und 9:16 aus einer Generierung, du bekommst YouTube und Canvas in einem Durchgang."
       }
     ]
+  },
+  "linked_faq": {
+    "q": "Kann ich einen Music Visualizer auch mit einer Vorlage erstellen?",
+    "a": "Ja. Auf dieser Seite geht es um Visualizer, die mit KI generiert werden. Wenn Sie lieber mit einem fertigen Design starten, nutzen Sie den [kostenlosen Music Visualizer](/de/features/music-visualizer). Für Spektrum-Balken und Wellenformen gibt es den [Audio Visualizer](/de/features/music-visualizer/audio-visualizer)."
   }
 }

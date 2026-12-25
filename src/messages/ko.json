@@ -583,6 +583,8 @@
     "feature9Desc": "AI 기반의 다이내믹한 댄스 영상 생성",
     "feature10Name": "모션 컨트롤",
     "feature10Desc": "다이내믹한 영상 제작을 위한 정밀 AI 모션 컨트롤",
+    "feature11Name": "음악 비주얼라이저",
+    "feature11Desc": "템플릿으로 가사 영상, 루프 영상, 스펙트럼 영상 제작",
     "statsCount": "500,000+",
     "statsText": "명의 크리에이터가 이미 Tunee로 아이디어를 현실로 만들고 있습니다.",
     "stat1Label": "채팅으로 바로 제작",

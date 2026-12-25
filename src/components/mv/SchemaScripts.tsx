@@ -94,10 +94,10 @@ export default function SchemaScripts({ cfg, content, locale }: Props) {
   const faqPage = hasFaqs ? {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: content.faqs.map(f => ({
+    mainEntity: [...content.faqs, ...(content.linked_faq ? [content.linked_faq] : [])].map(f => ({
       '@type': 'Question',
       name: f.q,
-      acceptedAnswer: { '@type': 'Answer', text: f.a },
+      acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1') },
     })),
   } : null
 

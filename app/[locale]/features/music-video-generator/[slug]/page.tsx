@@ -385,6 +385,7 @@ const PAGE_CSS = `
 .mvs .faq-q::after { content: '+'; font-size: 18px; font-weight: 300; color: var(--t3); flex-shrink: 0; margin-left: 16px; }
 .mvs details[open] .faq-q::after { content: '−'; }
 .mvs .faq-a { font-size: 15px; color: var(--t2); padding: 0 24px 20px; max-width: 720px; line-height: 1.7; }
+.mvs .faq-a a { color: var(--ac); text-decoration: underline; text-underline-offset: 3px; }
 
 /* ── GALLERY ── */
 .mvs .gallery-grid {
@@ -1022,6 +1023,17 @@ export default async function LocaleSlugPage(
                     <div className="faq-a">{faq.a}</div>
                   </details>
                 ))}
+                {content.linked_faq && (
+                  <details className="faq-item rv">
+                    <summary className="faq-q">{content.linked_faq.q}</summary>
+                    <div className="faq-a">
+                      {content.linked_faq.a.split(/(\[[^\]]+\]\([^)]+\))/).map((part, i) => {
+                        const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+                        return link ? <a key={i} href={link[2]}>{link[1]}</a> : part
+                      })}
+                    </div>
+                  </details>
+                )}
               </div>
             </section>
           )}
