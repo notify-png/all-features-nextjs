@@ -99,7 +99,7 @@ export type FeatureSitemapPage = {
 export const FEATURE_SITEMAP_PAGES: readonly FeatureSitemapPage[] = [
   { path: "/features/music-visualizer/audio-visualizer", published: true, indexable: true, updatedAt: "2026-12-16" },
   { path: "/features/music-visualizer/lyric-video-maker", published: true, indexable: true, updatedAt: "2026-12-16" },
-  { path: "/features/music-visualizer/spotify-canvas-maker", published: true, indexable: true, updatedAt: "2026-12-16" },
+  { path: "/features/music-visualizer/spotify-canvas-maker", published: true, indexable: true, updatedAt: "2026-12-25" },
   { path: "/features/music-visualizer", published: true, indexable: true, updatedAt: "2026-12-25" },
   { path: "/features", published: true, indexable: true },
   { path: "/features/music-video-generator", published: true, indexable: true },
