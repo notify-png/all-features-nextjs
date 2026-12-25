@@ -58,5 +58,9 @@
         "body": "Di' a Tunee esplicitamente il formato: 'loop Spotify Canvas da 8 secondi, 9:16 verticale, loop senza interruzioni'. Specifica l'elemento reattivo: 'densità delle particelle risponde alle basse, il colore cambia sui transient degli acuti'. Scegli una primitiva di movimento — fluido, particella, geometria o oscilloscopio — non tutte e quattro. Aggiungi 'movimento sottile, regge per la visione ripetuta' per il Canvas; 'grande build che segue l'arrangiamento' per YouTube a formato completo. Tunee esegue il rendering 16:9 e 9:16 da una sola generazione, così ottieni YouTube e Canvas in un solo passaggio."
       }
     ]
+  },
+  "linked_faq": {
+    "q": "Posso creare un music visualizer anche da un modello?",
+    "a": "Sì. Questa pagina è dedicata ai visualizer generati con l'IA. Per partire da un design già pronto, usa il [music visualizer gratis](/it/features/music-visualizer). Per barre di spettro e forme d'onda, prova il [visualizzatore audio](/it/features/music-visualizer/audio-visualizer)."
   }
 }

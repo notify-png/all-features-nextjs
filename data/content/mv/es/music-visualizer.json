@@ -58,5 +58,9 @@
         "body": "Dile a Tunee el formato explícitamente: 'bucle de 8 segundos para Spotify Canvas, 9:16 vertical, bucle sin costura'. Especifica el elemento reactivo: 'la densidad de partículas responde a los bajos, el color cambia en los transitorios agudos'. Elige una sola primitiva de movimiento — fluido, partículas, geometría u osciloscopio — no las cuatro. Añade 'movimiento sutil, mantiene para reproducción repetida' para Canvas; 'gran construcción que sigue el arreglo' para YouTube de larga duración. Tunee renderiza 16:9 y 9:16 desde una sola generación, así que obtienes YouTube y Canvas en un solo pase."
       }
     ]
+  },
+  "linked_faq": {
+    "q": "¿También puedo crear un visualizer con una plantilla?",
+    "a": "Sí. Esta página es para visualizers generados con IA. Si prefieres partir de un diseño listo, usa el [visualizador de música gratis](/es/features/music-visualizer). Para barras de espectro y ondas, prueba el [visualizador de audio](/es/features/music-visualizer/audio-visualizer)."
   }
 }

@@ -14,6 +14,7 @@ import {
   Video,
   Sparkles,
   Camera,
+  AudioLines,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -113,6 +114,7 @@ const FeatureCarousel = () => {
     { name: t("feature5Name"), href: "https://www.tunee.ai", icon: MicVocal, description: t("feature5Desc") },
     { name: t("feature6Name"), href: "https://www.tunee.ai", icon: Mic2, description: t("feature6Desc") },
     { name: t("feature7Name"), href: "/features/music-video-generator", icon: Video, description: t("feature7Desc") },
+    { name: t("feature11Name"), href: "/features/music-visualizer", icon: AudioLines, description: t("feature11Desc") },
     { name: t("feature8Name"), href: "/features/lip-sync", icon: Mic2, description: t("feature8Desc") },
     { name: t("feature9Name"), href: "/features/ai-dancing", icon: Sparkles, description: t("feature9Desc") },
     { name: t("feature10Name"), href: "/features/motion-control", icon: Camera, description: t("feature10Desc") },
@@ -190,8 +192,17 @@ const FeatureCarousel = () => {
                 <a href={feature.href} target="_blank" rel="noopener noreferrer" className="block">
                   <CarouselCard feature={feature} color={cardColors[index % cardColors.length]} isActive={isActive} learnMoreLabel={learnMoreLabel} />
                 </a>
-              ) : isActive && !isExternal ? (
-                <Link href={localizePath(feature.href, locale)} className="block">
+              ) : !isExternal ? (
+                // Keep internal links in the HTML for crawlers; a click on an inactive card only selects it.
+                <Link
+                  href={localizePath(feature.href, locale)}
+                  className="block"
+                  prefetch={isActive ? undefined : false}
+                  tabIndex={isActive ? undefined : -1}
+                  onClick={(e) => {
+                    if (!isActive && !(e.metaKey || e.ctrlKey || e.shiftKey)) e.preventDefault();
+                  }}
+                >
                   <CarouselCard feature={feature} color={cardColors[index % cardColors.length]} isActive={isActive} learnMoreLabel={learnMoreLabel} />
                 </Link>
               ) : (

@@ -41,6 +41,8 @@ export interface MvContent {
   prompts: string[]
   personas: { musicians: string; creators: string; labels: string; brands: string }
   faqs: { q: string; a: string }[]
+  /** Optional extra FAQ whose answer may contain [text](/path) links. Rendered after `faqs`, which stays at 5. */
+  linked_faq?: { q: string; a: string }
   /**
    * Optional slug-specific long-form prose injected as the page's content
    * spine (between Hero and Gallery). When absent the section is silently

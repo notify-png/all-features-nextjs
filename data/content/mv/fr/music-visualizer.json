@@ -58,5 +58,9 @@
         "body": "Précisez le format explicitement : « boucle Canvas Spotify de 8 secondes, 9:16 vertical, boucle sans raccord ». Spécifiez l'élément réactif : « densité de particules réagit aux basses, couleur se déplace sur les transitoires des hautes ». Choisissez une primitive de mouvement — fluide, particule, géométrie, ou oscilloscope — pas les quatre à la fois. Ajoutez « mouvement subtil, tient à la relecture » pour Canvas ; « montée marquée correspondant à l'arrangement » pour le YouTube complet. Tunee génère du 16:9 et du 9:16 depuis une seule génération, pour YouTube et Canvas en un seul passage."
       }
     ]
+  },
+  "linked_faq": {
+    "q": "Puis-je aussi créer un visualiseur à partir d’un modèle ?",
+    "a": "Oui. Cette page concerne les visualiseurs générés par IA. Pour partir d’un design prêt à l’emploi, utilisez le [visualiseur de musique gratuit](/fr/features/music-visualizer). Pour les barres de spectre et les formes d’onde, essayez le [visualiseur audio](/fr/features/music-visualizer/audio-visualizer)."
   }
 }
