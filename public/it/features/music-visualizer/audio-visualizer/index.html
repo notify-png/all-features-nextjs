@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Visualizzatore audio gratis online – Spettro audio &amp; forma d'onda | Tunee</title>
-<meta name="claude:search" content="Visualizzatore audio gratis online: trasforma canzoni, podcast o tracce vocali in video con spettro audio, forma d&#x27;onda o lettore musicale. 10 video gratis, fino a 6 min l&#x27;uno. Sub-page of the Tunee free music visualizer.">
-<meta name="description" content="Visualizzatore audio gratis online: trasforma canzoni, podcast o tracce vocali in video con spettro audio, forma d'onda o lettore musicale. 10 video gratis, fino a 6 min l'uno.">
+<meta name="claude:search" content="Visualizzatore audio gratis online: crea video con spettro audio, forma d&#x27;onda o lettore musicale da canzoni, podcast o voce. 10 video gratis, fino a 6 min l&#x27;uno. Sub-page of the Tunee free music visualizer.">
+<meta name="description" content="Visualizzatore audio gratis online: crea video con spettro audio, forma d'onda o lettore musicale da canzoni, podcast o voce. 10 video gratis, fino a 6 min l'uno.">
 <link rel="canonical" href="https://www.tunee.ai/it/features/music-visualizer/audio-visualizer">
 <link rel="alternate" hreflang="en" href="https://www.tunee.ai/features/music-visualizer/audio-visualizer">
 <link rel="alternate" hreflang="de" href="https://www.tunee.ai/de/features/music-visualizer/audio-visualizer">
@@ -24,7 +24,7 @@
 <meta property="og:site_name" content="Tunee">
 <meta property="og:url" content="https://www.tunee.ai/it/features/music-visualizer/audio-visualizer">
 <meta property="og:title" content="Visualizzatore audio gratis online | Tunee">
-<meta property="og:description" content="Video con spettro, forma d'onda e player per canzoni, podcast e voiceover. 10 video gratis per iniziare.">
+<meta property="og:description" content="Crea il tuo visualizzatore audio online: video con spettro, forma d'onda e player per canzoni, podcast e voiceover. 10 video gratis per iniziare.">
 <meta property="og:image" content="https://www.tunee.ai/features/music-visualizer/audio-visualizer/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="dark light">
@@ -105,7 +105,13 @@ img,video{display:block;max-width:100%}
 h1,h2,h3,h4,p{margin:0}
 .wrap{width:min(1200px,calc(100% - 64px));margin:0 auto}
 section.block{padding:128px 0 0}
-.sec-head{max-width:760px;margin:0 auto 52px;text-align:center}
+.sec-head{max-width:960px;margin:0 auto 52px;text-align:center}
+.sec-head h2{max-width:760px;margin-left:auto;margin-right:auto}
+/* copy: fewest lines the space allows, never a stub last line */
+.sec-head p,.final p,.hero h1 .sub{text-wrap:balance}
+main h2,main p{text-wrap:balance}
+.what p,.g-intro,.fm p,.step p,.stat p,.faq .a{text-wrap:balance}
+.who-card p{text-wrap:pretty}/* 7+ lines: balance gives up there */
 .sec-head h2{font-size:48px;line-height:1.15;font-weight:600;letter-spacing:-.01em}
 .sec-head p{margin-top:16px;color:var(--text-2);font-size:18px}
 .eyebrow{display:inline-block;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.18em;font-size:14px;color:var(--violet);text-transform:uppercase}
@@ -250,6 +256,7 @@ section.block{padding:128px 0 0}
 .tpl .meta{padding:14px 2px 0;display:flex;flex-direction:column;gap:8px}
 .tpl h4{font-size:15px;font-weight:600;line-height:1.35}
 .tpl .tags{display:flex;gap:6px;flex-wrap:wrap}
+.g-canvas .tpl-track{grid-auto-columns:200px}.g-canvas .thumb{aspect-ratio:9/16}
 .see-all{display:flex;justify-content:center;margin-top:32px}
 
 /* ---------- Edit (make it yours) ---------- */
@@ -350,7 +357,7 @@ div.fm{cursor:default}
 
 /* ---------- Why (stats bento) ---------- */
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.stat{border-radius:22px;padding:30px 30px 28px;background:var(--tint);transition:transform .3s}
+.stat{min-width:0;border-radius:22px;padding:30px 30px 28px;background:var(--tint);transition:transform .3s}
 .stat:hover{transform:translateY(-4px)}
 .stat .num{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:76px;line-height:.9;color:var(--ink);letter-spacing:.5px}
 .stat .num small{font-size:36px;margin-left:4px}
@@ -386,6 +393,7 @@ div.fm{cursor:default}
 .faq summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2px solid var(--text-2);border-bottom:2px solid var(--text-2);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
 .faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .faq .a{padding:0 40px 24px 0;color:var(--text-2);font-size:16px}
+.faq .a a{text-decoration:underline;text-underline-offset:3px}
 
 /* ---------- Bottom CTA ---------- */
 .final{margin:128px 0 0;padding:110px 0 120px;position:relative;overflow:hidden;text-align:center}
@@ -466,7 +474,7 @@ div.fm{cursor:default}
   .fm{min-height:132px;padding:14px 14px 16px;border-radius:16px}
   .fm:first-child{grid-column:1/-1;min-height:112px}
   .fm .kw{font-size:9.5px;padding:3px 8px}
-  .fm h3{font-size:16px}
+  .fm h3{font-size:16px;padding-top:10px}
   .fm p{font-size:12px;line-height:1.45;padding-right:0}
   .fm .go{display:none}
   /* template rows: one card + a peek of the next, arrows stay as a swipe cue */
@@ -477,6 +485,11 @@ div.fm{cursor:default}
   .row-arrows{gap:6px}
   .row-arrows button{width:34px;height:34px;font-size:18px}
   .tpl-track{--bleed:20px;grid-auto-columns:72%;gap:12px;padding-bottom:16px}
+  .g-canvas .tpl-track{grid-auto-columns:136px}
+  /* arrows under the cards, not beside the row title */
+  .tpl-group{display:flex;flex-direction:column}.tpl-group .g-head{display:contents}.tpl-group .g-head>div:first-child{order:1;margin-bottom:12px}.tpl-group .tpl-track{order:2}.tpl-group .row-arrows{order:3;align-self:flex-end;margin-top:2px}
+  .who-card p{text-wrap:balance}
+  .fm .kw{font-size:9px;letter-spacing:0;white-space:nowrap}
   .tpl .thumb{border-radius:12px}
   .tpl .meta{padding-top:10px;gap:6px}
   .tpl h4{font-size:14px}
@@ -565,11 +578,12 @@ div.fm{cursor:default}
 :root[data-theme="light"] .hero h1 .big{color:#121218;text-shadow:none}
 @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .hero h1 .big{color:#121218;text-shadow:none}}
 @media (prefers-reduced-motion: reduce){.bar,.marquee-track,.marquee img,.marquee video,.upl .wv i{animation:none}}
+.who-card p{text-wrap:balance}
 .crumb{display:flex;justify-content:center;gap:8px;font-size:13px;color:var(--text-3);margin-bottom:18px;position:relative;z-index:2}
 .crumb a{color:var(--text-2)}.crumb a:hover{color:var(--text)}
 .fmts.fmts-3{grid-template-columns:repeat(3,1fr)}
 .compare.spec td:first-child{width:18%}.compare.spec td:nth-child(2){color:var(--text);width:38%}
-.sec-head{max-width:1200px}.step{display:flex;flex-direction:column}.step .sv{order:3;margin-top:auto}.step p{margin-bottom:20px}.g-head>div:first-child{min-width:0;flex:1}.row-arrows{flex-shrink:0}.sec-head p{max-width:760px;margin-left:auto;margin-right:auto}
+.sec-head{max-width:1200px}.step{display:flex;flex-direction:column}.step .sv{order:3;margin-top:auto}.step p{margin-bottom:20px}.g-head>div:first-child{min-width:0;flex:1}.row-arrows{flex-shrink:0}.sec-head h2{max-width:none}.sec-head p{max-width:960px;margin-left:auto;margin-right:auto}
 .fan.v img{width:27%;aspect-ratio:9/16}
 .marquee.v a{width:168px;aspect-ratio:9/16}
 .v916 .tpl-track{grid-auto-columns:200px}.v916 .tpl .thumb{aspect-ratio:9/16}
@@ -585,7 +599,14 @@ div.fm{cursor:default}
 @keyframes swc{0%,22%{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--text)}25%,100%{box-shadow:none}}
 .spec-src{margin-top:14px;font-size:13px;color:var(--text-3);text-align:center}.spec-src a{text-decoration:underline}
 @media (max-width:767px){.step .sn{margin-top:0}.step p{margin-bottom:14px}.tpl-group{display:flex;flex-direction:column}.tpl-group .g-head{display:contents}.tpl-group .g-head>div:first-child{order:1;margin-bottom:12px}.tpl-group .tpl-track{order:2}.tpl-group .row-arrows{order:3;align-self:flex-end;margin-top:2px}.marquee.v a{width:120px}.v916 .tpl-track{grid-auto-columns:136px}.fmts.fmts-3{grid-template-columns:1fr}.fmts.fmts-3 .fm,.fmts.fmts-3 .fm:first-child{min-height:104px}
- .compare.spec td,.compare.spec th{padding:12px 10px;font-size:12.5px}.compare.spec td:first-child{width:auto}.crumb{font-size:12px;margin-bottom:12px}}
+ .compare.spec td,.compare.spec th{padding:12px 10px;font-size:12.5px}.compare.spec{table-layout:fixed}.compare.spec th:first-child,.compare.spec td:first-child{width:21%;overflow-wrap:break-word;hyphens:auto}.compare.spec th:nth-child(2),.compare.spec td:nth-child(2){width:34%}.crumb{font-size:12px;margin-bottom:12px}}
+:lang(ko) main{word-break:keep-all;overflow-wrap:break-word}
+:lang(ja) main :is(p,h2,h3,h4,summary,.a,.sub){word-break:auto-phrase}
+/* the Russian word for "free" is long: bring the big stat words closer to one size on phones */
+.nb{white-space:nowrap}
+@media (max-width:767px){:lang(ja) main h2{font-size:24px}}
+@media (max-width:767px){:lang(ru) .stat{padding-left:12px;padding-right:10px}:lang(ru) .stat .num{font-size:32px;letter-spacing:-.6px}:lang(ru) .stat .num small{font-size:18px}}
+@media (min-width:768px) and (max-width:1023px){:lang(ru) .stat .num{font-size:42px;letter-spacing:-.4px}:lang(ru) .stat .num small{font-size:22px}}
 </style>
 </head>
 <body>
@@ -632,7 +653,7 @@ div.fm{cursor:default}
     <div>
       <span class="eyebrow">Guardalo in azione</span>
       <h2>Un visualizzatore audio che legge il tuo brano</h2>
-      <p>Carica il tuo audio e il modello fa il resto: lo spettro si gonfia con i bassi, esplode sulla cassa e si calma nei passaggi tranquilli. Niente keyframe, niente timeline di montaggio, nessun testo necessario.</p>
+      <p>Tunee è un tool online per creare visualizzatori audio: carica il tuo audio e il modello fa il resto — lo spettro si gonfia con i bassi, esplode sulla cassa e si calma nei passaggi tranquilli. Niente keyframe, niente timeline di montaggio, nessun testo necessario.</p>
       <p>Trasforma l'audio in video per <strong>YouTube, TikTok, Reels o Spotify Canvas</strong> — un nuovo singolo, una clip di podcast o un voiceover — senza girare nulla.</p>
     </div>
     <figure class="vplayer" id="tour">
@@ -705,14 +726,14 @@ div.fm{cursor:default}
 <section class="block" id="faq">
   <div class="wrap">
     <div class="sec-head"><h2>FAQ sul visualizzatore audio</h2></div>
-    <div class="faq"><details open><summary>Questo visualizzatore audio è gratis?</summary><div class="a">Sì. Ogni account riceve 10 video gratis per iniziare, e i modelli gratuiti costano 0 crediti — anche dopo aver usato quei 10. Gli export gratuiti hanno un limite di risoluzione e una piccola filigrana Tunee. I membri esportano senza filigrana e senza limiti di risoluzione.</div></details><details><summary>Quanto può durare il mio video con visualizzatore audio?</summary><div class="a">Fino a 6 minuti per video — abbastanza per una canzone intera. Per un teaser o uno Spotify Canvas, bastano pochi secondi.</div></details><details><summary>Che differenza c'è tra visualizzatore audio e music visualizer?</summary><div class="a">Entrambi sono video che reagiscono al suono. Per visualizzatore audio di solito si intendono barre di spettro, forme d'onda o una card del player senza testo — per canzoni, podcast o voce. Il music visualizer è la categoria più ampia, che include anche lyric video e video in loop: scopri il nostro <a href="https://www.tunee.ai/it/features/music-visualizer">music visualizer gratis</a> e il nostro <a href="https://www.tunee.ai/it/features/music-visualizer/lyric-video-maker">tool per video con testo</a>.</div></details><details><summary>Posso mettere la mia copertina nel visualizer?</summary><div class="a">Sì, sui modelli con uno spazio per la foto — come «Alone d'oro fuso», «In riproduzione» e «Lettore CD a scomparsa». Alcuni modelli permettono anche di cambiare i colori.</div></details><details><summary>Posso creare un visualizzatore audio per un podcast?</summary><div class="a">Sì. Carica una clip fino a 6 minuti — MP3, WAV, M4A e altri formati — e scegli un modello con forma d'onda o player. Esporta in 16:9 per YouTube, o in 9:16 per Reels, Shorts e TikTok.</div></details><details><summary>Quali file audio posso caricare?</summary><div class="a">MP3, WAV, AAC, FLAC, M4A o OGG — fino a 50 MB per file, con una durata tra 15 secondi e 6 minuti. Funziona tutto nel browser, non devi installare niente.</div></details></div>
+    <div class="faq"><details open><summary>Questo visualizzatore audio è gratis?</summary><div class="a">Sì. Ogni account riceve 10 video gratis per iniziare, e i modelli gratuiti costano 0 crediti — anche dopo aver usato quei 10. Gli export gratuiti hanno un limite di risoluzione e una piccola filigrana Tunee. I membri esportano senza filigrana e senza limiti di risoluzione.</div></details><details><summary>Quanto può durare il mio video con visualizzatore audio?</summary><div class="a">Fino a 6 minuti per video — abbastanza per una canzone intera. Per un teaser o uno Spotify Canvas, bastano pochi secondi.</div></details><details><summary>Che differenza c'è tra visualizzatore audio e music visualizer?</summary><div class="a">Entrambi sono video che reagiscono al suono. Per visualizzatore audio di solito si intendono barre di spettro, forme d'onda o una card del player senza testo — per canzoni, podcast o voce. Il music visualizer è la categoria più ampia, che include anche lyric video e video in loop: scopri il nostro <a href="https://www.tunee.ai/it/features/music-visualizer">music visualizer gratis</a> e il nostro <a href="https://www.tunee.ai/it/features/music-visualizer/lyric-video-maker">tool per video con testo</a>.</div></details><details><summary>Posso mettere la mia copertina nel visualizer?</summary><div class="a">Sì, sui modelli con uno spazio per la foto — come «Alone d'oro fuso», «In riproduzione» e «Lettore CD a scomparsa». Alcuni modelli permettono anche di cambiare i colori.</div></details><details><summary>Posso creare un visualizzatore audio per un podcast?</summary><div class="a">Sì. Carica una clip fino a 6 minuti — MP3, WAV, M4A e altri formati — e scegli un modello con forma d'onda o player. Esporta in 16:9 per YouTube, o in 9:16 per Reels, Shorts e TikTok.</div></details><details><summary>Quali file audio posso caricare?</summary><div class="a">MP3, WAV, AAC, FLAC, M4A o OGG — fino a 50 MB per file, con una durata tra 15 secondi e 6 minuti. Funziona tutto nel browser, non devi installare niente.</div></details><details><summary>C'è anche un generatore di music visualizer con AI?</summary><div class="a">Sì. Questa pagina è dedicata ai visualizer basati su modelli che seguono la tua canzone. Se vuoi che l'AI crei nuove scene dalla tua musica, usa il <a href="https://www.tunee.ai/it/features/music-video-generator/music-visualizer">generatore di music visualizer con AI</a>.</div></details></div>
   </div>
 </section>
 <!-- MORE · 内链：主页 + 另外两个子页 -->
 <section class="block" id="more">
   <div class="wrap">
     <div class="sec-head"><h2>Altri modi per visualizzare la tua musica</h2></div>
-    <div class="fmts fmts-3"><a class="fm" href="https://www.tunee.ai/it/features/music-visualizer" style="--a:#8B6BFF;--b:#C86BFF"><span class="kw">Tutti i formati</span><h3>Music Visualizer gratis</h3><p>Tutti i modelli in un unico posto — lyric video, spettro, player e beat.</p><span class="go">→</span></a><a class="fm" href="https://www.tunee.ai/it/features/music-visualizer/lyric-video-maker" style="--a:#FF4F9A;--b:#FF8BC0"><span class="kw">Testi animati</span><h3>Video con testo gratis</h3><p>Lyric video che seguono la voce, riga per riga.</p><span class="go">→</span></a><a class="fm" href="https://www.tunee.ai/it/features/music-visualizer/spotify-canvas-maker" style="--a:#14B8A6;--b:#5BE3B0"><span class="kw">Loop</span><h3>Crea un Canvas Spotify gratis</h3><p>Un loop verticale di 8 secondi per il tuo brano su Spotify.</p><span class="go">→</span></a></div>
+    <div class="fmts fmts-3"><a class="fm" href="https://www.tunee.ai/it/features/music-visualizer" style="--a:#8B6BFF;--b:#C86BFF"><span class="kw">Tutti i formati</span><h3>Music Visualizer gratis</h3><p>Tutti i modelli in un unico posto — lyric video, spettro, player e beat.</p><span class="go">→</span></a><a class="fm" href="https://www.tunee.ai/it/features/music-visualizer/lyric-video-maker" style="--a:#FF4F9A;--b:#FF8BC0"><span class="kw">Testi animati</span><h3>Video con testo gratis</h3><p>Lyric video che seguono la voce, riga per riga.</p><span class="go">→</span></a><a class="fm" href="https://www.tunee.ai/it/features/music-visualizer/spotify-canvas-maker" style="--a:#14B8A6;--b:#5BE3B0"><span class="kw">Loop</span><h3>Crea un Canvas Spotify gratis</h3><p>Un breve visual in movimento per il tuo brano su Spotify.</p><span class="go">→</span></a></div>
   </div>
 </section>
 <!-- 11. FINAL CTA -->
@@ -741,9 +762,9 @@ div.fm{cursor:default}
 </footer>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Come creare un video con spettro audio", "step": [{"@type": "HowToStep", "position": 1, "name": "Aggiungi l'audio", "text": "Carica un file MP3, WAV, AAC, FLAC, M4A o OGG fino a 50 MB, oppure usa una canzone creata con Tunee."}, {"@type": "HowToStep", "position": 2, "name": "Scegli uno stile di visualizer", "text": "Scegli un modello spettro, forma d'onda, player o beat e le proporzioni: 16:9, 9:16, 1:1, 4:3 o 3:4."}, {"@type": "HowToStep", "position": 3, "name": "Cambia colori e foto, esporta", "text": "Scegli i colori, aggiungi la tua foto se il modello lo prevede, inserisci titolo e artista ed esporta un video lungo fino a 6 minuti."}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Questo visualizzatore audio è gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Ogni account riceve 10 video gratis per iniziare, e i modelli gratuiti costano 0 crediti — anche dopo aver usato quei 10. Gli export gratuiti hanno un limite di risoluzione e una piccola filigrana Tunee. I membri esportano senza filigrana e senza limiti di risoluzione."}}, {"@type": "Question", "name": "Quanto può durare il mio video con visualizzatore audio?", "acceptedAnswer": {"@type": "Answer", "text": "Fino a 6 minuti per video — abbastanza per una canzone intera. Per un teaser o uno Spotify Canvas, bastano pochi secondi."}}, {"@type": "Question", "name": "Che differenza c'è tra visualizzatore audio e music visualizer?", "acceptedAnswer": {"@type": "Answer", "text": "Entrambi sono video che reagiscono al suono. Per visualizzatore audio di solito si intendono barre di spettro, forme d'onda o una card del player senza testo — per canzoni, podcast o voce. Il music visualizer è la categoria più ampia, che include anche lyric video e video in loop: scopri il nostro music visualizer gratis e il nostro tool per video con testo."}}, {"@type": "Question", "name": "Posso mettere la mia copertina nel visualizer?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, sui modelli con uno spazio per la foto — come «Alone d'oro fuso», «In riproduzione» e «Lettore CD a scomparsa». Alcuni modelli permettono anche di cambiare i colori."}}, {"@type": "Question", "name": "Posso creare un visualizzatore audio per un podcast?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Carica una clip fino a 6 minuti — MP3, WAV, M4A e altri formati — e scegli un modello con forma d'onda o player. Esporta in 16:9 per YouTube, o in 9:16 per Reels, Shorts e TikTok."}}, {"@type": "Question", "name": "Quali file audio posso caricare?", "acceptedAnswer": {"@type": "Answer", "text": "MP3, WAV, AAC, FLAC, M4A o OGG — fino a 50 MB per file, con una durata tra 15 secondi e 6 minuti. Funziona tutto nel browser, non devi installare niente."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Questo visualizzatore audio è gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Ogni account riceve 10 video gratis per iniziare, e i modelli gratuiti costano 0 crediti — anche dopo aver usato quei 10. Gli export gratuiti hanno un limite di risoluzione e una piccola filigrana Tunee. I membri esportano senza filigrana e senza limiti di risoluzione."}}, {"@type": "Question", "name": "Quanto può durare il mio video con visualizzatore audio?", "acceptedAnswer": {"@type": "Answer", "text": "Fino a 6 minuti per video — abbastanza per una canzone intera. Per un teaser o uno Spotify Canvas, bastano pochi secondi."}}, {"@type": "Question", "name": "Che differenza c'è tra visualizzatore audio e music visualizer?", "acceptedAnswer": {"@type": "Answer", "text": "Entrambi sono video che reagiscono al suono. Per visualizzatore audio di solito si intendono barre di spettro, forme d'onda o una card del player senza testo — per canzoni, podcast o voce. Il music visualizer è la categoria più ampia, che include anche lyric video e video in loop: scopri il nostro music visualizer gratis e il nostro tool per video con testo."}}, {"@type": "Question", "name": "Posso mettere la mia copertina nel visualizer?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, sui modelli con uno spazio per la foto — come «Alone d'oro fuso», «In riproduzione» e «Lettore CD a scomparsa». Alcuni modelli permettono anche di cambiare i colori."}}, {"@type": "Question", "name": "Posso creare un visualizzatore audio per un podcast?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Carica una clip fino a 6 minuti — MP3, WAV, M4A e altri formati — e scegli un modello con forma d'onda o player. Esporta in 16:9 per YouTube, o in 9:16 per Reels, Shorts e TikTok."}}, {"@type": "Question", "name": "Quali file audio posso caricare?", "acceptedAnswer": {"@type": "Answer", "text": "MP3, WAV, AAC, FLAC, M4A o OGG — fino a 50 MB per file, con una durata tra 15 secondi e 6 minuti. Funziona tutto nel browser, non devi installare niente."}}, {"@type": "Question", "name": "C'è anche un generatore di music visualizer con AI?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Questa pagina è dedicata ai visualizer basati su modelli che seguono la tua canzone. Se vuoi che l'AI crei nuove scene dalla tua musica, usa il generatore di music visualizer con AI."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tunee", "item": "https://www.tunee.ai/it"}, {"@type": "ListItem", "position": 2, "name": "Music Visualizer", "item": "https://www.tunee.ai/it/features/music-visualizer"}, {"@type": "ListItem", "position": 3, "name": "Visualizzatore audio", "item": "https://www.tunee.ai/it/features/music-visualizer/audio-visualizer"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Tunee Visualizzatore audio", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "url": "https://www.tunee.ai/it/features/music-visualizer/audio-visualizer", "description": "Visualizzatore audio gratis online: trasforma una canzone, un podcast o una traccia vocale in un video a tempo con spettro audio, forma d'onda o lettore musicale.", "inLanguage": "it", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Tunee", "url": "https://www.tunee.ai"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Tunee Visualizzatore audio", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "url": "https://www.tunee.ai/it/features/music-visualizer/audio-visualizer", "description": "Tool online gratuito per creare visualizzatori audio: trasforma una canzone, un podcast o una traccia vocale in un video a tempo con spettro audio, forma d'onda o lettore musicale.", "inLanguage": "it", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Tunee", "url": "https://www.tunee.ai"}}</script>
 
 <script>
 /* nav background on scroll */
@@ -782,6 +803,26 @@ document.querySelectorAll('.tpl-group').forEach(function(g){
   t.addEventListener('click',function(e){if(moved>5){e.preventDefault();e.stopPropagation()}},true);
 });
 
+/* text fit: big stat words stay on one line; paragraphs over 6 lines (where text-wrap:balance stops working) never end on a short last line */
+(function(){
+  function tail(e){var r=document.createRange();r.selectNodeContents(e);var L=[];
+    [].slice.call(r.getClientRects()).filter(function(q){return q.width>2}).sort(function(a,b){return a.top-b.top}).forEach(function(q){
+      var m=L[L.length-1],c=(q.top+q.bottom)/2;if(m&&c>m.t&&c<m.b){m.l=Math.min(m.l,q.left);m.r=Math.max(m.r,q.right)}else L.push({t:q.top,b:q.bottom,l:q.left,r:q.right})});
+    var w=L.map(function(x){return x.r-x.l});return {n:w.length,k:w.length?w[w.length-1]/Math.max.apply(null,w):1}}
+  function long(e){e.style.paddingLeft=e.style.paddingRight='';if(!e.offsetHeight)return;var t=tail(e);if(t.n<7||t.k>=.4)return;
+    var cs=getComputedStyle(e),mid=cs.textAlign==='center',pl=parseFloat(cs.paddingLeft),pr=parseFloat(cs.paddingRight);
+    for(var i=1;i<=14;i++){e.style.paddingRight=pr+i*4+'px';if(mid)e.style.paddingLeft=pl+i*4+'px';if(tail(e).k>=.4)return}
+    e.style.paddingLeft=e.style.paddingRight=''}
+  function fit(){
+    document.querySelectorAll('.stat .num').forEach(function(e){e.style.fontSize='';e.style.whiteSpace='nowrap';var z=parseFloat(getComputedStyle(e).fontSize),min=z*.55;
+      while(e.scrollWidth>e.clientWidth&&z>min){z-=1;e.style.fontSize=z+'px'}
+      if(e.scrollWidth>e.clientWidth)e.style.whiteSpace=''});
+    document.querySelectorAll('.what p,.sec-head p,.who-card p,.faq .a').forEach(long)}
+  document.querySelectorAll('.faq details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)long(d.querySelector('.a'))})});
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(fit);
+  var w=innerWidth;addEventListener('resize',function(){if(innerWidth!==w){w=innerWidth;fit()}});
+})();
+
 /* template cards: play the preview muted on hover */
 document.querySelectorAll('.tpl').forEach(function(a){
   var v=a.querySelector('video');if(!v)return;
@@ -802,6 +843,63 @@ if(matchMedia('(hover:none)').matches&&'IntersectionObserver' in window){
     else{a.classList.remove('playing');v.pause()}})},{threshold:[0,.75,1]});
   document.querySelectorAll('.tpl').forEach(function(a){io.observe(a)});
 }
+</script>
+<script>
+/* Japanese: extra break points inside long katakana phrases, so they never split mid-word */
+if(/^ja/.test(document.documentElement.lang))document.querySelectorAll('main .sub,main h3,main p,main td,main .a').forEach(function(e){
+  var W=document.createTreeWalker(e,NodeFilter.SHOW_TEXT),T=[],q;while(q=W.nextNode())T.push(q);
+  T.forEach(function(n){var P=n.data.split(/(?<=[・、])|(?<=[ァ-ヶー]{5})(?=なし|動画|作成)|(?<=音楽|オーディオ)(?=[ァ-ヶ])/);if(P.length<2)return;
+    var F=document.createDocumentFragment();P.forEach(function(t,i){if(i)F.appendChild(document.createElement('wbr'));F.appendChild(document.createTextNode(t))});n.parentNode.replaceChild(F,n)})});
+/* Chinese only: lines break between words, never inside one. Text untouched. */
+(function(){
+  if(!/^zh/.test(document.documentElement.lang)||!window.Intl||!Intl.Segmenter)return;
+  var G=new Intl.Segmenter('zh',{granularity:'word'}),glue=/跟着|发到|发一条|配上|卡点|卡點|熔金声环|熔金聲環|毋須|频谱|頻譜|音频|音訊|音轨|音軌|人声|人聲|底鼓|低音|声波|聲波|播放器|关键帧|關鍵影格|时间线|時間軸|剪辑|剪輯|自己定|不再|每一拍|可视化|視覺化|循环|循環|视频|影片|模板|範本|尺寸|时长|時長|长度|長度|上传|上傳|封面|歌曲名|歌手名|对口型|對口型|分辨率|解析度|画面|畫面|那段|会员|會員|免费|免費/g;
+  document.querySelectorAll('main .sub,main h2,main h3,main h4,main p,main td,main .a,main summary').forEach(function(e){
+    var W=document.createTreeWalker(e,NodeFilter.SHOW_TEXT),L=[],n;while(n=W.nextNode())if(/[\u4e00-\u9fff]{2}/.test(n.data)&&!n.parentNode.closest('svg'))L.push(n);
+    if(!L.length)return;e.style.wordBreak='keep-all';e.style.overflowWrap='anywhere';
+    L.forEach(function(n){var t=n.data,keep={},x,F=document.createDocumentFragment(),prev='';glue.lastIndex=0;
+      while(x=glue.exec(t))for(var i=x.index+1;i<x.index+x[0].length;i++)keep[i]=1;
+      Array.from(G.segment(t)).forEach(function(g){
+        if(g.index&&!keep[g.index]&&/[\u4e00-\u9fff]/.test(prev.slice(-1)+g.segment[0])&&!/^[，。、；：！？）」》\s.,:;!?)]/.test(g.segment)&&!/[（「《\s(]$/.test(prev))F.appendChild(document.createElement('wbr'));
+        F.appendChild(document.createTextNode(g.segment));prev=g.segment});
+      n.parentNode.replaceChild(F,n)})})
+})();
+</script>
+<script>
+/* hub only: headings and cards never end on a stray word. Styles only (narrower box, slightly smaller type), text untouched */
+(function(){
+  function m(e){var r=document.createRange();r.selectNodeContents(e);var L=[];
+    [].slice.call(r.getClientRects()).filter(function(q){return q.width>2}).sort(function(a,b){return a.top-b.top}).forEach(function(q){
+      var x=L[L.length-1],c=(q.top+q.bottom)/2;if(x&&c>x.t&&c<x.b){x.l=Math.min(x.l,q.left);x.r=Math.max(x.r,q.right)}else L.push({t:q.top,b:q.bottom,l:q.left,r:q.right})});
+    var w=L.map(function(x){return x.r-x.l});
+    return {n:w.length,k:w.length<2?1:w[w.length-1]/Math.max.apply(null,w),o:getComputedStyle(e).display!=='inline'&&e.scrollWidth>e.clientWidth+1}}
+  function clear(e){e.style.fontSize=e.style.paddingLeft=e.style.paddingRight='';delete e.dataset.tf}
+  function set(e,z,s,p,l,r,mid){e.style.fontSize=s<1?z*s+'px':'';e.style.paddingRight=p?r+(mid?p/2:p)+'px':'';if(mid)e.style.paddingLeft=p?l+p/2+'px':''}
+  function run(){
+    document.querySelectorAll('[data-tf]').forEach(clear);
+    document.querySelectorAll('main h1 .big,main h2,main h3,main h4,.who-card p').forEach(function(e){
+      if(!e.offsetHeight||e.style.paddingRight)return;var b=m(e);if(b.k>=.4&&!b.o)return;
+      var c=getComputedStyle(e),z=parseFloat(c.fontSize),l=parseFloat(c.paddingLeft),r=parseFloat(c.paddingRight),mid=c.textAlign==='center',best=null;
+      var S=e.tagName==='P'?[1]:e.classList.contains('big')?[1,.95,.9,.85,.8]:[1,.95,.9,.85];
+      S.forEach(function(s){for(var p=0;p<=120;p+=6){set(e,z,s,p,l,r,mid);var q=m(e);
+        if(q.n<=b.n&&q.k>=.5&&!q.o){if(!best||q.n<best.n)best={n:q.n,s:s,p:p};break}}});
+      if(best){set(e,z,best.s,best.p,l,r,mid);e.dataset.tf=1}else clear(e)})}
+  /* Chinese headings and card text: break after a comma or between words, never inside a word */
+  if(/^zh/.test(document.documentElement.lang)&&window.Intl&&Intl.Segmenter){
+    var G=new Intl.Segmenter('zh',{granularity:'word'}),glue=/可视化|視覺化|制作人|製作人|其他|一行|循环|循環|视频|影片|频谱|頻譜|模板|範本|适配|配合|配合各|上传|上傳|的歌/g;
+    document.querySelectorAll('main h2,main h3,.fm p').forEach(function(e){
+      var N=[].filter.call(e.childNodes,function(c){return c.textContent.trim()});if(N.length!==1||N[0].nodeType!==3)return;   /* an empty icon next to the text is fine */
+      var t=N[0].data.trim(),keep={},x;
+      while(x=glue.exec(t))for(var i=x.index+1;i<x.index+x[0].length;i++)keep[i]=1;
+      var parts=e.tagName==='H2'?t.match(/[^，]+，?/g):[t],off=0,F=document.createDocumentFragment();e.style.wordBreak='keep-all';
+      parts.forEach(function(q){var s=document.createElement('span');if(parts.length>1)s.style.display='inline-block';
+        Array.from(G.segment(q)).forEach(function(g){var a=off+g.index;
+          if(g.index&&!keep[a]&&!/^[，。、；：！？）\s]/.test(g.segment))s.appendChild(document.createElement('wbr'));
+          s.appendChild(document.createTextNode(g.segment))});
+        off+=q.length;F.appendChild(s)});e.replaceChild(F,N[0])})}
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(run);
+  var w=innerWidth;addEventListener('resize',function(){if(innerWidth!==w){w=innerWidth;run()}});
+})();
 </script>
 </body>
 </html>

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>無料オーディオビジュアライザー – スペクトラム・波形動画をオンラインで | Tunee</title>
-<meta name="claude:search" content="無料のオーディオビジュアライザー。曲・ポッドキャスト・ナレーション音声を、スペクトラム、波形、音楽プレーヤー風の動画にできます。最初の10本は無料、1本最長6分。 Sub-page of the Tunee free music visualizer.">
-<meta name="description" content="無料のオーディオビジュアライザー。曲・ポッドキャスト・ナレーション音声を、スペクトラム、波形、音楽プレーヤー風の動画にできます。最初の10本は無料、1本最長6分。">
+<meta name="claude:search" content="無料のオーディオビジュアライザー作成ツール。曲・ポッドキャスト・音声をオンラインでスペクトラム、波形、プレーヤー風の動画に。最初の10本は無料、1本最長6分。 Sub-page of the Tunee free music visualizer.">
+<meta name="description" content="無料のオーディオビジュアライザー作成ツール。曲・ポッドキャスト・音声をオンラインでスペクトラム、波形、プレーヤー風の動画に。最初の10本は無料、1本最長6分。">
 <link rel="canonical" href="https://www.tunee.ai/ja/features/music-visualizer/audio-visualizer">
 <link rel="alternate" hreflang="en" href="https://www.tunee.ai/features/music-visualizer/audio-visualizer">
 <link rel="alternate" hreflang="de" href="https://www.tunee.ai/de/features/music-visualizer/audio-visualizer">
@@ -24,7 +24,7 @@
 <meta property="og:site_name" content="Tunee">
 <meta property="og:url" content="https://www.tunee.ai/ja/features/music-visualizer/audio-visualizer">
 <meta property="og:title" content="無料オーディオビジュアライザー | Tunee">
-<meta property="og:description" content="曲、ポッドキャスト、ナレーション向けのスペクトラム・波形・プレーヤー動画。最初の10本は無料。">
+<meta property="og:description" content="オーディオビジュアライザー作成ツール。曲、ポッドキャスト、ナレーションをスペクトラム・波形・プレーヤー動画に。最初の10本は無料。">
 <meta property="og:image" content="https://www.tunee.ai/features/music-visualizer/audio-visualizer/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="dark light">
@@ -105,7 +105,13 @@ img,video{display:block;max-width:100%}
 h1,h2,h3,h4,p{margin:0}
 .wrap{width:min(1200px,calc(100% - 64px));margin:0 auto}
 section.block{padding:128px 0 0}
-.sec-head{max-width:760px;margin:0 auto 52px;text-align:center}
+.sec-head{max-width:960px;margin:0 auto 52px;text-align:center}
+.sec-head h2{max-width:760px;margin-left:auto;margin-right:auto}
+/* copy: fewest lines the space allows, never a stub last line */
+.sec-head p,.final p,.hero h1 .sub{text-wrap:balance}
+main h2,main p{text-wrap:balance}
+.what p,.g-intro,.fm p,.step p,.stat p,.faq .a{text-wrap:balance}
+.who-card p{text-wrap:pretty}/* 7+ lines: balance gives up there */
 .sec-head h2{font-size:48px;line-height:1.15;font-weight:600;letter-spacing:-.01em}
 .sec-head p{margin-top:16px;color:var(--text-2);font-size:18px}
 .eyebrow{display:inline-block;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.18em;font-size:14px;color:var(--violet);text-transform:uppercase}
@@ -250,6 +256,7 @@ section.block{padding:128px 0 0}
 .tpl .meta{padding:14px 2px 0;display:flex;flex-direction:column;gap:8px}
 .tpl h4{font-size:15px;font-weight:600;line-height:1.35}
 .tpl .tags{display:flex;gap:6px;flex-wrap:wrap}
+.g-canvas .tpl-track{grid-auto-columns:200px}.g-canvas .thumb{aspect-ratio:9/16}
 .see-all{display:flex;justify-content:center;margin-top:32px}
 
 /* ---------- Edit (make it yours) ---------- */
@@ -350,7 +357,7 @@ div.fm{cursor:default}
 
 /* ---------- Why (stats bento) ---------- */
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.stat{border-radius:22px;padding:30px 30px 28px;background:var(--tint);transition:transform .3s}
+.stat{min-width:0;border-radius:22px;padding:30px 30px 28px;background:var(--tint);transition:transform .3s}
 .stat:hover{transform:translateY(-4px)}
 .stat .num{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:76px;line-height:.9;color:var(--ink);letter-spacing:.5px}
 .stat .num small{font-size:36px;margin-left:4px}
@@ -386,6 +393,7 @@ div.fm{cursor:default}
 .faq summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2px solid var(--text-2);border-bottom:2px solid var(--text-2);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
 .faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .faq .a{padding:0 40px 24px 0;color:var(--text-2);font-size:16px}
+.faq .a a{text-decoration:underline;text-underline-offset:3px}
 
 /* ---------- Bottom CTA ---------- */
 .final{margin:128px 0 0;padding:110px 0 120px;position:relative;overflow:hidden;text-align:center}
@@ -466,7 +474,7 @@ div.fm{cursor:default}
   .fm{min-height:132px;padding:14px 14px 16px;border-radius:16px}
   .fm:first-child{grid-column:1/-1;min-height:112px}
   .fm .kw{font-size:9.5px;padding:3px 8px}
-  .fm h3{font-size:16px}
+  .fm h3{font-size:16px;padding-top:10px}
   .fm p{font-size:12px;line-height:1.45;padding-right:0}
   .fm .go{display:none}
   /* template rows: one card + a peek of the next, arrows stay as a swipe cue */
@@ -477,6 +485,11 @@ div.fm{cursor:default}
   .row-arrows{gap:6px}
   .row-arrows button{width:34px;height:34px;font-size:18px}
   .tpl-track{--bleed:20px;grid-auto-columns:72%;gap:12px;padding-bottom:16px}
+  .g-canvas .tpl-track{grid-auto-columns:136px}
+  /* arrows under the cards, not beside the row title */
+  .tpl-group{display:flex;flex-direction:column}.tpl-group .g-head{display:contents}.tpl-group .g-head>div:first-child{order:1;margin-bottom:12px}.tpl-group .tpl-track{order:2}.tpl-group .row-arrows{order:3;align-self:flex-end;margin-top:2px}
+  .who-card p{text-wrap:balance}
+  .fm .kw{font-size:9px;letter-spacing:0;white-space:nowrap}
   .tpl .thumb{border-radius:12px}
   .tpl .meta{padding-top:10px;gap:6px}
   .tpl h4{font-size:14px}
@@ -565,11 +578,12 @@ div.fm{cursor:default}
 :root[data-theme="light"] .hero h1 .big{color:#121218;text-shadow:none}
 @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .hero h1 .big{color:#121218;text-shadow:none}}
 @media (prefers-reduced-motion: reduce){.bar,.marquee-track,.marquee img,.marquee video,.upl .wv i{animation:none}}
+.who-card p{text-wrap:balance}
 .crumb{display:flex;justify-content:center;gap:8px;font-size:13px;color:var(--text-3);margin-bottom:18px;position:relative;z-index:2}
 .crumb a{color:var(--text-2)}.crumb a:hover{color:var(--text)}
 .fmts.fmts-3{grid-template-columns:repeat(3,1fr)}
 .compare.spec td:first-child{width:18%}.compare.spec td:nth-child(2){color:var(--text);width:38%}
-.sec-head{max-width:1200px}.step{display:flex;flex-direction:column}.step .sv{order:3;margin-top:auto}.step p{margin-bottom:20px}.g-head>div:first-child{min-width:0;flex:1}.row-arrows{flex-shrink:0}.sec-head p{max-width:760px;margin-left:auto;margin-right:auto}
+.sec-head{max-width:1200px}.step{display:flex;flex-direction:column}.step .sv{order:3;margin-top:auto}.step p{margin-bottom:20px}.g-head>div:first-child{min-width:0;flex:1}.row-arrows{flex-shrink:0}.sec-head h2{max-width:none}.sec-head p{max-width:960px;margin-left:auto;margin-right:auto}
 .fan.v img{width:27%;aspect-ratio:9/16}
 .marquee.v a{width:168px;aspect-ratio:9/16}
 .v916 .tpl-track{grid-auto-columns:200px}.v916 .tpl .thumb{aspect-ratio:9/16}
@@ -585,7 +599,14 @@ div.fm{cursor:default}
 @keyframes swc{0%,22%{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--text)}25%,100%{box-shadow:none}}
 .spec-src{margin-top:14px;font-size:13px;color:var(--text-3);text-align:center}.spec-src a{text-decoration:underline}
 @media (max-width:767px){.step .sn{margin-top:0}.step p{margin-bottom:14px}.tpl-group{display:flex;flex-direction:column}.tpl-group .g-head{display:contents}.tpl-group .g-head>div:first-child{order:1;margin-bottom:12px}.tpl-group .tpl-track{order:2}.tpl-group .row-arrows{order:3;align-self:flex-end;margin-top:2px}.marquee.v a{width:120px}.v916 .tpl-track{grid-auto-columns:136px}.fmts.fmts-3{grid-template-columns:1fr}.fmts.fmts-3 .fm,.fmts.fmts-3 .fm:first-child{min-height:104px}
- .compare.spec td,.compare.spec th{padding:12px 10px;font-size:12.5px}.compare.spec td:first-child{width:auto}.crumb{font-size:12px;margin-bottom:12px}}
+ .compare.spec td,.compare.spec th{padding:12px 10px;font-size:12.5px}.compare.spec{table-layout:fixed}.compare.spec th:first-child,.compare.spec td:first-child{width:21%;overflow-wrap:break-word;hyphens:auto}.compare.spec th:nth-child(2),.compare.spec td:nth-child(2){width:34%}.crumb{font-size:12px;margin-bottom:12px}}
+:lang(ko) main{word-break:keep-all;overflow-wrap:break-word}
+:lang(ja) main :is(p,h2,h3,h4,summary,.a,.sub){word-break:auto-phrase}
+/* the Russian word for "free" is long: bring the big stat words closer to one size on phones */
+.nb{white-space:nowrap}
+@media (max-width:767px){:lang(ja) main h2{font-size:24px}}
+@media (max-width:767px){:lang(ru) .stat{padding-left:12px;padding-right:10px}:lang(ru) .stat .num{font-size:32px;letter-spacing:-.6px}:lang(ru) .stat .num small{font-size:18px}}
+@media (min-width:768px) and (max-width:1023px){:lang(ru) .stat .num{font-size:42px;letter-spacing:-.4px}:lang(ru) .stat .num small{font-size:22px}}
 </style>
 </head>
 <body>
@@ -631,8 +652,8 @@ div.fm{cursor:default}
   <div class="wrap what">
     <div>
       <span class="eyebrow">動きをチェック</span>
-      <h2>曲を読み取って動くオーディオビジュアライザー</h2>
-      <p>音源をアップロードすれば、あとはテンプレートにおまかせ。スペクトラムはベースでふくらみ、キックで弾け、静かなパートでは落ち着きます。キーフレームも編集タイムラインも歌詞も必要ありません。</p>
+      <h2>曲を読み取って動く<span class="nb">オーディオビジュアライザー</span></h2>
+      <p>Tunee は、オンラインで使えるオーディオビジュアライザー作成ツール。音源をアップロードすれば、あとはテンプレートにおまかせです。スペクトラムはベースでふくらみ、キックで弾け、静かなパートでは落ち着きます。キーフレームも編集タイムラインも歌詞も必要ありません。</p>
       <p>新曲、ポッドキャストのクリップ、ナレーションを、撮影なしで<strong>YouTube、TikTok、Reels、Spotify Canvas</strong>向けの動画にできます。</p>
     </div>
     <figure class="vplayer" id="tour">
@@ -645,10 +666,10 @@ div.fm{cursor:default}
 <section class="block" id="templates">
   <div class="wrap">
     <div class="sec-head">
-      <h2>無料のオーディオビジュアライザーテンプレート</h2>
+      <h2>無料の<span class="nb">オーディオビジュアライザー</span><span class="nb">テンプレート</span></h2>
       <p>スペクトラム、波形、プレーヤー、ビート系。歌詞は不要で、どれも音に反応して動きます。</p>
     </div>
-    <div class="tpl-group g-spectrum"><div class="g-head"><div><h3>スペクトラム &amp; 波形ビジュアライザー</h3><p class="g-intro">ベースでふくらみ、キックのたびに弾けるリング、EQバー、波形。</p></div><div class="row-arrows"><button type="button" data-dir="-1" aria-label="前のテンプレート">‹</button><button type="button" data-dir="1" aria-label="次のテンプレート">›</button></div></div><div class="tpl-track"><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/spectrum-eye.jpg" alt="Tunee の スペクトラム・アイ オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_rPO4ju64r55JmHiyE.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>スペクトラム・アイ</h4></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/molten-gold-halo.jpg" alt="Tunee の 熔金の光輪 オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_MPn4Eu62Mq1kmsN2Q.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="hot"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8.6 1c.4 2.2-.6 3.4-1.7 4.6C5.8 6.8 4.5 8 4.5 10.2A3.5 3.5 0 0 0 8 14a3.6 3.6 0 0 0 3.5-3.7c0-1.3-.5-2.3-1.1-3.1.1 1.1-.3 1.9-1 2.3.3-2.6-.2-6.3-.8-8.5z"/></svg>人気</span><span class="use">使う →</span></div><div class="meta"><h4>熔金の光輪</h4><div class=tags><span class="tag tag-edit">色を変更可</span><span class="tag tag-edit">画像を変更可</span></div></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/crimson-spectrum-ring.jpg" alt="Tunee の 深紅のスペクトル環 オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_vP74ruG29q1mycFJz.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>深紅のスペクトル環</h4><div class=tags><span class="tag tag-edit">画像を変更可</span></div></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/vfd-eq-panel.jpg" alt="Tunee の 蛍光管イコライザー オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_vPl4zuGHvysT2yu0f.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>蛍光管イコライザー</h4></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/bass-disc.jpg" alt="Tunee の 低音の円盤 オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_8Pz4Cu9LnDL15iwkl.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>低音の円盤</h4></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/code-lily.jpg" alt="Tunee の コードの百合 オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_IPY4buYLpkuXV4V0n.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>コードの百合</h4></div></a></div></div>
+    <div class="tpl-group g-spectrum"><div class="g-head"><div><h3>オーディオスペクトラム &amp; 波形ビジュアライザー</h3><p class="g-intro">ベースでふくらみ、キックのたびに弾けるリング、EQバー、波形。</p></div><div class="row-arrows"><button type="button" data-dir="-1" aria-label="前のテンプレート">‹</button><button type="button" data-dir="1" aria-label="次のテンプレート">›</button></div></div><div class="tpl-track"><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/spectrum-eye.jpg" alt="Tunee の スペクトラム・アイ オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_rPO4ju64r55JmHiyE.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>スペクトラム・アイ</h4></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/molten-gold-halo.jpg" alt="Tunee の 熔金の光輪 オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_MPn4Eu62Mq1kmsN2Q.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="hot"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8.6 1c.4 2.2-.6 3.4-1.7 4.6C5.8 6.8 4.5 8 4.5 10.2A3.5 3.5 0 0 0 8 14a3.6 3.6 0 0 0 3.5-3.7c0-1.3-.5-2.3-1.1-3.1.1 1.1-.3 1.9-1 2.3.3-2.6-.2-6.3-.8-8.5z"/></svg>人気</span><span class="use">使う →</span></div><div class="meta"><h4>熔金の光輪</h4><div class=tags><span class="tag tag-edit">色を変更可</span><span class="tag tag-edit">画像を変更可</span></div></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/crimson-spectrum-ring.jpg" alt="Tunee の 深紅のスペクトル環 オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_vP74ruG29q1mycFJz.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>深紅のスペクトル環</h4><div class=tags><span class="tag tag-edit">画像を変更可</span></div></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/vfd-eq-panel.jpg" alt="Tunee の 蛍光管イコライザー オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_vPl4zuGHvysT2yu0f.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>蛍光管イコライザー</h4></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/bass-disc.jpg" alt="Tunee の 低音の円盤 オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_8Pz4Cu9LnDL15iwkl.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>低音の円盤</h4></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/code-lily.jpg" alt="Tunee の コードの百合 オーディオスペクトラムビジュアライザーテンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_IPY4buYLpkuXV4V0n.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>コードの百合</h4></div></a></div></div>
     <div class="tpl-group g-player"><div class="g-head"><div><h3>音楽プレーヤー風ビジュアライザー</h3><p class="g-intro">カバーアートを再生中カード、回転するCD、すりガラス風ディスク、カバーフローに。リアルタイムの波形付き。</p></div><div class="row-arrows"><button type="button" data-dir="-1" aria-label="前のテンプレート">‹</button><button type="button" data-dir="1" aria-label="次のテンプレート">›</button></div></div><div class="tpl-track"><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/now-playing-wave.jpg" alt="Tunee の 再生中の波形 音楽プレーヤー動画テンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_EPQ4vuUkUkT30mT46.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="hot"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8.6 1c.4 2.2-.6 3.4-1.7 4.6C5.8 6.8 4.5 8 4.5 10.2A3.5 3.5 0 0 0 8 14a3.6 3.6 0 0 0 3.5-3.7c0-1.3-.5-2.3-1.1-3.1.1 1.1-.3 1.9-1 2.3.3-2.6-.2-6.3-.8-8.5z"/></svg>人気</span><span class="use">使う →</span></div><div class="meta"><h4>再生中の波形</h4><div class=tags><span class="tag tag-edit">画像を変更可</span></div></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/frosted-wave-player.jpg" alt="Tunee の すりガラスの波形 音楽プレーヤー動画テンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_vPO4rujJQHVw1HiuM.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>すりガラスの波形</h4><div class=tags><span class="tag tag-edit">色を変更可</span></div></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/cd-pop-out-player.jpg" alt="Tunee の 飛び出す CD 音楽プレーヤー動画テンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_lPG4huCLbDJowRu3Q.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>飛び出す CD</h4><div class=tags><span class="tag tag-edit">色を変更可</span><span class="tag tag-edit">画像を変更可</span></div></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/frosted-coverflow-player.jpg" alt="Tunee の すりガラスのカバーフロー 音楽プレーヤー動画テンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_vPj4ruEkG12XTguFt.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>すりガラスのカバーフロー</h4><div class=tags><span class="tag tag-edit">画像を変更可</span></div></div></a></div></div>
     <div class="tpl-group g-beat"><div class="g-head"><div><h3>ビート同期アニメーション</h3><p class="g-intro">タイムライン、ダンサー、分割ポートレートが、音のアタックにぴったり合わせて動きます。</p></div><div class="row-arrows"><button type="button" data-dir="-1" aria-label="前のテンプレート">‹</button><button type="button" data-dir="1" aria-label="次のテンプレート">›</button></div></div><div class="tpl-track"><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/arrangement-timeline.jpg" alt="Tunee の 編曲タイムライン ビート動画テンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_9Pp4OuSJ6yXB2325Q.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>編曲タイムライン</h4></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/pixel-rhythm-stages.jpg" alt="Tunee の ピクセルリズム ビート動画テンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_6Pz4GuWNCeNFiFHDC.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>ピクセルリズム</h4></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/offbeat-squad.jpg" alt="Tunee の 裏拍スクワッド ビート動画テンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_fPf4-R-0tko4w53a7.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>裏拍スクワッド</h4></div></a><a class="tpl" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer" draggable="false"><div class="thumb"><img src="/features/music-visualizer/assets/covers/three-part-portraits.jpg" alt="Tunee の 三声の肖像 ビート動画テンプレート" loading="lazy" draggable="false"><video data-src="/features/music-visualizer/assets/previews/vt_xPU4UuxLhygJuTyBO.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="use">使う →</span></div><div class="meta"><h4>三声の肖像</h4><div class=tags><span class="tag tag-edit">色を変更可</span><span class="tag tag-edit">画像を変更可</span></div></div></a></div></div>
     <div class="see-all"><a class="btn btn-ghost" href="https://www.tunee.ai/ja/sign-up?redirect=%2Fja%2Fhome%2Fai-music-visualizer">テンプレートをすべて見る →</a></div>
@@ -657,7 +678,7 @@ div.fm{cursor:default}
 <!-- 6. HOW IT WORKS · 埋词：how to make a music visualizer, music visualizer maker -->
 <section class="block" id="how">
   <div class="wrap">
-    <div class="sec-head"><h2>オーディオビジュアライザー（波形動画）の作り方</h2></div>
+    <div class="sec-head"><h2><span class="nb">オーディオビジュアライザー</span>（波形動画）の作り方</h2></div>
     <ol class="steps">
       <li class="step" style="--tint:var(--t-violet);--ink:var(--violet)">
         <div class="sv"><div class="upl"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><div style="flex:1;min-width:0"><div class="nm">my-new-single.mp3</div><div class="wv"><i style="--n:0;--h:8"></i><i style="--n:1;--h:14"></i><i style="--n:2;--h:20"></i><i style="--n:3;--h:12"></i><i style="--n:4;--h:18"></i><i style="--n:5;--h:24"></i><i style="--n:6;--h:10"></i><i style="--n:7;--h:16"></i><i style="--n:8;--h:22"></i><i style="--n:9;--h:13"></i><i style="--n:10;--h:19"></i><i style="--n:11;--h:9"></i><i style="--n:12;--h:15"></i><i style="--n:13;--h:21"></i><i style="--n:14;--h:11"></i><i style="--n:15;--h:17"></i><i style="--n:16;--h:23"></i><i style="--n:17;--h:12"></i><i style="--n:18;--h:18"></i><i style="--n:19;--h:8"></i><i style="--n:20;--h:14"></i><i style="--n:21;--h:20"></i><i style="--n:22;--h:10"></i><i style="--n:23;--h:16"></i></div></div></div></div>
@@ -678,11 +699,11 @@ div.fm{cursor:default}
 <!-- 7. WHY · 埋词：free music visualizer, music visualizer for youtube, spotify canvas, lyric video editor -->
 <section class="block" id="why">
   <div class="wrap">
-    <div class="sec-head"><h2>Tunee のオーディオビジュアライザーを使う理由</h2></div>
+    <div class="sec-head"><h2>Tunee の<span class="nb">オーディオビジュアライザー</span>を使う理由</h2></div>
     <div class="stats">
       <div class="stat" style="--tint:var(--t-violet);--ink:var(--violet)"><div class="num">10</div><h3>無料動画</h3><p>最初の10本は無料で作れます。</p></div>
-      <div class="stat" style="--tint:var(--t-mint);--ink:var(--mint)"><div class="num">無料</div><h3>無料テンプレートは0クレジット</h3><p>無料の10本を使い切ったあとも。</p></div>
-      <div class="stat" style="--tint:var(--t-amber);--ink:var(--amber)"><div class="num">6<small>分</small></div><h3>動画1本あたり</h3><p>シングル1曲まるごと入る長さ。</p></div>
+      <div class="stat" style="--tint:var(--t-mint);--ink:var(--mint)"><div class="num">無料</div><h3>無料テンプレートは0クレジット</h3><p>無料の10本を<span class="nb">使い切った</span>あとも。</p></div>
+      <div class="stat" style="--tint:var(--t-amber);--ink:var(--amber)"><div class="num">6<small>分</small></div><h3>動画1本あたり</h3><p>シングル1曲<span class="nb">まるごと</span>入る長さ。</p></div>
       <div class="stat" style="--tint:var(--t-sky);--ink:var(--sky)"><div class="num">5</div><h3>アスペクト比</h3><p>1曲から YouTube、TikTok、Reels、Spotify Canvas 用に。</p></div>
       <div class="stat" style="--tint:var(--t-pink);--ink:var(--pink)"><div class="num">HD</div><h3>メンバー向け</h3><p>ウォーターマークなし、解像度の制限なし。</p></div>
       <div class="stat" style="--tint:var(--t-gold);--ink:var(--gold)"><div class="num">ビート</div><h3>音に同期した動き</h3><p>キック、スネア、ボーカルの勢いが映像を動かします。</p></div>
@@ -692,11 +713,11 @@ div.fm{cursor:default}
 <!-- 8. WHO · 埋词：music visualizer for youtube, type beat video, lofi video, slowed reverb video, nightcore video -->
 <section class="block" id="who">
   <div class="wrap">
-    <div class="sec-head"><h2>オーディオビジュアライザーの使い道</h2></div>
+    <div class="sec-head"><h2><span class="nb">オーディオビジュアライザー</span>の使い道</h2></div>
     <div class="who">
       <div class="who-card" style="--tint:var(--t-violet);--ink:var(--violet)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4M8 22h8"/></svg></span><h3>YouTube への投稿</h3><p>静止画のカバーではなく、どの曲にも動く映像を。アートワークにスペクトラムを重ねるのは、フル尺アップロードの定番です。</p></div>
       <div class="who-card" style="--tint:var(--t-pink);--ink:var(--pink)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8v8M11 10v4M15 7v10M19 11v2"/></svg></span><h3>TikTok、Reels &amp; Shorts</h3><p>同じテンプレートを 9:16 でエクスポートして、1秒目から動くティーザーを投稿。</p></div>
-      <div class="who-card" style="--tint:var(--t-mint);--ink:var(--mint)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><h3>ポッドキャスト &amp; 音声コンテンツ</h3><p>ポッドキャストのクリップ、オーディオブックの抜粋、ナレーションを、動く波形付きの動画に。カメラは不要、1本最長6分です。</p></div>
+      <div class="who-card" style="--tint:var(--t-mint);--ink:var(--mint)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><h3>ポッドキャスト &amp; 音声コンテンツ</h3><p>ポッドキャストのクリップ、<span class="nb">オーディオブック</span>の抜粋、ナレーションを、動く波形付きの動画に。カメラは不要、1本最長6分です。</p></div>
       <div class="who-card" style="--tint:var(--t-amber);--ink:var(--amber)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg></span><h3>リリースの告知</h3><p>新曲の宣伝に、カバーアートに合ったビート同期クリップを。</p></div>
     </div>
   </div>
@@ -704,15 +725,15 @@ div.fm{cursor:default}
 <!-- 10. FAQ -->
 <section class="block" id="faq">
   <div class="wrap">
-    <div class="sec-head"><h2>オーディオビジュアライザーのよくある質問</h2></div>
-    <div class="faq"><details open><summary>このオーディオビジュアライザーは無料ですか？</summary><div class="a">はい。どのアカウントも最初の10本は無料で、無料テンプレートは10本を使い切ったあとも0クレジットです。無料エクスポートには解像度の制限と小さな Tunee のウォーターマークが付きます。メンバーはウォーターマークなし、解像度の制限なしでエクスポートできます。</div></details><details><summary>オーディオビジュアライザー動画は何分まで作れますか？</summary><div class="a">1本最長6分。フル尺の曲も入ります。ティーザーや Spotify Canvas なら、数秒を選ぶだけです。</div></details><details><summary>オーディオビジュアライザーと音楽ビジュアライザーの違いは？</summary><div class="a">どちらも音に反応する動画です。オーディオビジュアライザーは、ふつう歌詞なしのスペクトラムバー、波形、プレーヤーカードを指し、曲、ポッドキャスト、音声に使われます。音楽ビジュアライザーはリリックビデオやループ動画も含む、より広い呼び方です。詳しくは<a href="https://www.tunee.ai/ja/features/music-visualizer">無料の音楽ビジュアライザー</a>と<a href="https://www.tunee.ai/ja/features/music-visualizer/lyric-video-maker">リリックビデオ作成</a>をご覧ください。</div></details><details><summary>ビジュアライザーにカバーアートを入れられますか？</summary><div class="a">はい。熔金の光輪、再生中の波形、飛び出す CD など、画像スロットのあるテンプレートで入れられます。色を変えられるテンプレートもあります。</div></details><details><summary>ポッドキャスト用のオーディオビジュアライザーも作れますか？</summary><div class="a">はい。MP3、WAV、M4A などで最長6分のクリップをアップロードし、波形かプレーヤーのテンプレートを選ぶだけ。YouTube なら 16:9、Reels・Shorts・TikTok なら 9:16 でエクスポートできます。</div></details><details><summary>どんな音声ファイルをアップロードできますか？</summary><div class="a">MP3、WAV、AAC、FLAC、M4A、OGG に対応。1ファイル50MBまで、長さは15秒〜6分です。すべてブラウザ上で動くので、インストールは不要です。</div></details></div>
+    <div class="sec-head"><h2><span class="nb">オーディオビジュアライザー</span>のよくある質問</h2></div>
+    <div class="faq"><details open><summary>このオーディオビジュアライザーは無料ですか？</summary><div class="a">はい。どのアカウントも最初の10本は無料で、無料テンプレートは10本を使い切ったあとも0クレジットです。無料エクスポートには解像度の制限と小さな Tunee のウォーターマークが付きます。メンバーはウォーターマークなし、解像度の制限なしでエクスポートできます。</div></details><details><summary>オーディオビジュアライザー動画は何分まで作れますか？</summary><div class="a">1本最長6分。フル尺の曲も入ります。ティーザーや Spotify Canvas なら、数秒を選ぶだけです。</div></details><details><summary>オーディオビジュアライザーと音楽ビジュアライザーの違いは？</summary><div class="a">どちらも音に反応する動画です。オーディオビジュアライザーは、ふつう歌詞なしのスペクトラムバー、波形、プレーヤーカードを指し、曲、ポッドキャスト、音声に使われます。音楽ビジュアライザーはリリックビデオやループ動画も含む、より広い呼び方です。詳しくは<a href="https://www.tunee.ai/ja/features/music-visualizer">無料の音楽ビジュアライザー</a>と<a href="https://www.tunee.ai/ja/features/music-visualizer/lyric-video-maker">リリックビデオ作成</a>をご覧ください。</div></details><details><summary>ビジュアライザーにカバーアートを入れられますか？</summary><div class="a">はい。熔金の光輪、再生中の波形、飛び出す CD など、画像スロットのあるテンプレートで入れられます。色を変えられるテンプレートもあります。</div></details><details><summary>ポッドキャスト用のオーディオビジュアライザーも作れますか？</summary><div class="a">はい。MP3、WAV、M4A などで最長6分のクリップをアップロードし、波形かプレーヤーのテンプレートを選ぶだけ。YouTube なら 16:9、Reels・Shorts・TikTok なら 9:16 でエクスポートできます。</div></details><details><summary>どんな音声ファイルをアップロードできますか？</summary><div class="a">MP3、WAV、AAC、FLAC、M4A、OGG に対応。1ファイル50MBまで、長さは15秒〜6分です。すべてブラウザ上で動くので、インストールは不要です。</div></details><details><summary>AIで生成する音楽ビジュアライザーもありますか？</summary><div class="a">はい。このページで紹介しているのは、曲に合わせて動くテンプレート型のビジュアライザーです。曲をもとにAIで新しいシーンを作りたいなら、<a href="https://www.tunee.ai/ja/features/music-video-generator/music-visualizer">AI音楽ビジュアライザー生成ツール</a>をお使いください。</div></details></div>
   </div>
 </section>
 <!-- MORE · 内链：主页 + 另外两个子页 -->
 <section class="block" id="more">
   <div class="wrap">
     <div class="sec-head"><h2>ほかの形式の音楽ビジュアライザー</h2></div>
-    <div class="fmts fmts-3"><a class="fm" href="https://www.tunee.ai/ja/features/music-visualizer" style="--a:#8B6BFF;--b:#C86BFF"><span class="kw">すべての形式</span><h3>無料の音楽ビジュアライザー</h3><p>リリック、スペクトラム、プレーヤー、ビート動画のテンプレートがすべてここに。</p><span class="go">→</span></a><a class="fm" href="https://www.tunee.ai/ja/features/music-visualizer/lyric-video-maker" style="--a:#FF4F9A;--b:#FF8BC0"><span class="kw">動く歌詞</span><h3>無料のリリックビデオ作成</h3><p>ボーカルに合わせて1行ずつ動くリリックビデオ。</p><span class="go">→</span></a><a class="fm" href="https://www.tunee.ai/ja/features/music-visualizer/spotify-canvas-maker" style="--a:#14B8A6;--b:#5BE3B0"><span class="kw">ループ</span><h3>Spotify Canvas を無料で作成</h3><p>Spotify で曲の再生中に流れる、8秒の縦型ループ。</p><span class="go">→</span></a></div>
+    <div class="fmts fmts-3"><a class="fm" href="https://www.tunee.ai/ja/features/music-visualizer" style="--a:#8B6BFF;--b:#C86BFF"><span class="kw">すべての形式</span><h3>無料の音楽ビジュアライザー</h3><p>リリック、スペクトラム、プレーヤー、ビート動画のテンプレートがすべてここに。</p><span class="go">→</span></a><a class="fm" href="https://www.tunee.ai/ja/features/music-visualizer/lyric-video-maker" style="--a:#FF4F9A;--b:#FF8BC0"><span class="kw">動く歌詞</span><h3>無料のリリックビデオ作成</h3><p>ボーカルに合わせて1行ずつ動くリリックビデオ。</p><span class="go">→</span></a><a class="fm" href="https://www.tunee.ai/ja/features/music-visualizer/spotify-canvas-maker" style="--a:#14B8A6;--b:#5BE3B0"><span class="kw">ループ</span><h3>Spotify Canvas を無料で作成</h3><p>Spotify で曲の再生中に流れる、短い動く映像。</p><span class="go">→</span></a></div>
   </div>
 </section>
 <!-- 11. FINAL CTA -->
@@ -741,9 +762,9 @@ div.fm{cursor:default}
 </footer>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "オーディオビジュアライザー（波形動画）の作り方", "step": [{"@type": "HowToStep", "position": 1, "name": "音源を追加", "text": "MP3、WAV、AAC、FLAC、M4A、OGG（50MBまで）をアップロードするか、Tunee で作った曲を選びます。"}, {"@type": "HowToStep", "position": 2, "name": "ビジュアライザーのスタイルを選ぶ", "text": "スペクトラム、波形、プレーヤー、ビートのテンプレートを選び、16:9、9:16、1:1、4:3、3:4 からアスペクト比を選びます。"}, {"@type": "HowToStep", "position": 3, "name": "色と画像を変えてエクスポート", "text": "色を選び、対応テンプレートでは自分の画像を追加。曲名とアーティストを入れて、最長6分の動画をエクスポートします。"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "このオーディオビジュアライザーは無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。どのアカウントも最初の10本は無料で、無料テンプレートは10本を使い切ったあとも0クレジットです。無料エクスポートには解像度の制限と小さな Tunee のウォーターマークが付きます。メンバーはウォーターマークなし、解像度の制限なしでエクスポートできます。"}}, {"@type": "Question", "name": "オーディオビジュアライザー動画は何分まで作れますか？", "acceptedAnswer": {"@type": "Answer", "text": "1本最長6分。フル尺の曲も入ります。ティーザーや Spotify Canvas なら、数秒を選ぶだけです。"}}, {"@type": "Question", "name": "オーディオビジュアライザーと音楽ビジュアライザーの違いは？", "acceptedAnswer": {"@type": "Answer", "text": "どちらも音に反応する動画です。オーディオビジュアライザーは、ふつう歌詞なしのスペクトラムバー、波形、プレーヤーカードを指し、曲、ポッドキャスト、音声に使われます。音楽ビジュアライザーはリリックビデオやループ動画も含む、より広い呼び方です。詳しくは無料の音楽ビジュアライザーとリリックビデオ作成をご覧ください。"}}, {"@type": "Question", "name": "ビジュアライザーにカバーアートを入れられますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。熔金の光輪、再生中の波形、飛び出す CD など、画像スロットのあるテンプレートで入れられます。色を変えられるテンプレートもあります。"}}, {"@type": "Question", "name": "ポッドキャスト用のオーディオビジュアライザーも作れますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。MP3、WAV、M4A などで最長6分のクリップをアップロードし、波形かプレーヤーのテンプレートを選ぶだけ。YouTube なら 16:9、Reels・Shorts・TikTok なら 9:16 でエクスポートできます。"}}, {"@type": "Question", "name": "どんな音声ファイルをアップロードできますか？", "acceptedAnswer": {"@type": "Answer", "text": "MP3、WAV、AAC、FLAC、M4A、OGG に対応。1ファイル50MBまで、長さは15秒〜6分です。すべてブラウザ上で動くので、インストールは不要です。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "このオーディオビジュアライザーは無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。どのアカウントも最初の10本は無料で、無料テンプレートは10本を使い切ったあとも0クレジットです。無料エクスポートには解像度の制限と小さな Tunee のウォーターマークが付きます。メンバーはウォーターマークなし、解像度の制限なしでエクスポートできます。"}}, {"@type": "Question", "name": "オーディオビジュアライザー動画は何分まで作れますか？", "acceptedAnswer": {"@type": "Answer", "text": "1本最長6分。フル尺の曲も入ります。ティーザーや Spotify Canvas なら、数秒を選ぶだけです。"}}, {"@type": "Question", "name": "オーディオビジュアライザーと音楽ビジュアライザーの違いは？", "acceptedAnswer": {"@type": "Answer", "text": "どちらも音に反応する動画です。オーディオビジュアライザーは、ふつう歌詞なしのスペクトラムバー、波形、プレーヤーカードを指し、曲、ポッドキャスト、音声に使われます。音楽ビジュアライザーはリリックビデオやループ動画も含む、より広い呼び方です。詳しくは無料の音楽ビジュアライザーとリリックビデオ作成をご覧ください。"}}, {"@type": "Question", "name": "ビジュアライザーにカバーアートを入れられますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。熔金の光輪、再生中の波形、飛び出す CD など、画像スロットのあるテンプレートで入れられます。色を変えられるテンプレートもあります。"}}, {"@type": "Question", "name": "ポッドキャスト用のオーディオビジュアライザーも作れますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。MP3、WAV、M4A などで最長6分のクリップをアップロードし、波形かプレーヤーのテンプレートを選ぶだけ。YouTube なら 16:9、Reels・Shorts・TikTok なら 9:16 でエクスポートできます。"}}, {"@type": "Question", "name": "どんな音声ファイルをアップロードできますか？", "acceptedAnswer": {"@type": "Answer", "text": "MP3、WAV、AAC、FLAC、M4A、OGG に対応。1ファイル50MBまで、長さは15秒〜6分です。すべてブラウザ上で動くので、インストールは不要です。"}}, {"@type": "Question", "name": "AIで生成する音楽ビジュアライザーもありますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。このページで紹介しているのは、曲に合わせて動くテンプレート型のビジュアライザーです。曲をもとにAIで新しいシーンを作りたいなら、AI音楽ビジュアライザー生成ツールをお使いください。"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tunee", "item": "https://www.tunee.ai/ja"}, {"@type": "ListItem", "position": 2, "name": "音楽ビジュアライザー", "item": "https://www.tunee.ai/ja/features/music-visualizer"}, {"@type": "ListItem", "position": 3, "name": "オーディオビジュアライザー", "item": "https://www.tunee.ai/ja/features/music-visualizer/audio-visualizer"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Tunee オーディオビジュアライザー", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "url": "https://www.tunee.ai/ja/features/music-visualizer/audio-visualizer", "description": "無料のオンラインオーディオビジュアライザー。曲、ポッドキャスト、ナレーション音声を、ビートに同期したスペクトラム、波形、音楽プレーヤー風の動画に。", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Tunee", "url": "https://www.tunee.ai"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Tunee オーディオビジュアライザー", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "url": "https://www.tunee.ai/ja/features/music-visualizer/audio-visualizer", "description": "無料のオンラインオーディオビジュアライザー作成ツール。曲、ポッドキャスト、ナレーション音声を、ビートに同期したスペクトラム、波形、音楽プレーヤー風の動画に。", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Tunee", "url": "https://www.tunee.ai"}}</script>
 
 <script>
 /* nav background on scroll */
@@ -782,6 +803,26 @@ document.querySelectorAll('.tpl-group').forEach(function(g){
   t.addEventListener('click',function(e){if(moved>5){e.preventDefault();e.stopPropagation()}},true);
 });
 
+/* text fit: big stat words stay on one line; paragraphs over 6 lines (where text-wrap:balance stops working) never end on a short last line */
+(function(){
+  function tail(e){var r=document.createRange();r.selectNodeContents(e);var L=[];
+    [].slice.call(r.getClientRects()).filter(function(q){return q.width>2}).sort(function(a,b){return a.top-b.top}).forEach(function(q){
+      var m=L[L.length-1],c=(q.top+q.bottom)/2;if(m&&c>m.t&&c<m.b){m.l=Math.min(m.l,q.left);m.r=Math.max(m.r,q.right)}else L.push({t:q.top,b:q.bottom,l:q.left,r:q.right})});
+    var w=L.map(function(x){return x.r-x.l});return {n:w.length,k:w.length?w[w.length-1]/Math.max.apply(null,w):1}}
+  function long(e){e.style.paddingLeft=e.style.paddingRight='';if(!e.offsetHeight)return;var t=tail(e);if(t.n<7||t.k>=.4)return;
+    var cs=getComputedStyle(e),mid=cs.textAlign==='center',pl=parseFloat(cs.paddingLeft),pr=parseFloat(cs.paddingRight);
+    for(var i=1;i<=14;i++){e.style.paddingRight=pr+i*4+'px';if(mid)e.style.paddingLeft=pl+i*4+'px';if(tail(e).k>=.4)return}
+    e.style.paddingLeft=e.style.paddingRight=''}
+  function fit(){
+    document.querySelectorAll('.stat .num').forEach(function(e){e.style.fontSize='';e.style.whiteSpace='nowrap';var z=parseFloat(getComputedStyle(e).fontSize),min=z*.55;
+      while(e.scrollWidth>e.clientWidth&&z>min){z-=1;e.style.fontSize=z+'px'}
+      if(e.scrollWidth>e.clientWidth)e.style.whiteSpace=''});
+    document.querySelectorAll('.what p,.sec-head p,.who-card p,.faq .a').forEach(long)}
+  document.querySelectorAll('.faq details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)long(d.querySelector('.a'))})});
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(fit);
+  var w=innerWidth;addEventListener('resize',function(){if(innerWidth!==w){w=innerWidth;fit()}});
+})();
+
 /* template cards: play the preview muted on hover */
 document.querySelectorAll('.tpl').forEach(function(a){
   var v=a.querySelector('video');if(!v)return;
@@ -802,6 +843,63 @@ if(matchMedia('(hover:none)').matches&&'IntersectionObserver' in window){
     else{a.classList.remove('playing');v.pause()}})},{threshold:[0,.75,1]});
   document.querySelectorAll('.tpl').forEach(function(a){io.observe(a)});
 }
+</script>
+<script>
+/* Japanese: extra break points inside long katakana phrases, so they never split mid-word */
+if(/^ja/.test(document.documentElement.lang))document.querySelectorAll('main .sub,main h3,main p,main td,main .a').forEach(function(e){
+  var W=document.createTreeWalker(e,NodeFilter.SHOW_TEXT),T=[],q;while(q=W.nextNode())T.push(q);
+  T.forEach(function(n){var P=n.data.split(/(?<=[・、])|(?<=[ァ-ヶー]{5})(?=なし|動画|作成)|(?<=音楽|オーディオ)(?=[ァ-ヶ])/);if(P.length<2)return;
+    var F=document.createDocumentFragment();P.forEach(function(t,i){if(i)F.appendChild(document.createElement('wbr'));F.appendChild(document.createTextNode(t))});n.parentNode.replaceChild(F,n)})});
+/* Chinese only: lines break between words, never inside one. Text untouched. */
+(function(){
+  if(!/^zh/.test(document.documentElement.lang)||!window.Intl||!Intl.Segmenter)return;
+  var G=new Intl.Segmenter('zh',{granularity:'word'}),glue=/跟着|发到|发一条|配上|卡点|卡點|熔金声环|熔金聲環|毋須|频谱|頻譜|音频|音訊|音轨|音軌|人声|人聲|底鼓|低音|声波|聲波|播放器|关键帧|關鍵影格|时间线|時間軸|剪辑|剪輯|自己定|不再|每一拍|可视化|視覺化|循环|循環|视频|影片|模板|範本|尺寸|时长|時長|长度|長度|上传|上傳|封面|歌曲名|歌手名|对口型|對口型|分辨率|解析度|画面|畫面|那段|会员|會員|免费|免費/g;
+  document.querySelectorAll('main .sub,main h2,main h3,main h4,main p,main td,main .a,main summary').forEach(function(e){
+    var W=document.createTreeWalker(e,NodeFilter.SHOW_TEXT),L=[],n;while(n=W.nextNode())if(/[\u4e00-\u9fff]{2}/.test(n.data)&&!n.parentNode.closest('svg'))L.push(n);
+    if(!L.length)return;e.style.wordBreak='keep-all';e.style.overflowWrap='anywhere';
+    L.forEach(function(n){var t=n.data,keep={},x,F=document.createDocumentFragment(),prev='';glue.lastIndex=0;
+      while(x=glue.exec(t))for(var i=x.index+1;i<x.index+x[0].length;i++)keep[i]=1;
+      Array.from(G.segment(t)).forEach(function(g){
+        if(g.index&&!keep[g.index]&&/[\u4e00-\u9fff]/.test(prev.slice(-1)+g.segment[0])&&!/^[，。、；：！？）」》\s.,:;!?)]/.test(g.segment)&&!/[（「《\s(]$/.test(prev))F.appendChild(document.createElement('wbr'));
+        F.appendChild(document.createTextNode(g.segment));prev=g.segment});
+      n.parentNode.replaceChild(F,n)})})
+})();
+</script>
+<script>
+/* hub only: headings and cards never end on a stray word. Styles only (narrower box, slightly smaller type), text untouched */
+(function(){
+  function m(e){var r=document.createRange();r.selectNodeContents(e);var L=[];
+    [].slice.call(r.getClientRects()).filter(function(q){return q.width>2}).sort(function(a,b){return a.top-b.top}).forEach(function(q){
+      var x=L[L.length-1],c=(q.top+q.bottom)/2;if(x&&c>x.t&&c<x.b){x.l=Math.min(x.l,q.left);x.r=Math.max(x.r,q.right)}else L.push({t:q.top,b:q.bottom,l:q.left,r:q.right})});
+    var w=L.map(function(x){return x.r-x.l});
+    return {n:w.length,k:w.length<2?1:w[w.length-1]/Math.max.apply(null,w),o:getComputedStyle(e).display!=='inline'&&e.scrollWidth>e.clientWidth+1}}
+  function clear(e){e.style.fontSize=e.style.paddingLeft=e.style.paddingRight='';delete e.dataset.tf}
+  function set(e,z,s,p,l,r,mid){e.style.fontSize=s<1?z*s+'px':'';e.style.paddingRight=p?r+(mid?p/2:p)+'px':'';if(mid)e.style.paddingLeft=p?l+p/2+'px':''}
+  function run(){
+    document.querySelectorAll('[data-tf]').forEach(clear);
+    document.querySelectorAll('main h1 .big,main h2,main h3,main h4,.who-card p').forEach(function(e){
+      if(!e.offsetHeight||e.style.paddingRight)return;var b=m(e);if(b.k>=.4&&!b.o)return;
+      var c=getComputedStyle(e),z=parseFloat(c.fontSize),l=parseFloat(c.paddingLeft),r=parseFloat(c.paddingRight),mid=c.textAlign==='center',best=null;
+      var S=e.tagName==='P'?[1]:e.classList.contains('big')?[1,.95,.9,.85,.8]:[1,.95,.9,.85];
+      S.forEach(function(s){for(var p=0;p<=120;p+=6){set(e,z,s,p,l,r,mid);var q=m(e);
+        if(q.n<=b.n&&q.k>=.5&&!q.o){if(!best||q.n<best.n)best={n:q.n,s:s,p:p};break}}});
+      if(best){set(e,z,best.s,best.p,l,r,mid);e.dataset.tf=1}else clear(e)})}
+  /* Chinese headings and card text: break after a comma or between words, never inside a word */
+  if(/^zh/.test(document.documentElement.lang)&&window.Intl&&Intl.Segmenter){
+    var G=new Intl.Segmenter('zh',{granularity:'word'}),glue=/可视化|視覺化|制作人|製作人|其他|一行|循环|循環|视频|影片|频谱|頻譜|模板|範本|适配|配合|配合各|上传|上傳|的歌/g;
+    document.querySelectorAll('main h2,main h3,.fm p').forEach(function(e){
+      var N=[].filter.call(e.childNodes,function(c){return c.textContent.trim()});if(N.length!==1||N[0].nodeType!==3)return;   /* an empty icon next to the text is fine */
+      var t=N[0].data.trim(),keep={},x;
+      while(x=glue.exec(t))for(var i=x.index+1;i<x.index+x[0].length;i++)keep[i]=1;
+      var parts=e.tagName==='H2'?t.match(/[^，]+，?/g):[t],off=0,F=document.createDocumentFragment();e.style.wordBreak='keep-all';
+      parts.forEach(function(q){var s=document.createElement('span');if(parts.length>1)s.style.display='inline-block';
+        Array.from(G.segment(q)).forEach(function(g){var a=off+g.index;
+          if(g.index&&!keep[a]&&!/^[，。、；：！？）\s]/.test(g.segment))s.appendChild(document.createElement('wbr'));
+          s.appendChild(document.createTextNode(g.segment))});
+        off+=q.length;F.appendChild(s)});e.replaceChild(F,N[0])})}
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(run);
+  var w=innerWidth;addEventListener('resize',function(){if(innerWidth!==w){w=innerWidth;run()}});
+})();
 </script>
 </body>
 </html>
